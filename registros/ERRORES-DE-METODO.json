@@ -209,6 +209,14 @@
       "mecanizado": true
     },
     {
+      "id": "control-copiado-sin-comprobar-su-supuesto-de-evaluacion",
+      "titulo": "Copiar un control de otro trabajo sin comprobar que su supuesto de evaluacion se cumple aqui",
+      "veces": 1,
+      "incidente": "el prerregistro-65 tomo la 'selectividad de sonda' de Hewitt & Liang (2019): R2 contra la verdad menos R2 contra la verdad PERMUTADA. Su control muerde porque su tarea de control tiene etiquetas aleatorias CONSISTENTES POR TIPO de palabra y la sonda puede memorizar el mapa. En una trayectoria continua no hay tipos que repetir, y con juicio FUERA DE MUESTRA el control dio -0.024 sobre el latente que ES la verdad y -0.012 sobre ruido puro: VACUO. La selectividad habria sido el R2 crudo con otro nombre. Lo cazo la Regla 31 antes de correr un solo dato. Se sustituyo por otra trayectoria temporalmente coherente, que es MAS dura, y entonces aparecio lo que el control existia para encontrar: en la semilla 449 el R2 crudo decia 0.8233 y la selectividad era 0.0303 — exageraba 27 veces.",
+      "como_evitarlo": "un control importado de otro trabajo declara QUE SUPUESTO DE EVALUACION lo hace morder, y se comprueba que ese supuesto se cumple en nuestro montaje ANTES de congelarlo como linea base",
+      "mecanizado": false
+    },
+    {
       "id": "variable-muerta",
       "titulo": "Variable que se calcula y no se usa",
       "veces": 2,
@@ -218,6 +226,6 @@
     }
   ],
   "mecanizados": 13,
-  "total": 27,
-  "veces_en_total": 37
+  "total": 28,
+  "veces_en_total": 38
 }

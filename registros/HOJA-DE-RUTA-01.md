@@ -1,0 +1,230 @@
+# HOJA DE RUTA 01 — La semana del 10 al 17 de diciembre de 2026
+**Encargo del director: «crea todas las tareas que necesites durante toda la semana… para que vayas
+automejorando a Diego mientras pruebas y avanzas, probando y cazando tus errores, y yo voy a
+guiar».**
+
+**ESTE DOCUMENTO ES LA MEMORIA DEL LAZO.** Cada sesión programada arranca **sin memoria de ninguna
+conversación**: solo tiene este repositorio. Todo lo que una sesión necesita saber está aquí o en
+los documentos que esto cita. **Si lees esto en una sesión nueva, empieza por la sección 1.**
+
+---
+
+## 0. EL ENTORNO YA TIENE SCRIPT DE ARRANQUE
+El entorno **Payphone** instala `torch` (CPU), `opencv-python-headless`, `pybullet`, `scipy` y
+`scikit-learn` al construirse un contenedor nuevo, tras comprobar que el repositorio está presente.
+**Si en una sesión falta una dependencia, instálala y añádela al script del entorno** — no la
+instales en silencio: la siguiente sesión volvería a chocar. Verificado a mano el 10-dic-2026; **sin
+probar en un arranque limpio** hasta la primera tarea programada.
+
+## 1. PROTOCOLO OBLIGATORIO DE CADA BLOQUE — sin excepción
+
+1. **Pre-vuelo:** `cd codigo && python3 disciplina.py --antes <modulo>`. **ANTES de escribir una
+   línea.** La constancia caduca si el catálogo creció; si caduca, se vuelve a leer.
+2. **Prerregistro firmado** en `registros/prerregistro-NN.md` **antes** del módulo, con: pregunta,
+   línea base tonta, criterios congelados, **probabilidad del azar si el criterio es «k de n»**,
+   Regla 31 por los dos lados, cuándo se abandona con número, y qué NO se afirma.
+3. **El módulo** pasa `python3 metodo.py --modulo <nombre>` → **LA PUERTA ABIERTA** o no se corre.
+4. **Correr con `--salida` a la ruta del acta**, nunca a secas. Error nº25, cometido dos veces.
+5. **Acta** en `resultados/INFORME-NN.md` con las palabras del archivo de datos.
+6. **Los ocho guardianes**, todos: `coherencia`, `actas`, `reglas`, `contratos`, `banco`,
+   `disciplina`, `pruebas`, y `guardianes_de_guardianes`. **Si uno está rojo, no se commitea.**
+7. **Commit en `claude/mejoras-diego-3`**, merge a `main` con `--no-ff`, guardianes en main, push.
+8. **Marcar el bloque como hecho en este documento, con el número del informe.**
+
+### Lo que el lazo NO puede hacer, nunca
+- **Decidir nada reservado al director**: hacer público el repositorio (R16), la revisión de doble
+  uso (R22), el experimento físico de nivel 2 (R19), cambiar las reglas, actuar en su nombre fuera
+  del repositorio, **mover un umbral prerregistrado después de ver los datos**.
+- **Enviar nada a Jena ni a ninguna evaluación externa.** Eso es un tiro único y lo autoriza él.
+- **Editar un módulo sellado.** Mata su sello y deja irreproducible su acta. El arreglo va en un
+  módulo nuevo que importa al viejo.
+- **Aflojar un detector después de verlo disparar en contra.** Se arregla el código, no el detector.
+- **Añadir órganos.** De 15, siete pasaron la puerta y dos están reprobados.
+
+### Regla añadida por el director el 10-dic-2026: NO REINVENTAR
+> *«Utiliza lo mejor de repositorios para crear lo que vayas, y mejóralo entendiendo sus problemas.»*
+
+**Antes de escribir un mecanismo, se mira si existe vivo, y se anota su defecto conocido para no
+heredarlo.** Tomamos el **mecanismo**, no la dependencia: si cuesta una GPU que no tenemos, se lee
+el código y se reimplementa en pequeño.
+
+| repositorio | para qué | su problema, medido |
+|---|---|---|
+| **PySR** (muy vivo, commit 23-nov-2026) | **el listón a batir**: único con recuperación no trivial en evaluación ciega (0.29) | su prior es un conjunto de operadores **explícito**, que es su virtud: auditable, a diferencia de un transformer |
+| **lejepa-identifiability** | mide **exactamente nuestro R²(latente→verdad)**, con pruebas formales en Lean | el teorema asume latentes gaussianos; nuestras posiciones no lo son, y el propio paper muestra R² < 0.5 en trayectorias reales |
+| **le-wm** (MIT, 4.7k estrellas) | pérdida de predicción latente, 15M parámetros, una GPU, horas | **no gana en robustez fuera de distribución** frente a un modelo centrado en objetos bien ligado: no sustituir nuestro cuello de botella por un JEPA plano |
+| **lpwm** (MIT, ICLR 2026 Oral) | keypoints con **6 atributos explícitos** (posición, escala, profundidad, transparencia) | **conserva MSE por píxel**: arregla el cuello de botella, no la pérdida. Son ortogonales y no hay que confundirlos en la ablación |
+| **cee-us** | **iCEM multi-paso + desacuerdo de conjunto**: el contacto emerge sin pagarlo | release de 2022 sin mantener, exige GPU, mujoco-py y Ubuntu 20. **Se lee, no se ejecuta** |
+| **RLeXplore** (466 estrellas) | ocho algoritmos de exploración como implementación de referencia | semidormido desde abril de 2025; no declara si corre en CPU ni con estado de baja dimensión |
+| **ai-buckingham** (nov-2026) | Buckingham-Π desde datos por espacio nulo e información mutua | **3 estrellas, 0 forks: nadie lo ha probado.** Y exige credenciales de un modelo de lenguaje |
+| **bucki-data** | incluye **una variante de SINDy para ecuaciones adimensionales** — nuestro caso exacto | 8 commits, dependencias de 2021, sin instrucciones. **Código de paper, no librería** |
+
+**Y la regla dura que de aquí sale:** un transformer preentrenado para regresión simbólica **queda
+descartado como vía principal** — su prior está soldado en los pesos y **la fuga por el autor es
+inauditable por construcción**. En evaluación ciega saca 0.00.
+
+---
+
+## 2. EL ESTADO DE PARTIDA, medido el 10-dic-2026
+64 prerregistros · 74 informes · 89 módulos · 27 errores de método (13 mecanizados) ·
+7 de 15 órganos pasaron la puerta · 2 reprobados · **R19 nivel 2: 0 de 4** · R22: 0 de 7.
+
+Lectura obligada antes de empezar: `registros/ANALISIS-ESTRATEGICO-01.md` y
+`registros/INVESTIGACION-02-ESTADO-DEL-ARTE.md`.
+
+---
+
+## 3. LOS BLOQUES
+
+### BLOQUE 1 — El panel de métricas *(CERRADO — INFORME-76, 10-dic-2026)*
+**Por qué primero:** sin esto, **ninguna conclusión posterior es interpretable**, y hay un trabajo
+de ECCV 2026 que midió un modelo con exactitud humana cuyo desacuerdo con los humanos era del
+26.4% frente al 4.8% entre humanos: estrategia enteramente no humana. **El R² agregado no distingue
+«simula física» de «encontró una regularidad estadística».**
+**Qué se construye:** módulo nuevo que mide, sobre latentes ya existentes:
+- **selectividad de sonda**: R²(latente→verdad) **menos** R²(latente→verdad permutada por
+  trayectoria), con capacidad de sonda **fijada y declarada**;
+- una **segunda lectura no lineal** (MLP pequeño), porque hay evidencia de que la elección de
+  lectura puede **invertir** el ranking entre objetivos de entrenamiento;
+- **acuerdo entre semillas** como indicador de estrategia, no de exactitud.
+**Criterio que puede fallar en contra:** si la selectividad del codificador de keypoints no supera
+la del de píxeles, **nuestra ventaja publicada era de la sonda y no del cuello de botella**, y se
+escribe así.
+**No toca ningún módulo sellado.**
+
+### BLOQUE 2 — El guardián de κ invertido, y el test de Noether *(pendiente)*
+**La cadena:** κ explota cuando las columnas del diccionario son casi dependientes sobre los datos,
+es decir cuando existe `Σ cⱼθⱼ(x)` casi constante en las trayectorias — **que es la definición de
+cantidad conservada representable en el diccionario**. Y Noether dice que una simetría continua
+**produce** conservación. Luego: **simetría ⟹ conservación ⟹ colinealidad ⟹ κ grande.**
+**Las tres pruebas, y la segunda es la que lo convierte en ciencia:**
+1. **Recuperación:** en sistemas con invariante conocido representable, el vector singular de menor
+   valor de Θ, disperso, debe **coincidir con el invariante** salvo escala.
+2. **Causal (relación metamórfica con MECANISMO = un teorema):** **romper la simetría debe BAJAR κ.**
+   Se añade amortiguamiento o una fuerza que rompa la invariancia rotacional, y se mide. Base
+   distinta de cero.
+3. **Clasificación:** κ alto puede venir de un invariante **o** de una variedad atractora. Se
+   distinguen con el filtro de diversidad: **un invariante vale distinto en trayectorias distintas;
+   una variedad vale lo mismo en todas.**
+**Controles negativos obligatorios:** dos o tres mundos **sin invariante** (amortiguado, disipativo,
+caótico) donde el proceso debe devolver **cero**. Se reporta la tasa de falsos descubrimientos sobre
+ellos.
+**Qué cambia en el motor:** `sindy4` está sellado y no se toca. El módulo nuevo lo importa y, donde
+el guardián abortaba, **emite una segunda salida: el invariante**.
+**Y una corrección pendiente:** varios informes nuestros describen como «ceguera del buscador» algo
+que era **un hallazgo sin recoger**. Si el bloque confirma la cadena, se publica una corrección en
+`registros/`, no se reescriben los informes.
+**Esto alimenta el PAPER 1.**
+
+### BLOQUE 3 — La puerta dimensional *(pendiente)*
+Declarar el vector de exponentes de unidades de cada canal medido y **generar** el diccionario como
+todos los monomios dimensionalmente admisibles hasta una cota. **El diccionario deja de ser una
+elección del autor y pasa a ser consecuencia de la instrumentación** — es el arreglo de raíz de la
+fuga por el autor.
+**Aviso leído, no supuesto:** adimensionalizar con unidades **no** es normalizar columnas
+estadísticamente; hay un caso publicado con 0% de éxito por normalizar. **Revisar si nuestro arreglo
+de la invariancia de escala incluyó normalización.**
+**Criterio que puede fallar:** si el diccionario generado no recupera lo que el diccionario a mano
+recuperaba, la puerta dimensional **cuesta capacidad** y se dice con el número.
+
+### BLOQUE 4 — Recalibrar CP y añadir el segundo estadístico *(pendiente)*
+Nuestro CP ≥ 3 está publicado con ese nombre desde marzo de 2026, con umbrales **0.3–0.4**, y sus
+autores **admiten que no es principiado**. Se reporta **la curva de recuperación frente a CP**, no un
+corte único, y se añade la **frecuencia de inclusión** del bootstrap que ya calculamos. Y se corrige
+el registro: **presenté CP=3 como un corte con significado y eso es más de lo que la evidencia
+sostiene.**
+
+### BLOQUE 5 — El MSE ponderado por movimiento y la CURVA DE GROSOR *(pendiente)*
+**El bloque más publicable de la semana.** Nadie mide que la pérdida por píxel subpondere objetos
+delgados; nuestro dato (R² de 0.63–0.78 a 0.18–0.39) parece original y **le falta una curva en vez
+de dos puntos**: barrer el grosor del brazo en 5–6 valores contra la fracción de píxeles ocupada.
+Y la modificación barata: ponderar el MSE por **la diferencia entre cuadros consecutivos**, con un
+piso. A 32×32 en gris con fondo estático es casi flujo óptico exacto y **cuesta una resta**.
+**Riesgo declarado:** 32×32 está por debajo de todo lo publicado (mínimo 64×64). Añadir **un** punto
+a 64×64 para mostrar que la tendencia se mantiene.
+**Esto alimenta el PAPER 2.**
+
+### BLOQUE 6 — Del «¿existe el invariante?» al «¿lo USA el predictor?» *(pendiente)*
+En 12 modelos el invariante es decodificable con R² = 1.00 y en la mitad **es causalmente inerte**;
+la decodificabilidad **no predice nada** y la brecha de uso predice la exactitud fuera de
+distribución con r = +0.97. Se mide **sobrescribiendo esa dirección en las activaciones** y viendo
+si la predicción cambia, con **nulo de dirección aleatoria emparejada en norma**. Modelos de menos
+de 100 000 parámetros: corre en CPU.
+**Resucita el estudio del INFORME-75**, cuyo nulo contrastaba la pregunta equivocada.
+
+### BLOQUE 7 — El generador de leyes aleatorias CON UNIDADES *(pendiente)*
+**No existe.** El de Jena es adimensional; el de Feynman tiene unidades y solo 120 leyes conocidas.
+Si la puerta dimensional es central en nuestro motor, **este generador hay que construirlo**, y es
+publicable por sí mismo.
+**Diseño:** álgebra tipada por dimensiones físicas; operadores cerrados y declarados; **la gramática
+genera, no enumera**; y tres certificados por mundo: **identificabilidad** con penalización por
+complejidad, **no-colisión** entre mundos, y **ablación del diccionario** (cada elemento necesario,
+ninguno suficiente).
+**Esto alimenta el PAPER 3 y es el prerrequisito del examen ciego del autor.**
+
+### BLOQUE 8 — Exploración con horizonte y progreso *(pendiente)*
+El desacuerdo de conjunto **no está roto** (+19.8% sobre el azar en un estudio de 24 objetivos de
+dic-2026) pero **solo funciona optimizado sobre un horizonte**: la misma señal pasa de 250.9 a 1.8
+al bajar a un paso. Y hay un método de ICLR 2026 que **recompensa el progreso en vez del error**,
+cumple nuestra restricción al 100%, está demostrado a 50 000 pasos, y **esquivaría el 20.7% de G14**
+en vez de arreglarlo.
+**Criterio congelado con potencia calculada ANTES**, como el prerregistro 61.
+
+### BLOQUE 9 — La prueba de una hora que puede reclasificar un órgano reprobado *(pendiente)*
+Ajustar los cinco modelos cuadráticos sobre un buffer con contactos y medir el **R² por dimensión,
+dentro y fuera del radio**. Si dentro es mucho peor y el desacuerdo no sube en consecuencia,
+**tenemos sesgo de aproximación disfrazado de ruido irreducible** — y el 20.7% de `incertidumbre`
+no sería «confunde ruido con ignorancia curable» sino **sesgo del modelo mal clasificado**.
+**Si sale positivo, hay que revisar el INFORME-72 y la ficha de G14 antes de construir encima.**
+
+### BLOQUE 10 — Verificaciones pendientes *(pendiente)*
+- **Leer los dos artículos que el investigador no pudo abrir.** Uno de julio de 2026 sobre
+  protocolos de evolución de hipótesis: **es el único riesgo de que el libro mayor ya exista.**
+- Verificar en fuentes primarias las dos rondas de financiación citadas de segunda mano.
+- **Arreglar la validez evidencial de nuestros 19 daños**: registrar, por cada daño, qué observación
+  podría refutarlo y si llegó antes del primer uso. Hoy el 19/19 no distingue «el detector sonó
+  porque funciona» de «sonó porque el orden fue favorable».
+
+---
+
+## 4. LOS PAPERS, y el idioma en que se escriben
+Tres candidatos, en orden de madurez. **Formato: abstract, introducción con el hueco citado, método,
+criterios preregistrados, resultados con tablas, limitaciones declaradas, y qué NO se afirma.** El
+mismo idioma que los artículos que leímos — y con la honestidad que varios de ellos no tuvieron.
+
+| | título de trabajo | qué afirma | estado |
+|---|---|---|---|
+| **PAPER 1** | El número de condición de la librería como detector de simetría oculta | κ no es un fallo numérico: encadena con Noether. Y el filtro de diversidad separa invariante de variedad atractora | depende del **bloque 2** |
+| **PAPER 2** | La pérdida por píxel subpondera objetos delgados | curva de R² contra fracción de píxeles ocupada, con control de selectividad de sonda | depende de los **bloques 1 y 5** |
+| **PAPER 3** | Un generador de leyes aleatorias con unidades coherentes, y el examen ciego del autor | el primer espacio de leyes que la puerta dimensional puede filtrar, con auditoría de cobertura del prior | depende del **bloque 7** |
+
+**Regla de honestidad en los tres:** cada uno lleva la frase de lo que el protocolo **no puede**
+lograr. La nuestra: *la gramática puede estar fuera de mi lista declarada y seguir dentro de mi prior
+implícito; la auditoría acota lo declarado, no lo latente.*
+
+---
+
+## 5. LO QUE ESPERA LA FIRMA DEL DIRECTOR
+1. **Sustituir «sin herencia» por «herencia declarada, y el descubrimiento medido como corrección
+   del error heredado».** Cambia la promesa del proyecto.
+2. **Autorizar el examen ciego con separación de poderes** — implica que **yo no escribo el
+   evaluador**.
+3. **El envío a Jena.** Acordado para **después** de los bloques, y es un tiro único.
+4. **R19 nivel 2** y **R22**.
+
+## 6. REGISTRO DE AVANCE
+*Cada bloque, al cerrarse, se marca aquí con su número de informe y la fecha. Una sesión nueva lee
+esta tabla para saber dónde está.*
+
+| bloque | estado | informe | fecha |
+|---|---|---|---|
+| 1 panel de métricas | **CERRADO** | INFORME-76 | 10-dic-2026 |
+| 2 κ y Noether | pendiente | — | — |
+| 3 puerta dimensional | pendiente | — | — |
+| 4 CP recalibrado | pendiente | — | — |
+| 5 curva de grosor | pendiente | — | — |
+| 6 ¿lo usa el predictor? | pendiente | — | — |
+| 7 generador con unidades | pendiente | — | — |
+| 8 exploración con horizonte | pendiente | — | — |
+| 9 la prueba de una hora | pendiente | — | — |
+| 10 verificaciones | pendiente | — | — |
