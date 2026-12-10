@@ -1,0 +1,318 @@
+{
+  "prerregistro": 65,
+  "semillas": 15,
+  "exigidas": 12,
+  "probabilidad_del_azar": 0.017578125,
+  "capacidad_de_la_lectura_no_lineal": 16,
+  "semillas_donde_el_keypoint_tiene_mas_selectividad": 13,
+  "selectividad_mediana_keypoint": 0.8078,
+  "selectividad_mediana_pixel": 0.5785,
+  "r2_crudo_mediano_keypoint": 0.8263,
+  "r2_crudo_mediano_pixel": 0.5881,
+  "acuerdo_entre_semillas_keypoint": 0.7783595810502452,
+  "acuerdo_entre_semillas_pixel": 0.6141004904249731,
+  "defecto_heredado": "los dos codificadores llevan publicado que su semilla NO controla la inicializacion de los pesos (CORRECCION-01). Estan sellados, no se tocan, y toda conclusion de aqui arrastra ese defecto",
+  "filas": [
+    {
+      "semilla": 373,
+      "pixel": {
+        "selectividad": 0.2334,
+        "r2_crudo": 0.4214,
+        "r2_de_control": 0.1881,
+        "selectividad_no_lineal": 0.2876,
+        "r2_crudo_no_lineal": 0.48,
+        "r2_de_control_no_lineal": 0.1924
+      },
+      "keypoint": {
+        "selectividad": 0.4643,
+        "r2_crudo": 0.7827,
+        "r2_de_control": 0.3183,
+        "selectividad_no_lineal": 0.6202,
+        "r2_crudo_no_lineal": 0.9149,
+        "r2_de_control_no_lineal": 0.2947
+      }
+    },
+    {
+      "semilla": 379,
+      "pixel": {
+        "selectividad": 0.5677,
+        "r2_crudo": 0.5677,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.6835,
+        "r2_crudo_no_lineal": 0.6835,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "keypoint": {
+        "selectividad": 0.9224,
+        "r2_crudo": 0.9334,
+        "r2_de_control": 0.011,
+        "selectividad_no_lineal": 0.984,
+        "r2_crudo_no_lineal": 0.984,
+        "r2_de_control_no_lineal": 0.0
+      }
+    },
+    {
+      "semilla": 383,
+      "pixel": {
+        "selectividad": 0.6558,
+        "r2_crudo": 0.6558,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.7628,
+        "r2_crudo_no_lineal": 0.7628,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "keypoint": {
+        "selectividad": 0.9411,
+        "r2_crudo": 0.9411,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9945,
+        "r2_crudo_no_lineal": 0.9945,
+        "r2_de_control_no_lineal": 0.0
+      }
+    },
+    {
+      "semilla": 389,
+      "pixel": {
+        "selectividad": 0.555,
+        "r2_crudo": 0.555,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.6702,
+        "r2_crudo_no_lineal": 0.6702,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "keypoint": {
+        "selectividad": 0.1799,
+        "r2_crudo": 0.1799,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.6681,
+        "r2_crudo_no_lineal": 0.6681,
+        "r2_de_control_no_lineal": 0.0
+      }
+    },
+    {
+      "semilla": 397,
+      "pixel": {
+        "selectividad": 0.5629,
+        "r2_crudo": 0.6915,
+        "r2_de_control": 0.1285,
+        "selectividad_no_lineal": 0.6194,
+        "r2_crudo_no_lineal": 0.7358,
+        "r2_de_control_no_lineal": 0.1164
+      },
+      "keypoint": {
+        "selectividad": 0.8078,
+        "r2_crudo": 0.9236,
+        "r2_de_control": 0.1158,
+        "selectividad_no_lineal": 0.839,
+        "r2_crudo_no_lineal": 0.9838,
+        "r2_de_control_no_lineal": 0.1448
+      }
+    },
+    {
+      "semilla": 401,
+      "pixel": {
+        "selectividad": 0.7271,
+        "r2_crudo": 0.7271,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.787,
+        "r2_crudo_no_lineal": 0.787,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "keypoint": {
+        "selectividad": 0.9139,
+        "r2_crudo": 0.9139,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9916,
+        "r2_crudo_no_lineal": 0.9916,
+        "r2_de_control_no_lineal": 0.0
+      }
+    },
+    {
+      "semilla": 409,
+      "pixel": {
+        "selectividad": 0.4418,
+        "r2_crudo": 0.5875,
+        "r2_de_control": 0.1456,
+        "selectividad_no_lineal": 0.4918,
+        "r2_crudo_no_lineal": 0.6486,
+        "r2_de_control_no_lineal": 0.1569
+      },
+      "keypoint": {
+        "selectividad": 0.5829,
+        "r2_crudo": 0.847,
+        "r2_de_control": 0.2641,
+        "selectividad_no_lineal": 0.7093,
+        "r2_crudo_no_lineal": 0.962,
+        "r2_de_control_no_lineal": 0.2527
+      }
+    },
+    {
+      "semilla": 419,
+      "pixel": {
+        "selectividad": 0.7006,
+        "r2_crudo": 0.7006,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.772,
+        "r2_crudo_no_lineal": 0.772,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "keypoint": {
+        "selectividad": 0.9594,
+        "r2_crudo": 0.9594,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9897,
+        "r2_crudo_no_lineal": 0.9897,
+        "r2_de_control_no_lineal": 0.0
+      }
+    },
+    {
+      "semilla": 421,
+      "pixel": {
+        "selectividad": 0.6622,
+        "r2_crudo": 0.6622,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.7166,
+        "r2_crudo_no_lineal": 0.7166,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "keypoint": {
+        "selectividad": 0.401,
+        "r2_crudo": 0.401,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.5229,
+        "r2_crudo_no_lineal": 0.5229,
+        "r2_de_control_no_lineal": 0.0
+      }
+    },
+    {
+      "semilla": 431,
+      "pixel": {
+        "selectividad": 0.5881,
+        "r2_crudo": 0.5881,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.7668,
+        "r2_crudo_no_lineal": 0.7668,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "keypoint": {
+        "selectividad": 0.9001,
+        "r2_crudo": 0.9001,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.979,
+        "r2_crudo_no_lineal": 0.979,
+        "r2_de_control_no_lineal": 0.0
+      }
+    },
+    {
+      "semilla": 433,
+      "pixel": {
+        "selectividad": 0.5785,
+        "r2_crudo": 0.5785,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.6502,
+        "r2_crudo_no_lineal": 0.6502,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "keypoint": {
+        "selectividad": 0.6158,
+        "r2_crudo": 0.6158,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.7824,
+        "r2_crudo_no_lineal": 0.7824,
+        "r2_de_control_no_lineal": 0.0
+      }
+    },
+    {
+      "semilla": 439,
+      "pixel": {
+        "selectividad": 0.3797,
+        "r2_crudo": 0.3797,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.5684,
+        "r2_crudo_no_lineal": 0.5684,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "keypoint": {
+        "selectividad": 0.7447,
+        "r2_crudo": 0.7447,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.8306,
+        "r2_crudo_no_lineal": 0.8306,
+        "r2_de_control_no_lineal": 0.0
+      }
+    },
+    {
+      "semilla": 443,
+      "pixel": {
+        "selectividad": 0.6675,
+        "r2_crudo": 0.6675,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.7188,
+        "r2_crudo_no_lineal": 0.7188,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "keypoint": {
+        "selectividad": 0.8139,
+        "r2_crudo": 0.8139,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9478,
+        "r2_crudo_no_lineal": 0.9478,
+        "r2_de_control_no_lineal": 0.0
+      }
+    },
+    {
+      "semilla": 449,
+      "pixel": {
+        "selectividad": 0.0175,
+        "r2_crudo": 0.5582,
+        "r2_de_control": 0.5407,
+        "selectividad_no_lineal": 0.0186,
+        "r2_crudo_no_lineal": 0.7024,
+        "r2_de_control_no_lineal": 0.6838
+      },
+      "keypoint": {
+        "selectividad": 0.0303,
+        "r2_crudo": 0.8233,
+        "r2_de_control": 0.7931,
+        "selectividad_no_lineal": 0.0407,
+        "r2_crudo_no_lineal": 0.9277,
+        "r2_de_control_no_lineal": 0.887
+      }
+    },
+    {
+      "semilla": 457,
+      "pixel": {
+        "selectividad": 0.7591,
+        "r2_crudo": 0.7591,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9138,
+        "r2_crudo_no_lineal": 0.9138,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "keypoint": {
+        "selectividad": 0.8263,
+        "r2_crudo": 0.8263,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.8913,
+        "r2_crudo_no_lineal": 0.8913,
+        "r2_de_control_no_lineal": 0.0
+      }
+    }
+  ],
+  "ficha": {
+    "aprueba": true,
+    "fallos": [],
+    "selectividad_de_la_verdad": 0.9998,
+    "selectividad_del_ruido": 0.0,
+    "selectividad_del_memorizador": 0.0,
+    "probabilidad_del_azar": 0.017578125
+  },
+  "criterios": {
+    "A_el_control_funciona": true,
+    "B_el_control_no_mata_la_señal": true,
+    "C_distingue_memorizar_de_leer": true,
+    "D_la_ventaja_del_cuello_de_botella_sobrevive": true,
+    "E_las_dos_lecturas_se_reportan": true
+  },
+  "veredicto": "LA VENTAJA DEL CUELLO DE BOTELLA SOBREVIVE AL CONTROL — el keypoint tiene mas selectividad que el pixel en 13 de 15 semillas, con un criterio que el azar pasa el 1.8% de las veces"
+}

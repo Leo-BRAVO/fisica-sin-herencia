@@ -9,6 +9,13 @@ los documentos que esto cita. **Si lees esto en una sesión nueva, empieza por l
 
 ---
 
+## 0. EL ENTORNO YA TIENE SCRIPT DE ARRANQUE
+El entorno **Payphone** instala `torch` (CPU), `opencv-python-headless`, `pybullet`, `scipy` y
+`scikit-learn` al construirse un contenedor nuevo, tras comprobar que el repositorio está presente.
+**Si en una sesión falta una dependencia, instálala y añádela al script del entorno** — no la
+instales en silencio: la siguiente sesión volvería a chocar. Verificado a mano el 10-dic-2026; **sin
+probar en un arranque limpio** hasta la primera tarea programada.
+
 ## 1. PROTOCOLO OBLIGATORIO DE CADA BLOQUE — sin excepción
 
 1. **Pre-vuelo:** `cd codigo && python3 disciplina.py --antes <modulo>`. **ANTES de escribir una
@@ -69,7 +76,7 @@ Lectura obligada antes de empezar: `registros/ANALISIS-ESTRATEGICO-01.md` y
 
 ## 3. LOS BLOQUES
 
-### BLOQUE 1 — El panel de métricas *(pendiente)*
+### BLOQUE 1 — El panel de métricas *(CERRADO — INFORME-76, 10-dic-2026)*
 **Por qué primero:** sin esto, **ninguna conclusión posterior es interpretable**, y hay un trabajo
 de ECCV 2026 que midió un modelo con exactitud humana cuyo desacuerdo con los humanos era del
 26.4% frente al 4.8% entre humanos: estrategia enteramente no humana. **El R² agregado no distingue
@@ -211,7 +218,7 @@ esta tabla para saber dónde está.*
 
 | bloque | estado | informe | fecha |
 |---|---|---|---|
-| 1 panel de métricas | pendiente | — | — |
+| 1 panel de métricas | **CERRADO** | INFORME-76 | 10-dic-2026 |
 | 2 κ y Noether | pendiente | — | — |
 | 3 puerta dimensional | pendiente | — | — |
 | 4 CP recalibrado | pendiente | — | — |

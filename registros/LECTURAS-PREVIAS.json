@@ -21,8 +21,8 @@
       "cuando": "sin marca de tiempo"
     },
     "disciplina": {
-      "huella_del_catalogo": "34fd145cc65c0a61",
-      "errores_en_ese_momento": 26,
+      "huella_del_catalogo": "eec86bee389582e8",
+      "errores_en_ese_momento": 27,
       "cuando": "sin marca de tiempo"
     },
     "contacto2": {
@@ -43,6 +43,11 @@
     "latente_conservado": {
       "huella_del_catalogo": "eec86bee389582e8",
       "errores_en_ese_momento": 27,
+      "cuando": "sin marca de tiempo"
+    },
+    "panel": {
+      "huella_del_catalogo": "4bd7466d6e26fccc",
+      "errores_en_ese_momento": 28,
       "cuando": "sin marca de tiempo"
     }
   }
