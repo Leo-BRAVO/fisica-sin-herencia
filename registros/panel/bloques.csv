@@ -1,7 +1,8 @@
 bloque,nombre,estado,acta
 1,panel de métricas,cerrado,INFORME-76
 2,κ y Noether,cerrado,INFORME-77 + CORRECCIÓN-03
-3,puerta dimensional,pendiente,
+3a,κ invariante a unidades,cerrado,INFORME-78
+3b,diccionario generado,pendiente,
 4,CP recalibrado,pendiente,
 5,curva de grosor,pendiente,
 6,¿lo usa el predictor?,pendiente,

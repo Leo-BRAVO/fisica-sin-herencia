@@ -265,6 +265,29 @@ def datos_publicados_pisados(raiz):
                    "HAY 4 ORGANO(S) DESCONECTADO(S)", "HAY 99 ORGANO(S) DESCONECTADO(S)")
 
 
+def cifra_con_el_exponente_equivocado(raiz):
+    """Daño REAL en potencia, encontrado el 10-dic-2026 escribiendo el INFORME-78: `actas.py`
+    capturaba `\\d+\\.\\d+` y dejaba el exponente fuera, asi que de «4.4e10» comparaba el 4.4. El
+    riesgo no era bloquear de mas, era APROBAR DE MENOS: una mantisa que apareciera en los datos
+    por casualidad validaba una cifra con el exponente equivocado.
+
+    Se crea el ESTADO MALO —una tabla de acta que cita una cifra con un exponente que sus datos no
+    respaldan, pero cuya mantisa SI esta en los datos— y no se toca ningun chequeo. Si el auditor
+    aprueba esto, no esta leyendo exponentes."""
+    ruta = os.path.join(raiz, "resultados", "INFORME-78.md")
+    if not os.path.exists(ruta):
+        return False
+    texto = open(ruta, encoding="utf-8").read()
+    viejo = "| `caida` | 237629009705520.4 | 0.4918099348709104 | sí |"
+    if viejo not in texto:
+        return False
+    # misma mantisa que la razon buena, exponente inventado: 4.918e+30 no esta en los datos
+    nuevo = "| `caida` | 237629009705520.4 | 4.918099348709104e+30 | sí |"
+    with open(ruta, "w", encoding="utf-8") as f:
+        f.write(texto.replace(viejo, nuevo))
+    return True
+
+
 def criterio_que_pasa_el_azar(raiz):
     """Daño REAL, cometido en el prerregistro-60: congelar un criterio de 'k de n' que el azar pasa
     casi una de cada cinco veces. Alli el NULO gano 4 de 5 y anulo el estudio entero.
@@ -311,6 +334,8 @@ MUTACIONES = [
     ("se enmienda un modulo sellado y en uso sin volver a pasar la puerta", "disciplina.py",
      sello_muerto_en_modulo_en_uso),
     ("se pisan los datos que un acta ya publico", "actas.py", datos_publicados_pisados),
+    ("un acta cita una cifra con el exponente equivocado", "actas.py",
+     cifra_con_el_exponente_equivocado),
     ("se congela un criterio de conteo que el azar pasa", "disciplina.py", criterio_que_pasa_el_azar),
     ("un censo llama huerfano a un modulo que el latido ejecuta", "disciplina.py",
      censo_que_solo_mira_importaciones),

@@ -54,6 +54,16 @@
       "huella_del_catalogo": "766260bcfd842a84",
       "errores_en_ese_momento": 30,
       "cuando": "sin marca de tiempo"
+    },
+    "puerta_dimensional": {
+      "huella_del_catalogo": "766260bcfd842a84",
+      "errores_en_ese_momento": 30,
+      "cuando": "sin marca de tiempo"
+    },
+    "unidades": {
+      "huella_del_catalogo": "4133913bf3d2a941",
+      "errores_en_ese_momento": 32,
+      "cuando": "sin marca de tiempo"
     }
   }
 }

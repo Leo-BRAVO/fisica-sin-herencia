@@ -1,0 +1,153 @@
+{
+  "prerregistro": 67,
+  "semillas": [
+    503,
+    509,
+    521,
+    523,
+    541,
+    547,
+    557,
+    563,
+    569,
+    571,
+    577,
+    587,
+    593,
+    599,
+    601
+  ],
+  "betas": [
+    1.0,
+    10.0,
+    100.0,
+    300.0,
+    1000.0,
+    10000.0
+  ],
+  "tope_leido_de_sindy4": 1000000.0,
+  "tope_tonto_de_la_linea_base": 1e+16,
+  "techo_de_variacion": 1e-06,
+  "ordenes_de_separacion_exigidos": 6.0,
+  "minimas_a_favor": 14,
+  "probabilidad_del_azar": 0.00048828125,
+  "peor_variacion_relativa_de_kappa_equilibrada": 0.025949977230757187,
+  "kappa_equilibrada_mediana_por_mundo": {
+    "oscilador": 44111382685.939575,
+    "caida": 237907519540428.4,
+    "amortiguado": 1.4640248130530746,
+    "variedad": 37.47886206555737
+  },
+  "kappa_cruda_mediana_por_mundo_y_beta": {
+    "oscilador": [
+      45703055808.70295,
+      3188894397271.6167,
+      318873405153372.4,
+      2869860900484699.0,
+      3.1887343061779616e+16,
+      3.188734215003569e+18
+    ],
+    "caida": [
+      6.197262908227788e+16,
+      2.7495759781516984e+18,
+      2.7568723488220555e+20,
+      2.480409352064205e+21,
+      2.760566251203784e+22,
+      2.774193571896861e+24
+    ],
+    "amortiguado": [
+      2.0601582169170816,
+      165.44126691370488,
+      16543.187480582477,
+      148888.62147769955,
+      1654317.9333206026,
+      165431792.5185656
+    ],
+    "variedad": [
+      38.11535226872803,
+      885.6702475055198,
+      86112.5369433583,
+      774815.8873693274,
+      8608816.516637098,
+      860879214.6657267
+    ]
+  },
+  "semillas_que_separan": 15,
+  "semillas_con_falso_positivo_de_la_cruda": 15,
+  "aciertos_del_motor_por_guarda_y_beta": {
+    "actual": [
+      7,
+      7,
+      7,
+      7,
+      0,
+      0
+    ],
+    "tonta": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "equilibrada": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ]
+  },
+  "leyes_declaradas_sobre_señal_plana": {
+    "actual": 0,
+    "tonta": 0,
+    "equilibrada": 0
+  },
+  "casos_de_señal_plana": 75,
+  "criterios": {
+    "A_la_kappa_equilibrada_es_invariante": false,
+    "B_separa_con_invariante_de_sin_invariante": true,
+    "C_la_kappa_cruda_da_un_falso_positivo": true,
+    "D_no_cuesta_capacidad_y_la_sostiene": true,
+    "E_la_alucinacion_no_vuelve": true
+  },
+  "aprueba": false,
+  "diagnostico_de_precision": {
+    "eps_de_float64": 2.220446049250313e-16,
+    "uno_partido_por_eps": 4503599627370496.0,
+    "por_mundo": {
+      "oscilador": {
+        "kappa_eq_mediana": 44111381259.81732,
+        "peor_variacion_observada": 1.6075837739478676e-07,
+        "suelo_kappa_por_eps_predicho": 9.794694224533567e-06,
+        "razon_observada_sobre_suelo": 0.016412802044613317,
+        "la_variacion_cabe_en_el_suelo": true
+      },
+      "caida": {
+        "kappa_eq_mediana": 237629009705520.4,
+        "peor_variacion_observada": 0.025949977230757187,
+        "suelo_kappa_por_eps_predicho": 0.05276423957878871,
+        "razon_observada_sobre_suelo": 0.4918099348709104,
+        "la_variacion_cabe_en_el_suelo": true
+      },
+      "amortiguado": {
+        "kappa_eq_mediana": 1.4640248130530744,
+        "peor_variacion_observada": 9.18430713783534e-16,
+        "suelo_kappa_por_eps_predicho": 3.2507881121481273e-16,
+        "razon_observada_sobre_suelo": 2.825255544498202,
+        "la_variacion_cabe_en_el_suelo": true
+      },
+      "variedad": {
+        "kappa_eq_mediana": 37.47886206555831,
+        "peor_variacion_observada": 2.0877300601196098e-13,
+        "suelo_kappa_por_eps_predicho": 8.321979120386638e-15,
+        "razon_observada_sobre_suelo": 25.086941818986613,
+        "la_variacion_cabe_en_el_suelo": false
+      }
+    },
+    "el_fallo_es_de_precision_y_no_de_invariancia": false
+  },
+  "veredicto": "NO SE ADOPTA TAL CUAL — fallan: A_la_kappa_equilibrada_es_invariante. La kappa cruda del amortiguado recorre de 2.06 a 1.65e+08 en el barrido"
+}

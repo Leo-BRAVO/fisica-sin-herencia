@@ -133,9 +133,16 @@ def _cifras_del_acta(texto):
             continue
         if re.search(r"Regla|INFORME|prerregistro|semilla", linea, re.I) and "|" not in linea[1:]:
             continue
-        for m in re.finditer(r"[-+]?\d+\.\d+", linea):     # solo decimales: son mediciones
+        # SOLO DECIMALES, porque son mediciones — Y CON SU EXPONENTE SI LO LLEVAN.
+        # El exponente se añadió el 10-dic-2026, encontrado escribiendo el INFORME-78: la versión
+        # anterior capturaba `\d+\.\d+` y dejaba el exponente fuera, así que de «4.4e10» comparaba
+        # el 4.4 contra los datos. El riesgo NO era bloquear de más: era APROBAR DE MENOS, porque
+        # una mantisa que apareciera en los datos por casualidad validaba una cifra con el
+        # exponente equivocado. El INFORME-77 chocó con esto y lo rodeó escribiendo el número sin
+        # redondear; nadie lo apuntó como defecto del auditor.
+        for m in re.finditer(r"[-+]?\d+\.\d+(?:[eE][-+]?\d+)?", linea):
             n = float(m.group(0))
-            if 1900 < abs(n) < 2100:
+            if 1900 < abs(n) < 2100 and "e" not in m.group(0).lower():
                 continue
             cifras.append(n)
     return cifras

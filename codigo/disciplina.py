@@ -433,6 +433,51 @@ ERRORES = [
         "como_evitarlo": "el paso 7 de la puerta ya lo caza; no borrar ese paso",
         "mecanizado": True,
     },
+    {
+        "id": "sellado-de-oidas",
+        "titulo": "Llamar SELLADO a un modulo sin consultar el registro de sellos",
+        "veces": 1,
+        "incidente": ("el 10-dic-2026, escribiendo unidades.py para el prerregistro-67, llame "
+                      "«SELLADO» a sindy4 dos veces: en el encabezado del modulo y en la seccion "
+                      "8 del prerregistro firmado. NO LO ESTA. El registro tiene 33 modulos "
+                      "sellados y NINGUNO es un motor: sindy2, sindy3 y sindy4 no declaran "
+                      "METODO, asi que no pueden pasar el paso 0 de LA PUERTA. Y sobre esa "
+                      "creencia falsa construi un ARGUMENTO: dije que no editaba sindy4 porque "
+                      "«editarlo mataria su sello». La conclusion era correcta por otras dos "
+                      "razones —las 67 corridas hechas y la Fase 2 que compara los dos motores—, "
+                      "pero la razon que di no existia. Lo descubrio mi propia Regla 31 al buscar "
+                      "la huella y encontrar None, no yo al escribirlo."),
+        "como_evitarlo": ("el estado de un sello se LEE de registros/METODO-SELLOS.json y tiene "
+                          "TRES respuestas, no dos: vigente, MUERTO y SIN SELLO. Colapsarlas en "
+                          "un booleano es lo que permite confundir 'no esta sellado' con 'esta "
+                          "sellado y sano'. Ningun modulo se describe como sellado en prosa sin "
+                          "que un chequeo lo compruebe en la misma corrida"),
+        "mecanizado": True,
+    },
+    {
+        "id": "tolerancia-bajo-el-ruido-numerico",
+        "titulo": "Congelar una tolerancia MAS ESTRECHA que el suelo de ruido numerico de la medida",
+        "veces": 1,
+        "incidente": ("el prerregistro-67 congelo el criterio A: la variacion relativa del numero "
+                      "de condicion EQUILIBRADO a lo largo del barrido de unidades debe quedar "
+                      "por debajo de 1e-6. REPROBO con 2.595e-2. Y no reprobo porque la "
+                      "invariancia fallara: reprobo porque kappa NO SE PUEDE CALCULAR mas fino "
+                      "que kappa*eps. Medido en los cuatro mundos, la variacion observada sigue a "
+                      "kappa*eps a traves de CATORCE ordenes de magnitud: amortiguado 9.2e-16 "
+                      "contra 3.3e-16 predicho; variedad 2.1e-13 contra 8.3e-15; oscilador "
+                      "1.6e-07 contra 9.8e-06; caida 2.6e-02 contra 5.3e-02. El mundo que tumba "
+                      "el criterio tiene kappa 2.4e14, a un factor 19 de 1/eps. EL CRITERIO ERA "
+                      "INSATISFACIBLE POR CONSTRUCCION justo en los mundos interesantes, que son "
+                      "los de kappa grande. Y el umbral NO SE MUEVE despues de ver los datos: eso "
+                      "esta reservado al director. Se publica el fallo y el criterio nuevo va en "
+                      "un prerregistro nuevo."),
+        "como_evitarlo": ("antes de congelar una tolerancia RELATIVA sobre una medida, se calcula "
+                          "el suelo de ruido numerico de esa medida y se comprueba que la "
+                          "tolerancia lo supere. Para un numero de condicion el suelo es "
+                          "kappa*eps, con eps = 2.22e-16 en float64: pedir 1e-6 de estabilidad a "
+                          "un kappa de 1e14 es pedir mas cifras de las que el numero tiene"),
+        "mecanizado": True,
+    },
 ]
 
 
@@ -840,6 +885,112 @@ def d_sello_muerto_en_uso(sellos, importados):
                   for m, vigente in sellos.items() if not vigente and m in importados)
 
 
+def suelo_numerico_de_condicion(kappa_tipico, eps=None):
+    """EL SUELO DE RUIDO de un numero de condicion: kappa*eps. Un kappa se calcula como el
+    cociente del mayor valor singular por el menor, y el menor se obtiene con error relativo del
+    orden de kappa*eps. Pedirle a kappa mas estabilidad relativa que eso es pedirle mas cifras de
+    las que tiene."""
+    import numpy as np                                                     # noqa: PLC0415
+    e = float(np.finfo(float).eps) if eps is None else float(eps)
+    return float(kappa_tipico) * e
+
+
+def d_tolerancia_bajo_el_ruido(tolerancia, kappa_tipico, eps=None):
+    """ERROR nº32 — una tolerancia relativa congelada por debajo del suelo de ruido de la medida.
+    Se le pasan los numeros y no un modulo, para poder examinarlo con datos hechos a mano."""
+    suelo = suelo_numerico_de_condicion(kappa_tipico, eps)
+    if float(tolerancia) >= suelo:
+        return []
+    return [f"la tolerancia {float(tolerancia):.3e} esta POR DEBAJO del suelo de ruido numerico "
+            f"{suelo:.3e} de un kappa de {float(kappa_tipico):.3e}: el criterio no puede aprobar "
+            f"ni con invariancia perfecta, porque el numero no tiene esas cifras"]
+
+
+def estado_de_sello(nombre):
+    """TRES respuestas y no dos: 'vigente', 'muerto' o 'sin sello'. Colapsarlas en un booleano es
+    exactamente lo que permite confundir 'no esta sellado' con 'esta sellado y sano' — error nº31."""
+    import metodo
+    if not os.path.exists(metodo.SELLOS):
+        return "sin sello"
+    guardados = json.load(open(metodo.SELLOS, encoding="utf-8"))
+    ficha = guardados.get(nombre) or {}
+    if "huella" not in ficha:
+        return "sin sello"
+    ruta = os.path.join(BASE, "codigo", f"{nombre}.py")
+    if not os.path.exists(ruta):
+        return "sin sello"
+    return "vigente" if metodo.huella(ruta) == ficha["huella"] else "muerto"
+
+
+# LOS TOKENS DE NEGACION del detector de abajo. Van aqui, nombrados, y no escondidos en una
+# expresion: un detector de prosa cuyo criterio no se puede leer de un vistazo es un detector que
+# nadie va a auditar.
+NIEGAN = ("NO ", " no ", "NUNCA", "nunca", "sin sello", "SIN SELLO", "falso", "FALSO", "ninguno")
+
+# Y LA OTRA EXCEPCION, que me cazo a mi en la primera corrida sobre el repositorio: los CASOS DE
+# PRUEBA de este detector viven en este mismo archivo, y una linea como
+#     afirmaciones_de_sello("# `sindy4`\n# esta SELLADO") == []
+# es, para quien lee el archivo linea a linea, una linea con un nombre entrecomillado y la palabra
+# SELLADO. La funcion hace lo correcto cuando se la llama; el ESCANEO del repositorio no, porque el
+# "\n" es texto literal en el archivo fuente. Es el error nº3 otra vez —probar sobre el objeto de
+# estudio dentro de la propia Regla 31— con otra cara.
+# Se arregla nombrando la excepcion, que es una linea que INVOCA a este detector, y no ampliandola.
+INVOCAN_AL_DETECTOR = ("afirmaciones_de_sello(", "d_sellado_de_oidas(")
+
+
+def afirmaciones_de_sello(texto):
+    """EXTRAE de un texto las afirmaciones «este modulo esta SELLADO», como lista de nombres.
+
+    ES UN DETECTOR DE PROSA, Y LO DICE. El error nº19 —cometido dos veces— es un detector que
+    lee comentarios como si fueran codigo. Aqui la prosa ES el objeto: la afirmacion falsa vivia
+    en un comentario. Por eso el criterio se estrecha a proposito hasta que sea predecible:
+
+      - solo cuenta un nombre entre comillas invertidas, nunca un nombre suelto;
+      - solo en la MISMA linea que la palabra SELLADO, nunca a distancia;
+      - y si la linea NIEGA, no hay afirmacion: decir «sindy4 NO esta sellado» es lo contrario.
+
+    Lo que se escapa con esta regla se escapa, y queda dicho: una afirmacion repartida en dos
+    lineas, o escrita sin comillas, este detector no la ve."""
+    fuera = []
+    for linea in str(texto).splitlines():
+        if "ELLADO" not in linea.upper():
+            continue
+        if any(t in linea for t in NIEGAN):
+            continue
+        if any(t in linea for t in INVOCAN_AL_DETECTOR):
+            continue
+        fuera.extend(re.findall(r"`([A-Za-z_][A-Za-z0-9_]*)`", linea))
+    return fuera
+
+
+def d_sellado_de_oidas(afirmaciones, estados):
+    """ERROR nº31 — un modulo descrito como SELLADO que no tiene sello. `afirmaciones` es una lista
+    de (quien_lo_dice, nombre_afirmado) y `estados` un dict {nombre: 'vigente'|'muerto'|'sin
+    sello'}; se pasan como argumentos para poder examinar el detector con datos hechos a mano, sin
+    tocar el repositorio."""
+    return sorted(f"'{quien}' llama SELLADO a '{nombre}', y su sello esta '{estados[nombre]}': "
+                  f"una razon construida sobre un sello que no existe no es una razon"
+                  for quien, nombre in afirmaciones
+                  if nombre in estados and estados[nombre] != "vigente")
+
+
+def revisar_sellado_de_oidas(verbose=True):
+    """El detector de arriba, aplicado al repositorio de verdad."""
+    modulos = {os.path.basename(a)[:-3] for a in glob.glob(os.path.join(BASE, "codigo", "*.py"))}
+    afirmaciones, estados = [], {}
+    for archivo in sorted(glob.glob(os.path.join(BASE, "codigo", "*.py"))):
+        quien = os.path.basename(archivo)[:-3]
+        for nombre in afirmaciones_de_sello(open(archivo, encoding="utf-8").read()):
+            if nombre in modulos and nombre != quien:
+                afirmaciones.append((quien, nombre))
+                estados.setdefault(nombre, estado_de_sello(nombre))
+    fallos = d_sellado_de_oidas(afirmaciones, estados)
+    if verbose:
+        for f in fallos:
+            print(f"  !!    {f}")
+    return fallos
+
+
 def revisar_sellos(verbose=True):
     """El detector de arriba, aplicado al repositorio de verdad."""
     import metodo
@@ -970,6 +1121,37 @@ def regla31(verbose=True):
     caso("sello-muerto: NO marca un sello muerto en un modulo que NO usa nadie",
          d_sello_muerto_en_uso({"a": False}, set()) == [])
 
+    # ERROR nº31 — y como es un DETECTOR DE PROSA, los casos van por los dos lados y tambien
+    # sobre el EXTRACTOR, que es donde un detector de prosa se equivoca de verdad (error nº19).
+    caso("sellado-de-oidas: MARCA llamar SELLADO a un modulo SIN SELLO",
+         len(d_sellado_de_oidas([("x", "a")], {"a": "sin sello"})) == 1)
+    caso("sellado-de-oidas: MARCA llamar SELLADO a un modulo con el sello MUERTO",
+         len(d_sellado_de_oidas([("x", "a")], {"a": "muerto"})) == 1)
+    caso("sellado-de-oidas: NO marca llamar SELLADO a uno que SI lo esta",
+         d_sellado_de_oidas([("x", "a")], {"a": "vigente"}) == [])
+    caso("extractor: ve la afirmacion cuando el nombre va entre comillas invertidas",
+         afirmaciones_de_sello("# la libreria de `simetria` —SELLADO— se importa") == ["simetria"])
+    caso("extractor: NO ve afirmacion donde la linea NIEGA el sello",
+         afirmaciones_de_sello("# **`sindy3` y `sindy4` NO ESTAN SELLADOS**") == [])
+    caso("extractor: NO ve afirmacion sin un nombre entrecomillado",
+         afirmaciones_de_sello("# este modulo esta SELLADO y no se toca") == [])
+    caso("extractor: NO cruza lineas, y queda dicho que eso se le escapa",
+         afirmaciones_de_sello("# `sindy4`" + chr(10) + "# esta SELLADO") == [])
+    caso("extractor: NO se caza a si mismo al escanear sus propios casos de prueba",
+         afirmaciones_de_sello('  afirmaciones_de_sello("`sindy4` SELLADO")') == [])
+    caso("extractor: y ESA excepcion no tapa una afirmacion de verdad en otra linea",
+         afirmaciones_de_sello("# `sindy4` esta SELLADO") == ["sindy4"])
+    # ERROR nº32 — los dos lados, con los numeros del incidente real que lo produjo
+    caso("tolerancia-bajo-el-ruido: MARCA pedir 1e-6 de estabilidad a un kappa de 2.4e14",
+         len(d_tolerancia_bajo_el_ruido(1e-6, 2.3763e14)) == 1)
+    caso("tolerancia-bajo-el-ruido: NO marca pedir 1e-6 a un kappa de 1.46",
+         d_tolerancia_bajo_el_ruido(1e-6, 1.464) == [])
+    caso("tolerancia-bajo-el-ruido: NO marca una tolerancia JUSTO sobre el suelo",
+         d_tolerancia_bajo_el_ruido(suelo_numerico_de_condicion(1e14), 1e14) == [])
+
+    caso("estado_de_sello da TRES respuestas y no un booleano",
+         estado_de_sello("sindy4") == "sin sello" and estado_de_sello("disciplina") == "sin sello")
+
     caso("el catalogo de errores NO esta vacio", len(ERRORES) > 0)
     caso("todo error del catalogo declara si esta mecanizado",
          all("mecanizado" in e and "incidente" in e for e in ERRORES))
@@ -1045,6 +1227,8 @@ if __name__ == "__main__":
     if revisar_prerregistros(verbose=True):
         malos += 1
     if revisar_sellos(verbose=True):
+        malos += 1
+    if revisar_sellado_de_oidas(verbose=True):
         malos += 1
     if revisar_censos(verbose=True):
         malos += 1
