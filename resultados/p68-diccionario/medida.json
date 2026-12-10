@@ -1,0 +1,207 @@
+{
+  "prerregistro": 68,
+  "semillas": [
+    607,
+    613,
+    617,
+    619,
+    631,
+    641,
+    643,
+    647,
+    653,
+    659,
+    661,
+    673,
+    677,
+    683,
+    691
+  ],
+  "exponentes_declarados": {
+    "x": [
+      1,
+      0
+    ],
+    "v": [
+      1,
+      -1
+    ]
+  },
+  "dimensiones_de_los_objetivos": {
+    "dx/dt": [
+      1,
+      -1
+    ],
+    "dv/dt": [
+      1,
+      -2
+    ]
+  },
+  "presupuesto": 1,
+  "presupuesto_alto": 2,
+  "mu_del_arrastre": 0.3,
+  "grado": 2,
+  "diccionario_generado_k1": {
+    "dx/dt": [
+      "v",
+      "v2"
+    ],
+    "dv/dt": [
+      "x",
+      "v"
+    ]
+  },
+  "diccionario_generado_k2": {
+    "dx/dt": [
+      "x",
+      "v",
+      "x2",
+      "xv",
+      "v2"
+    ],
+    "dv/dt": [
+      "x",
+      "v",
+      "x2",
+      "xv",
+      "v2"
+    ]
+  },
+  "diccionario_a_mano": {
+    "dx/dt": [
+      "x",
+      "v",
+      "x2",
+      "xv",
+      "v2"
+    ],
+    "dv/dt": [
+      "x",
+      "v",
+      "x2",
+      "xv",
+      "v2"
+    ]
+  },
+  "admisibles_dx_dt_k0": [
+    [
+      "v"
+    ]
+  ],
+  "admisibles_dv_dt_k0": [],
+  "admisibles_dv_dt_k1": [
+    [
+      "x",
+      "v"
+    ],
+    [
+      "v2"
+    ],
+    [
+      "x2"
+    ],
+    [
+      "xv"
+    ]
+  ],
+  "admisibles_dv_dt_k2": [
+    [
+      "x",
+      "v",
+      "x2",
+      "xv",
+      "v2"
+    ]
+  ],
+  "aciertos_por_brazo": {
+    "oscilador": {
+      "generado_k1": 15,
+      "generado_k2": 15,
+      "a_mano": 15,
+      "al_azar": 1,
+      "generado_gana_al_azar": 14,
+      "ninguno_de_los_dos": 0
+    },
+    "arrastre": {
+      "generado_k1": 0,
+      "generado_k2": 15,
+      "a_mano": 15,
+      "al_azar": 0,
+      "generado_gana_al_azar": 0,
+      "ninguno_de_los_dos": 15
+    }
+  },
+  "nulo": {
+    "ruido_puro": 0,
+    "barajada": 0
+  },
+  "minimas_a_favor": 14,
+  "probabilidad_del_azar": 0.00048828125,
+  "probabilidad_del_azar_ciego": 0.1,
+  "minimo_que_ningun_sorteo_alcanza": 10,
+  "maximo_que_un_sorteo_puede_sacar": 4,
+  "p_de_que_un_sorteo_llegue_al_minimo": 1.8662024800000012e-07,
+  "p_de_que_un_sorteo_pase_el_maximo": 0.012720483641251007,
+  "criterios": {
+    "A_el_generador_reproduce_el_calculo_exacto": true,
+    "B_el_generado_no_cuesta_capacidad_en_el_oscilador": true,
+    "C_la_puerta_no_es_un_diccionario_pequeño_cualquiera": true,
+    "D_el_presupuesto_cuesta_en_el_arrastre": true,
+    "E_el_nulo_calla": true
+  },
+  "aprueba": true,
+  "enmienda_1_criterio_A": {
+    "A_como_estaba_codificado_comparando_el_ORDEN": false,
+    "A_como_lo_declara_el_prerregistro_comparando_el_CONJUNTO": true,
+    "lo_que_devuelve_el_generador": [
+      [
+        "x",
+        "v"
+      ]
+    ],
+    "lo_que_la_version_codificada_exigia": [
+      [
+        "v",
+        "x"
+      ]
+    ],
+    "porque_no_es_mover_un_umbral": "el prerregistro escribe {x, v} con llaves de conjunto, y la ficha de sanidad de este modulo, escrita antes de correr, ya aceptaba los dos ordenes. No cambia el contenido del criterio"
+  },
+  "empates_de_la_puerta": {
+    "dx/dt_k1": [
+      [
+        "v",
+        "v2"
+      ],
+      [
+        "v",
+        "x2"
+      ],
+      [
+        "v",
+        "xv"
+      ],
+      [
+        "x",
+        "v"
+      ]
+    ],
+    "dv/dt_k1": [
+      [
+        "x",
+        "v"
+      ],
+      [
+        "v2"
+      ],
+      [
+        "x2"
+      ],
+      [
+        "xv"
+      ]
+    ],
+    "regla_de_desempate": "el maximal mas grande; si empatan, el primero alfabeticamente"
+  },
+  "veredicto": "EL DICCIONARIO SE GENERA SIN QUE YO ELIJA NADA Y NO CUESTA CAPACIDAD — el generado con un presupuesto de una constante acierta 15/15 en el oscilador contra 15/15 del diccionario que elegi a mano y 1/15 del azar; y con el presupuesto en uno el arrastre cuadratico queda prohibido (0/15) y con dos se recupera (15/15)"
+}
