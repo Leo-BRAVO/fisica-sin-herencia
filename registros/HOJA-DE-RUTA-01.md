@@ -34,6 +34,28 @@ los documentos que esto cita. **Si lees esto en una sesión nueva, empieza por l
 - **Aflojar un detector después de verlo disparar en contra.** Se arregla el código, no el detector.
 - **Añadir órganos.** De 15, siete pasaron la puerta y dos están reprobados.
 
+### Regla añadida por el director el 10-dic-2026: NO REINVENTAR
+> *«Utiliza lo mejor de repositorios para crear lo que vayas, y mejóralo entendiendo sus problemas.»*
+
+**Antes de escribir un mecanismo, se mira si existe vivo, y se anota su defecto conocido para no
+heredarlo.** Tomamos el **mecanismo**, no la dependencia: si cuesta una GPU que no tenemos, se lee
+el código y se reimplementa en pequeño.
+
+| repositorio | para qué | su problema, medido |
+|---|---|---|
+| **PySR** (muy vivo, commit 23-nov-2026) | **el listón a batir**: único con recuperación no trivial en evaluación ciega (0.29) | su prior es un conjunto de operadores **explícito**, que es su virtud: auditable, a diferencia de un transformer |
+| **lejepa-identifiability** | mide **exactamente nuestro R²(latente→verdad)**, con pruebas formales en Lean | el teorema asume latentes gaussianos; nuestras posiciones no lo son, y el propio paper muestra R² < 0.5 en trayectorias reales |
+| **le-wm** (MIT, 4.7k estrellas) | pérdida de predicción latente, 15M parámetros, una GPU, horas | **no gana en robustez fuera de distribución** frente a un modelo centrado en objetos bien ligado: no sustituir nuestro cuello de botella por un JEPA plano |
+| **lpwm** (MIT, ICLR 2026 Oral) | keypoints con **6 atributos explícitos** (posición, escala, profundidad, transparencia) | **conserva MSE por píxel**: arregla el cuello de botella, no la pérdida. Son ortogonales y no hay que confundirlos en la ablación |
+| **cee-us** | **iCEM multi-paso + desacuerdo de conjunto**: el contacto emerge sin pagarlo | release de 2022 sin mantener, exige GPU, mujoco-py y Ubuntu 20. **Se lee, no se ejecuta** |
+| **RLeXplore** (466 estrellas) | ocho algoritmos de exploración como implementación de referencia | semidormido desde abril de 2025; no declara si corre en CPU ni con estado de baja dimensión |
+| **ai-buckingham** (nov-2026) | Buckingham-Π desde datos por espacio nulo e información mutua | **3 estrellas, 0 forks: nadie lo ha probado.** Y exige credenciales de un modelo de lenguaje |
+| **bucki-data** | incluye **una variante de SINDy para ecuaciones adimensionales** — nuestro caso exacto | 8 commits, dependencias de 2021, sin instrucciones. **Código de paper, no librería** |
+
+**Y la regla dura que de aquí sale:** un transformer preentrenado para regresión simbólica **queda
+descartado como vía principal** — su prior está soldado en los pesos y **la fuga por el autor es
+inauditable por construcción**. En evaluación ciega saca 0.00.
+
 ---
 
 ## 2. EL ESTADO DE PARTIDA, medido el 10-dic-2026
