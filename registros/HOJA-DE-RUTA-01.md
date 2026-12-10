@@ -133,7 +133,25 @@ Resultado en una línea: la κ equilibrada por normas de columna separa igual y 
 **Lo que queda abierto y necesita prerregistro nuevo:** el criterio de invariancia contra el suelo
 κ·eps en vez de contra un número fijo, y la pregunta de si `TOPE_CONDICION` sirve para algo.
 
-#### BLOQUE 3b — El diccionario generado *(pendiente)*
+#### BLOQUE 3b — El diccionario generado *(CERRADO — prerregistro-68, INFORME-79, 10-dic-2026)*
+**Resultado en una línea:** el diccionario generado con un presupuesto de **una** constante
+dimensional acierta **15 de 15** en el oscilador, igual que el que elegí a mano, contra **1 de 15**
+del azar; y con ese presupuesto el arrastre cuadrático queda **prohibido (0 de 15)** y con dos se
+recupera (15 de 15). Con **cero** constantes, la única ley admisible para `dx/dt` es `{v}`: la
+identidad cinemática sale sin postular nada. **Dos cosas pendientes:** la enmienda 1 del criterio A
+es **decisión del director**, y la regla de desempate entre conjuntos maximales **sigue siendo mía**
+y queda declarada como deuda.
+
+#### Lo que el bloque 3b deja planteado, y es grave *(pendiente, prerregistro propio)*
+**¿Cuánto hay que subir el presupuesto para que la puerta dimensional deje de servir de nada?** Con
+k=2 y grado 2 el conjunto admisible **ya es el diccionario completo**: la puerta no prohíbe ni un
+término. Es decir, su poder no es una propiedad suya sino de la **razón entre el presupuesto y el
+número de dimensiones base**. Con dos dimensiones base, k=2 lo permite todo. **Eso predice que la
+puerta se vuelve inútil en cuanto el sistema necesita tantas constantes como dimensiones base
+tiene** — y si es cierto, el método no escala a la física de verdad, donde las constantes abundan.
+Hay que medirlo añadiendo masa como tercera dimensión base y subiendo el grado.
+
+#### El plan original de 3b, para el registro
 Declarar el vector de exponentes de unidades de cada canal medido y **generar** el diccionario como
 todos los monomios dimensionalmente admisibles hasta una cota. **El diccionario deja de ser una
 elección del autor y pasa a ser consecuencia de la instrumentación** — es el arreglo de raíz de la
@@ -281,7 +299,7 @@ esta tabla para saber dónde está.*
 | 1 panel de métricas | **CERRADO** | INFORME-76 | 10-dic-2026 |
 | 2 κ y Noether | **CERRADO** | INFORME-77 + CORRECCIÓN-03 | 10-dic-2026 |
 | 3a κ invariante a unidades | **CERRADO con A REPROBADO** | INFORME-78 | 10-dic-2026 |
-| 3b diccionario generado | pendiente | — | — |
+| 3b diccionario generado | **CERRADO** | INFORME-79 | 10-dic-2026 |
 | 4 CP recalibrado | pendiente | — | — |
 | 5 curva de grosor | pendiente | — | — |
 | 6 ¿lo usa el predictor? | pendiente | — | — |
