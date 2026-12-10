@@ -390,6 +390,40 @@ ERRORES = [
         "mecanizado": False,
     },
     {
+        "id": "medir-una-cantidad-relativa-sobre-la-matriz-centrada",
+        "titulo": "Medir una cantidad RELATIVA sobre la matriz centrada, donde su escala ya no existe",
+        "veces": 4,
+        "incidente": ("simetria.py (prerregistro-66), TRES VECES EN UN SOLO MODULO. El centrado por "
+                      "trayectoria es imprescindible para BUSCAR la direccion casi-nula —convierte "
+                      "'casi constante' en 'casi nulo'— y destruye la escala que cualquier medida "
+                      "RELATIVA necesita. (1) El filtro de diversidad daba rho=3.95 a un invariante "
+                      "y rho=infinito a una variedad atractora: los dos al revés. (2) La constancia "
+                      "fuera de muestra daba 1.3582 sobre el invariante EXACTO del oscilador —cuyo "
+                      "vector hallado era -(x2+v2) con coseno 1.0000 y desviacion 0.000000 sobre la "
+                      "libreria sin centrar— y lo rechazaba, dejando el criterio D en 0 de 5. (3) "
+                      "Y de rebote, mis casos hechos a mano eran degenerados por lo mismo."),
+        "como_evitarlo": ("CENTRAR SIRVE PARA BUSCAR, NUNCA PARA JUZGAR. Toda medida relativa "
+                          "—desviacion partido por escala, cociente de variaciones, cualquier "
+                          "cosa adimensionalizada por su propia magnitud— se computa sobre los "
+                          "datos SIN centrar"),
+        "mecanizado": False,
+    },
+    {
+        "id": "correr-un-estudio-con-la-puerta-cerrada",
+        "titulo": "Lanzar un estudio mientras LA PUERTA marca CERRADA",
+        "veces": 1,
+        "incidente": ("entre la segunda y la tercera corrida del prerregistro-66 lance el estudio "
+                      "con la puerta CERRADA por un nombre pisado en `direccion_nula`. El "
+                      "protocolo dice 'LA PUERTA ABIERTA o no se corre' y lo salte. El resultado "
+                      "no cambio —la tercera corrida da los mismos cinco criterios en verde— pero "
+                      "eso es SUERTE, no metodo: si hubiera cambiado, habria tenido un numero "
+                      "obtenido fuera del protocolo y no lo habria sabido."),
+        "como_evitarlo": ("el veredicto de la puerta se LEE antes de lanzar, y si dice CERRADA no "
+                          "se lanza aunque el fallo parezca cosmetico; un nombre pisado ya ha sido "
+                          "un error real tres veces en este proyecto"),
+        "mecanizado": False,
+    },
+    {
         "id": "variable-muerta",
         "titulo": "Variable que se calcula y no se usa",
         "veces": 2,
