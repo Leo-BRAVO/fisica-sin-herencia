@@ -143,13 +143,18 @@ def bloques():
     """La hoja de ruta: que bloque esta cerrado y cual no."""
     t = _leer(os.path.join(BASE, "registros", "HOJA-DE-RUTA-01.md"))
     filas = []
-    for m in re.finditer(r"^\|\s*(?:\*\*)?(\d+)(?:\*\*)?\s+([^|]+?)\s*\|\s*([^|]+?)\s*\|"
+    # El sufijo de letra se añadio el 10-dic-2026: el bloque 3 se partio en 3a y 3b, y la version
+    # anterior de esta expresion exigia un espacio justo detras del numero, asi que se comia las
+    # DOS filas y el panel mostraba 10 bloques donde hay 11. El extractor se adapta a la hoja de
+    # ruta y no al contrario.
+    for m in re.finditer(r"^\|\s*(?:\*\*)?(\d+)([a-z]?)(?:\*\*)?\s+([^|]+?)\s*\|\s*([^|]+?)\s*\|"
                          r"\s*([^|]*?)\s*\|", t, re.M):
-        num, nombre, est, inf = m.groups()
-        filas.append({"bloque": int(num), "nombre": nombre.replace("**", "").strip(),
+        num, letra, nombre, est, inf = m.groups()
+        filas.append({"bloque": f"{num}{letra}", "nombre": nombre.replace("**", "").strip(),
                       "estado": "cerrado" if "CERRADO" in est.upper() else "pendiente",
                       "acta": inf.replace("—", "").strip()})
-    return sorted(filas, key=lambda f: f["bloque"])
+    return sorted(filas, key=lambda f: (int(re.match(r"\d+", f["bloque"]).group(0)),
+                                        f["bloque"]))
 
 
 def hallazgos():

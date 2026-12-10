@@ -239,9 +239,25 @@
       "incidente": "poder.py tenia `jueces = [11, 12]` que no coincidia con los indices usados, y cerebro.py:115 tiene 'prog'. UNA VARIABLE MUERTA ES UNA AFIRMACION FALSA SOBRE LO QUE HACE EL CODIGO.",
       "como_evitarlo": "el paso 7 de la puerta ya lo caza; no borrar ese paso",
       "mecanizado": true
+    },
+    {
+      "id": "sellado-de-oidas",
+      "titulo": "Llamar SELLADO a un modulo sin consultar el registro de sellos",
+      "veces": 1,
+      "incidente": "el 10-dic-2026, escribiendo unidades.py para el prerregistro-67, llame «SELLADO» a sindy4 dos veces: en el encabezado del modulo y en la seccion 8 del prerregistro firmado. NO LO ESTA. El registro tiene 33 modulos sellados y NINGUNO es un motor: sindy2, sindy3 y sindy4 no declaran METODO, asi que no pueden pasar el paso 0 de LA PUERTA. Y sobre esa creencia falsa construi un ARGUMENTO: dije que no editaba sindy4 porque «editarlo mataria su sello». La conclusion era correcta por otras dos razones —las 67 corridas hechas y la Fase 2 que compara los dos motores—, pero la razon que di no existia. Lo descubrio mi propia Regla 31 al buscar la huella y encontrar None, no yo al escribirlo.",
+      "como_evitarlo": "el estado de un sello se LEE de registros/METODO-SELLOS.json y tiene TRES respuestas, no dos: vigente, MUERTO y SIN SELLO. Colapsarlas en un booleano es lo que permite confundir 'no esta sellado' con 'esta sellado y sano'. Ningun modulo se describe como sellado en prosa sin que un chequeo lo compruebe en la misma corrida",
+      "mecanizado": true
+    },
+    {
+      "id": "tolerancia-bajo-el-ruido-numerico",
+      "titulo": "Congelar una tolerancia MAS ESTRECHA que el suelo de ruido numerico de la medida",
+      "veces": 1,
+      "incidente": "el prerregistro-67 congelo el criterio A: la variacion relativa del numero de condicion EQUILIBRADO a lo largo del barrido de unidades debe quedar por debajo de 1e-6. REPROBO con 2.595e-2. Y no reprobo porque la invariancia fallara: reprobo porque kappa NO SE PUEDE CALCULAR mas fino que kappa*eps. Medido en los cuatro mundos, la variacion observada sigue a kappa*eps a traves de CATORCE ordenes de magnitud: amortiguado 9.2e-16 contra 3.3e-16 predicho; variedad 2.1e-13 contra 8.3e-15; oscilador 1.6e-07 contra 9.8e-06; caida 2.6e-02 contra 5.3e-02. El mundo que tumba el criterio tiene kappa 2.4e14, a un factor 19 de 1/eps. EL CRITERIO ERA INSATISFACIBLE POR CONSTRUCCION justo en los mundos interesantes, que son los de kappa grande. Y el umbral NO SE MUEVE despues de ver los datos: eso esta reservado al director. Se publica el fallo y el criterio nuevo va en un prerregistro nuevo.",
+      "como_evitarlo": "antes de congelar una tolerancia RELATIVA sobre una medida, se calcula el suelo de ruido numerico de esa medida y se comprueba que la tolerancia lo supere. Para un numero de condicion el suelo es kappa*eps, con eps = 2.22e-16 en float64: pedir 1e-6 de estabilidad a un kappa de 1e14 es pedir mas cifras de las que el numero tiene",
+      "mecanizado": true
     }
   ],
-  "mecanizados": 13,
-  "total": 30,
-  "veces_en_total": 43
+  "mecanizados": 15,
+  "total": 32,
+  "veces_en_total": 45
 }

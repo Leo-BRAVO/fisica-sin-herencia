@@ -116,16 +116,44 @@ que era **un hallazgo sin recoger**. Si el bloque confirma la cadena, se publica
 `registros/`, no se reescriben los informes.
 **Esto alimenta el PAPER 1.**
 
-### BLOQUE 3 — La puerta dimensional *(pendiente)*
+### BLOQUE 3 — La puerta dimensional *(PARTIDO EN DOS el 10-dic-2026)*
+**Por qué se partió, y no fue un plan:** el bloque exigía resolver antes un aviso leído —comprobar
+si nuestro arreglo de la invariancia de escala incluyó normalización estadística de columnas—.
+Al comprobarlo apareció un defecto distinto y anterior: `sindy4` mide su número de condición sobre
+la matriz **cruda**, y la condición de una matriz cruda mide la degeneración **multiplicada por lo
+mal elegidas que estén las unidades**. Cambiando sólo la unidad de tiempo, el motor pasa de ver la
+ley a callar. **No se puede generar un diccionario honesto con un estadístico de decisión que las
+unidades pueden voltear**, así que el estadístico va primero.
+
+#### BLOQUE 3a — El número de condición invariante a unidades *(CERRADO con el criterio A REPROBADO — prerregistro-67, INFORME-78, 10-dic-2026)*
+Resultado en una línea: la κ equilibrada por normas de columna separa igual y es invariante, la
+κ cruda da un **falso positivo de conservación en 15 de 15 semillas**, y **la línea base tonta
+—subir el tope a 1e16— empata**. El criterio A reprobó por pedir más cifras de las que un κ de
+2.4e14 tiene: es el **error nº32** del catálogo.
+**Lo que queda abierto y necesita prerregistro nuevo:** el criterio de invariancia contra el suelo
+κ·eps en vez de contra un número fijo, y la pregunta de si `TOPE_CONDICION` sirve para algo.
+
+#### BLOQUE 3b — El diccionario generado *(pendiente)*
 Declarar el vector de exponentes de unidades de cada canal medido y **generar** el diccionario como
 todos los monomios dimensionalmente admisibles hasta una cota. **El diccionario deja de ser una
 elección del autor y pasa a ser consecuencia de la instrumentación** — es el arreglo de raíz de la
 fuga por el autor.
-**Aviso leído, no supuesto:** adimensionalizar con unidades **no** es normalizar columnas
-estadísticamente; hay un caso publicado con 0% de éxito por normalizar. **Revisar si nuestro arreglo
-de la invariancia de escala incluyó normalización.**
+**El aviso ya está resuelto, y la respuesta tiene dos mitades.** Donde **no** muerde: no usamos
+normas de columna para decidir qué monomios son admisibles, sólo para equilibrar el ajuste, y los
+pesos vuelven a sus unidades; mínimos cuadrados es equivariante a escalar columnas. Donde **sí**
+mordía: en el estadístico de la guarda, que es el bloque 3a.
+**La pregunta que 3a le deja a 3b, y que es la buena:** el bloque 3a consigue invariancia a
+unidades **sin declarar ni una unidad**, sacándola de los datos. Entonces, ¿qué compran las
+unidades declaradas **por encima** de eso? Puede que nada para la condición, y sería un resultado
+negativo valioso. Donde no puede comprar nada es gratis: lo que sí promete es **prohibir monomios**,
+y el cálculo a mano dice que con **un solo** constante dimensional libre el diccionario admisible
+del oscilador es `{x, v}` y los términos cuadráticos que yo puse a mano **nunca fueron
+admisibles**. Eso convierte «cuántas constantes dimensionales se permiten» en un presupuesto
+declarable, que es exactamente lo que el libro mayor de herencia debería cobrar.
 **Criterio que puede fallar:** si el diccionario generado no recupera lo que el diccionario a mano
-recuperaba, la puerta dimensional **cuesta capacidad** y se dice con el número.
+recuperaba, la puerta dimensional **cuesta capacidad** y se dice con el número. Y en un sistema
+genuinamente no lineal, un presupuesto de una sola constante **prohibiría la ley verdadera**: ese
+es el coste y hay que medirlo.
 
 ### BLOQUE 4 — Recalibrar CP y añadir el segundo estadístico *(pendiente)*
 Nuestro CP ≥ 3 está publicado con ese nombre desde marzo de 2026, con umbrales **0.3–0.4**, y sus
@@ -206,6 +234,16 @@ que sí las tienen, no sirve; y si inventa preguntas donde no hay sección de Re
 - **Arreglar la validez evidencial de nuestros 19 daños**: registrar, por cada daño, qué observación
   podría refutarlo y si llegó antes del primer uso. Hoy el 19/19 no distingue «el detector sonó
   porque funciona» de «sonó porque el orden fue favorable».
+- **HECHO el 10-dic-2026 (INFORME-78):** `actas.py` no leía el exponente de una cifra en notación
+  científica, así que de «4.4e10» comparaba el 4.4 contra los datos. Podía **aprobar de menos**:
+  una mantisa presente por casualidad validaba un exponente equivocado. Arreglado, y las 30 actas
+  siguen limpias con el auditor corregido. **Daño nº20 añadido a la meta-auditoría** para que la
+  regresión no vuelva en silencio.
+- **Nuevo, abierto por el INFORME-78: ¿para qué sirve `TOPE_CONDICION`?** Sobre el caso del
+  INFORME-54, que es el único que motivó su existencia, su efecto medido es **cero** —la guarda
+  estricta y la laxa declaran las mismas 0 leyes de 75 casos—, y tiene un falso positivo en 15 de
+  15 semillas. Si la respuesta es «para nada», hay una guarda en el corazón del proyecto que sólo
+  hace daño. **Necesita prerregistro propio: no se borra una guarda por un resultado de pasada.**
 
 ---
 
@@ -242,7 +280,8 @@ esta tabla para saber dónde está.*
 |---|---|---|---|
 | 1 panel de métricas | **CERRADO** | INFORME-76 | 10-dic-2026 |
 | 2 κ y Noether | **CERRADO** | INFORME-77 + CORRECCIÓN-03 | 10-dic-2026 |
-| 3 puerta dimensional | pendiente | — | — |
+| 3a κ invariante a unidades | **CERRADO con A REPROBADO** | INFORME-78 | 10-dic-2026 |
+| 3b diccionario generado | pendiente | — | — |
 | 4 CP recalibrado | pendiente | — | — |
 | 5 curva de grosor | pendiente | — | — |
 | 6 ¿lo usa el predictor? | pendiente | — | — |
