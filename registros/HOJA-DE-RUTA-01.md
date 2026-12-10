@@ -92,7 +92,7 @@ la del de píxeles, **nuestra ventaja publicada era de la sonda y no del cuello 
 escribe así.
 **No toca ningún módulo sellado.**
 
-### BLOQUE 2 — El guardián de κ invertido, y el test de Noether *(pendiente)*
+### BLOQUE 2 — El guardián de κ invertido, y el test de Noether *(CERRADO — INFORME-77, 10-dic-2026)*
 **La cadena:** κ explota cuando las columnas del diccionario son casi dependientes sobre los datos,
 es decir cuando existe `Σ cⱼθⱼ(x)` casi constante en las trayectorias — **que es la definición de
 cantidad conservada representable en el diccionario**. Y Noether dice que una simetría continua
@@ -177,6 +177,28 @@ dentro y fuera del radio**. Si dentro es mucho peor y el desacuerdo no sube en c
 no sería «confunde ruido con ignorancia curable» sino **sesgo del modelo mal clasificado**.
 **Si sale positivo, hay que revisar el INFORME-72 y la ficha de G14 antes de construir encima.**
 
+### BLOQUE 11 — LA COLA DE PREGUNTAS ABIERTAS *(pendiente)*
+**Encargo del director el 10-dic-2026, y es un agujero real del proyecto que él vio y yo no:**
+*«deberíamos agregar un proceso que al momento de responder la pregunta sigues y te haces nuevas
+preguntas de la hipótesis y sigues preguntando, probando y mejorando a Diego».*
+
+**Medido:** **24 actas abren una pregunta** en su sección de Regla 18. **Ninguna se cobra nunca.**
+Yo elegía la siguiente a dedo, sin registro. Ejemplos que llevan meses ahí: *«¿cuánto de lo que
+Diego ha elegido explorar lo eligió por ruido y no por ignorancia?»*, *«¿quién decide qué observa
+Diego? Hoy el mundo publica seis columnas porque yo elegí seis»*, *«¿cuántos de nuestros defectos de
+órgano son en realidad defectos de instrumento?»*.
+
+> **La Regla 18 era un ritual de cierre, no un proceso.**
+
+**Qué se construye:** un módulo que extrae **a máquina** la pregunta de Regla 18 de cada acta y
+mantiene una cola en `registros/`, más un **guardián** que exija que cada pregunta esté en uno de
+tres estados: **contestada** (con el informe que la contesta), **encolada** (con el bloque que la
+tomará), o **descartada con razón escrita**. Igual que la deuda de reglas: contada, no olvidada.
+
+**Criterio que puede fallar en contra:** si el extractor no encuentra las preguntas de las 24 actas
+que sí las tienen, no sirve; y si inventa preguntas donde no hay sección de Regla 18, miente.
+**Los dos lados se prueban.**
+
 ### BLOQUE 10 — Verificaciones pendientes *(pendiente)*
 - **Leer los dos artículos que el investigador no pudo abrir.** Uno de julio de 2026 sobre
   protocolos de evolución de hipótesis: **es el único riesgo de que el libro mayor ya exista.**
@@ -219,7 +241,7 @@ esta tabla para saber dónde está.*
 | bloque | estado | informe | fecha |
 |---|---|---|---|
 | 1 panel de métricas | **CERRADO** | INFORME-76 | 10-dic-2026 |
-| 2 κ y Noether | pendiente | — | — |
+| 2 κ y Noether | **CERRADO** | INFORME-77 + CORRECCIÓN-03 | 10-dic-2026 |
 | 3 puerta dimensional | pendiente | — | — |
 | 4 CP recalibrado | pendiente | — | — |
 | 5 curva de grosor | pendiente | — | — |
@@ -228,3 +250,4 @@ esta tabla para saber dónde está.*
 | 8 exploración con horizonte | pendiente | — | — |
 | 9 la prueba de una hora | pendiente | — | — |
 | 10 verificaciones | pendiente | — | — |
+| **11 la cola de preguntas abiertas** | pendiente | — | — |
