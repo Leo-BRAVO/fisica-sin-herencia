@@ -1,0 +1,384 @@
+{
+  "prerregistro": 66,
+  "semillas": 5,
+  "exigidas": 5,
+  "probabilidad_del_azar": 0.03125,
+  "semillas_donde_se_recupera_el_invariante": 5,
+  "invariantes_falsos_en_los_mundos_amortiguados": 0,
+  "semillas_donde_clasifica_bien": 0,
+  "kappa_mediano_conservativo": 44233467526.57221,
+  "kappa_mediano_amortiguado_fuerte": 6.019467829577874,
+  "caida_de_kappa_al_romper_la_simetria": 7348401682.491285,
+  "tope_de_condicion_de_sindy4": 1000000.0,
+  "filas": [
+    {
+      "semilla": 461,
+      "oscilador": {
+        "kappa": 47356951461.350426,
+        "constancia_fuera_de_muestra": 1.3581749820212863,
+        "diversidad": 33642525661.96864,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x2": -1.0,
+          "v2": -1.0
+        },
+        "coseno_con_el_conocido": 0.9999999999999998
+      },
+      "caida": {
+        "kappa": 6.62728411752836e+16,
+        "constancia_fuera_de_muestra": 1.1341336136670568,
+        "diversidad": 3861989829.3066406,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": -1.0,
+          "v2": -0.5
+        },
+        "coseno_con_el_conocido": 0.9999999999999998
+      },
+      "variedad": {
+        "kappa": 17.721418230000882,
+        "constancia_fuera_de_muestra": 4.844967554613754,
+        "diversidad": 0.015235741828379199,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": -0.5024,
+          "v": -0.5107,
+          "x2": 0.0688,
+          "xv": 1.0,
+          "v2": 0.934
+        },
+        "coseno_con_el_conocido": 0.4633511353337793
+      },
+      "amortiguado_suave": {
+        "kappa": 2.6317368898528635,
+        "constancia_fuera_de_muestra": 1.2376111859428398,
+        "diversidad": 0.14521814998926177,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": -0.3054,
+          "v": -0.2859,
+          "x2": 0.4373,
+          "xv": 1.0,
+          "v2": 0.2567
+        }
+      },
+      "amortiguado_fuerte": {
+        "kappa": 5.17356897040603,
+        "constancia_fuera_de_muestra": 1.496254956709826,
+        "diversidad": 0.10492588999255704,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": -0.3955,
+          "v": -0.5783,
+          "x2": 0.2199,
+          "xv": 1.0,
+          "v2": 0.7211
+        }
+      }
+    },
+    {
+      "semilla": 463,
+      "oscilador": {
+        "kappa": 44124391310.382996,
+        "constancia_fuera_de_muestra": 1.7068081159962352,
+        "diversidad": 36042246684.45211,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x2": -1.0,
+          "v2": -1.0
+        },
+        "coseno_con_el_conocido": 0.9999999999999998
+      },
+      "caida": {
+        "kappa": 6.2872542536940456e+16,
+        "constancia_fuera_de_muestra": 1.1326388491487411,
+        "diversidad": 2805856046.8448844,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": 1.0,
+          "v2": 0.5
+        },
+        "coseno_con_el_conocido": 0.9999999999999998
+      },
+      "variedad": {
+        "kappa": 217.91493915474553,
+        "constancia_fuera_de_muestra": 16.623727604902363,
+        "diversidad": 0.024518925650934213,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": -0.2487,
+          "v": -0.2448,
+          "x2": 0.5182,
+          "xv": 1.0,
+          "v2": 0.4825
+        },
+        "coseno_con_el_conocido": 0.2739033540009827
+      },
+      "amortiguado_suave": {
+        "kappa": 2.451082177321788,
+        "constancia_fuera_de_muestra": 1.2340082875362242,
+        "diversidad": 0.12616279625540952,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": 0.2734,
+          "v": 0.3353,
+          "x2": -0.2572,
+          "xv": -1.0,
+          "v2": -0.4925
+        }
+      },
+      "amortiguado_fuerte": {
+        "kappa": 11.667100038171512,
+        "constancia_fuera_de_muestra": 2.4175545953526747,
+        "diversidad": 0.13419301775312198,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": 0.2249,
+          "v": 0.1596,
+          "x2": -0.6746,
+          "xv": -1.0,
+          "v2": -0.3198
+        }
+      }
+    },
+    {
+      "semilla": 467,
+      "oscilador": {
+        "kappa": 44233467526.57221,
+        "constancia_fuera_de_muestra": 1.2923831171397662,
+        "diversidad": 60956717470.3673,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x2": -1.0,
+          "v2": -1.0
+        },
+        "coseno_con_el_conocido": 0.9999999999999998
+      },
+      "caida": {
+        "kappa": 6.275199968497212e+16,
+        "constancia_fuera_de_muestra": 1.1285074553564847,
+        "diversidad": 1749078811.0119724,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": -1.0,
+          "v2": -0.5
+        },
+        "coseno_con_el_conocido": 0.9999999999999998
+      },
+      "variedad": {
+        "kappa": 14.249318043048898,
+        "constancia_fuera_de_muestra": 19.062474684938422,
+        "diversidad": 0.06385680364063631,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": -0.4836,
+          "v": -0.4687,
+          "x2": 0.6897,
+          "xv": 1.0,
+          "v2": 0.3301
+        },
+        "coseno_con_el_conocido": 0.47166680006285555
+      },
+      "amortiguado_suave": {
+        "kappa": 2.4101100512034583,
+        "constancia_fuera_de_muestra": 2.359504241546673,
+        "diversidad": 0.36087152590100685,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": 0.0639,
+          "v": 0.0804,
+          "x2": 0.5099,
+          "xv": 1.0,
+          "v2": 0.2887
+        }
+      },
+      "amortiguado_fuerte": {
+        "kappa": 4.5867212630341365,
+        "constancia_fuera_de_muestra": 2.8559281328167825,
+        "diversidad": 0.38889455431767134,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": -0.5852,
+          "x2": 1.0,
+          "xv": 0.8706,
+          "v2": 0.8466
+        }
+      }
+    },
+    {
+      "semilla": 479,
+      "oscilador": {
+        "kappa": 45137707619.49641,
+        "constancia_fuera_de_muestra": 1.177854094758421,
+        "diversidad": 40672447554.054115,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x2": -1.0,
+          "v2": -1.0
+        },
+        "coseno_con_el_conocido": 0.9999999999999998
+      },
+      "caida": {
+        "kappa": 6.272385244997402e+16,
+        "constancia_fuera_de_muestra": 1.1316924385626583,
+        "diversidad": 1896636563.4361916,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": -1.0,
+          "v2": -0.5
+        },
+        "coseno_con_el_conocido": 0.9999999999999998
+      },
+      "variedad": {
+        "kappa": 97.33501819853424,
+        "constancia_fuera_de_muestra": 5.363116401200584,
+        "diversidad": 0.03141854984478302,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": 0.9975,
+          "v": 0.9901,
+          "x2": 1.0,
+          "xv": 0.7817,
+          "v2": -0.2181
+        },
+        "coseno_con_el_conocido": 0.7372688841024856
+      },
+      "amortiguado_suave": {
+        "kappa": 2.9348167775673986,
+        "constancia_fuera_de_muestra": 1.9346015126045626,
+        "diversidad": 0.187329054636734,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": 0.3137,
+          "v": 0.6542,
+          "xv": -1.0,
+          "v2": -0.9391
+        }
+      },
+      "amortiguado_fuerte": {
+        "kappa": 6.293373874624409,
+        "constancia_fuera_de_muestra": 2.8556054564294917,
+        "diversidad": 0.12524976893205172,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": -0.3345,
+          "v": -0.7488,
+          "x2": -0.1697,
+          "xv": 0.5061,
+          "v2": 1.0
+        }
+      }
+    },
+    {
+      "semilla": 487,
+      "oscilador": {
+        "kappa": 44128400663.31362,
+        "constancia_fuera_de_muestra": 1.271232530542751,
+        "diversidad": 45141573025.25801,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x2": -1.0,
+          "v2": -1.0
+        },
+        "coseno_con_el_conocido": 0.9999999999999998
+      },
+      "caida": {
+        "kappa": 6.3486547122849896e+16,
+        "constancia_fuera_de_muestra": 1.134749815925092,
+        "diversidad": 2792586526.6775723,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": -1.0,
+          "v2": -0.5
+        },
+        "coseno_con_el_conocido": 0.9999999999999998
+      },
+      "variedad": {
+        "kappa": 32.41895283187041,
+        "constancia_fuera_de_muestra": 3.2603446500631437,
+        "diversidad": 0.039321213794437385,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": 0.1217,
+          "v": 0.1253,
+          "x2": -0.405,
+          "xv": -1.0,
+          "v2": -0.5823
+        },
+        "coseno_con_el_conocido": 0.14103424985893148
+      },
+      "amortiguado_suave": {
+        "kappa": 2.6573422542998064,
+        "constancia_fuera_de_muestra": 2.2484361970887368,
+        "diversidad": 0.20960816754784686,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "v": -0.1004,
+          "x2": 0.168,
+          "xv": -0.6937,
+          "v2": -1.0
+        }
+      },
+      "amortiguado_fuerte": {
+        "kappa": 6.019467829577874,
+        "constancia_fuera_de_muestra": 3.511006343510585,
+        "diversidad": 0.15380198080781485,
+        "declara": false,
+        "clase": "ninguno",
+        "combinacion": {
+          "x": 0.0508,
+          "v": 0.1407,
+          "x2": -0.39,
+          "xv": -1.0,
+          "v2": -0.1576
+        }
+      }
+    }
+  ],
+  "ficha": {
+    "aprueba": true,
+    "fallos": [],
+    "kappa_con_dependencia_plantada": 1.294304102228513e+16,
+    "kappa_de_ruido_puro": 1.0729379989037164,
+    "terminos_del_diccionario": [
+      "x",
+      "v",
+      "x2",
+      "xv",
+      "v2"
+    ],
+    "probabilidad_del_azar": 0.03125
+  },
+  "criterios": {
+    "A_se_recupera_el_invariante": true,
+    "B_la_simetria_es_la_causa": true,
+    "C_los_controles_negativos_salen_vacios": true,
+    "D_se_distingue_invariante_de_variedad": false,
+    "E_no_se_toca_sindy4": true
+  },
+  "veredicto": "KAPPA DETECTA LA CONSTRICCION PERO NO LA CLASIFICA — clasifica bien en 0 de 5 y hacian falta 5. El guardian seguiria sin saber si lo que encontro es una ley o un artefacto del sistema"
+}
