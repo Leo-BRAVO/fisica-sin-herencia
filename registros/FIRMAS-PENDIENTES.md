@@ -10,6 +10,8 @@ repositorio. Y una que nunca fue suya para concederla: **mover un umbral despué
 
 **Estado: 0 pendientes — el director firmó las tres el 10 de agosto de 2026 (*"la 1 sí, la 2 sí, la 3 sí a las preguntas"*).**
 
+**11-dic-2026 — OCHO FIRMAS MÁS, y una de ellas cambia la promesa del proyecto.** El director pidió la lista de decisiones con mi recomendación y respondió *«si de acuerdo con tus recomendaciones»*. Entre ellas: la promesa pasa a ser **«herencia declarada, y el descubrimiento medido como corrección del error heredado»** (`CIMIENTOS.md` §1), el **examen ciego con separación de poderes queda autorizado —yo no escribo el evaluador—**, y **el envío a Jena se aplaza** hasta cerrar los bloques 5 al 10. El registro completo, con qué recomendé y con qué razón medida, está en **`registros/FIRMAS-02-DICIEMBRE.md`**.
+
 | Lo que esperaba su palabra | Qué firmó | Dónde quedó |
 |---|---|---|
 | La cláusula **"único apto"** del prereg-35 | **preguntar de nuevo** | `registros/prerregistro-42.md` — criterio congelado y **cinco semillas nuevas**, porque los cinco mundos del 35 quedaron quemados al haber generado la hipótesis |

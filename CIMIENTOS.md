@@ -13,6 +13,30 @@ Las "leyes físicas" humanas no son el universo: son **compresiones humanas de o
 
 **Hipótesis del proyecto:** si un sistema de IA comprime datos experimentales crudos SIN acceso a las teorías humanas, puede encontrar compresiones alternativas — posiblemente mejores — de la misma realidad.
 
+> ### ENMIENDA A LA PROMESA — firmada por el director el 11 de diciembre de 2026
+> **La promesa del proyecto deja de ser «sin herencia» y pasa a ser:**
+>
+> > **Herencia declarada, y el descubrimiento medido como corrección del error heredado.**
+>
+> **Por qué, y está medido.** La herencia no entra sólo por los datos: **entra por el autor**.
+> - El **bloque 3b** (prerregistro 68, INFORME-79) midió que generar el diccionario desde los
+>   exponentes del instrumento y un presupuesto de constantes **reduce** mi intervención —de
+>   *«elijo seis términos sabiendo que la ley del oscilador es cuadrática»* a *«elijo una regla de
+>   desempate»*— pero **no la elimina**: con presupuesto k=1 hay **cuatro** conjuntos maximales para
+>   `dx/dt` y el módulo se queda con el primero alfabéticamente, y esa regla la elegí yo.
+> - El **bloque 11** (prerregistro 69, INFORME-80) midió que **27 de 29 preguntas abiertas** llevaban
+>   meses sin cobrar, porque yo elegía la siguiente a dedo y sin registro.
+>
+> **Qué cambia en la práctica:** el proyecto ya no afirma que el descubridor esté libre de herencia.
+> Afirma que **la herencia se declara, se mide y se cobra**, y que el descubrimiento es la parte que
+> **corrige** el error heredado — una afirmación más modesta y la única que estos datos sostienen.
+>
+> **Qué NO cambia:** las 34 reglas de no-contaminación de abajo siguen en pie, enteras. La enmienda
+> no relaja ninguna: cambia **lo que el proyecto promete**, no lo que se le exige al descubridor.
+> El nombre del repositorio tampoco cambia — eso es R16 y es del director.
+>
+> Registro de la firma: `registros/FIRMAS-02-DICIEMBRE.md`.
+
 **Estado del arte conocido (julio 2026), para no reinventar:**
 - **AI-Newton** (Univ. de Pekín, nov. 2025): redescubre leyes de Newton desde datos crudos, construyendo sus propios conceptos.
 - **Polymathic AI / Walrus / AION-1** (Fundación Simons): modelos fundacionales entrenados sobre datos físicos, no sobre texto. Su dataset "the Well" (15 TB de dinámica de fluidos) es público y gratuito.
