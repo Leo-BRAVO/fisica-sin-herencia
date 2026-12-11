@@ -4,10 +4,13 @@ bloque,nombre,estado,acta
 3a,κ invariante a unidades,cerrado,INFORME-78
 3b,diccionario generado,cerrado,INFORME-79
 4,CP recalibrado,cerrado,INFORME-81
-5,curva de grosor,pendiente,
+5,curva de grosor,cerrado,INFORME-82
 6,¿lo usa el predictor?,pendiente,
 7,generador con unidades,pendiente,
 8,exploración con horizonte,pendiente,
 9,la prueba de una hora,pendiente,
 10,verificaciones,pendiente,
 11,la cola de preguntas abiertas,cerrado,INFORME-80
+12,adoptar la κ equilibrada,pendiente,
+13,¿para qué sirve TOPE_CONDICION?,pendiente,
+14,¿qué compra el bootstrap?,pendiente,

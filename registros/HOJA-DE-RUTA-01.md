@@ -188,7 +188,17 @@ corte único, y se añade la **frecuencia de inclusión** del bootstrap que ya c
 el registro: **presenté CP=3 como un corte con significado y eso es más de lo que la evidencia
 sostiene.**
 
-### BLOQUE 5 — El MSE ponderado por movimiento y la CURVA DE GROSOR *(pendiente)*
+### BLOQUE 5 — El MSE ponderado por movimiento y la CURVA DE GROSOR *(CERRADO con D y E REPROBADOS — INFORME-82, 11-dic-2026)*
+**Hecho:** prerregistro 71, `codigo/grosor.py` (LA PUERTA ABIERTA), INFORME-82. **LO
+PUBLICABLE APRUEBA:** la curva del `Pixel` va de **0.2535** (grosor 1) a **0.7649** (grosor 8),
+salto **0.5114** y **Spearman 1.0 exacto** sobre los seis puntos, con la **misma escena** —al
+grosor 1 es idéntica píxel a píxel a la del prerregistro 57—. **A 64×64 el efecto es MÁS
+fuerte**: el `Pixel` recupera **0.0815** con el brazo de un píxel, y en una semilla sale
+**negativo**. El `Keypoint` sufre menos (sube 0.4098 contra 0.5114) pero **también sufre**: el
+cuello de botella alivia y no resuelve. **EL ARREGLO BARATO REPRUEBA:** ponderar por movimiento
+gana en **3 de 5** semillas y los criterios pedían 5 de 5; y **no se movió el criterio**. La
+cuenta de potencia dice que **ni con quince semillas se zanjaría** si la tasa real fuera 0.6
+(`P(X≥12|15,0.6) = 0.0905`), así que repetir con más semillas NO es el siguiente paso.
 **El bloque más publicable de la semana.** Nadie mide que la pérdida por píxel subpondere objetos
 delgados; nuestro dato (R² de 0.63–0.78 a 0.18–0.39) parece original y **le falta una curva en vez
 de dos puntos**: barrer el grosor del brazo en 5–6 valores contra la fracción de píxeles ocupada.
@@ -296,6 +306,12 @@ no le gana a eso, el aparato entero sobra y hay que decirlo.
   una mantisa presente por casualidad validaba un exponente equivocado. Arreglado, y las 30 actas
   siguen limpias con el auditor corregido. **Daño nº20 añadido a la meta-auditoría** para que la
   regresión no vuelva en silencio.
+- **Nuevo, abierto por el INFORME-82: ¿cuánta de la penalización por delgadez es de la PÉRDIDA y
+  cuánta del MUESTREO de la convolución?** Las dos arquitecturas reducen el lado a la cuarta parte
+  con dos pasos de zancada 2, así que un brazo de un píxel **puede caer entre muestras**. Si el
+  problema fuera sólo de la pérdida, cambiar la zancada no debería importar. **No está medido**, y
+  hasta medirlo la afirmación publicable es *«la pérdida por píxel subpondera objetos delgados EN
+  ESTA ARQUITECTURA»*. Está encolada al bloque 5, que es el que tiene el montaje.
 - **Nuevo, abierto por el INFORME-81: ¿cuántas de nuestras guardas disparan sobre una cantidad que
   NO es invariante a unidades?** El bloque 3a midió que κ cruda no lo es; el bloque 4 midió el
   precio: **un sistema entero abortado en 15 de 15 semillas por un factor de 1.46** sobre un número
@@ -409,7 +425,7 @@ esta tabla para saber dónde está.*
 | 3a κ invariante a unidades | **CERRADO con A REPROBADO** | INFORME-78 | 10-dic-2026 |
 | 3b diccionario generado | **CERRADO** | INFORME-79 | 10-dic-2026 |
 | 4 CP recalibrado | **CERRADO con A, C1 y D REPROBADOS** | INFORME-81 | 11-dic-2026 |
-| 5 curva de grosor | pendiente | — | — |
+| 5 curva de grosor | **CERRADO con D y E REPROBADOS** | INFORME-82 | 11-dic-2026 |
 | 6 ¿lo usa el predictor? | pendiente | — | — |
 | 7 generador con unidades | pendiente | — | — |
 | 8 exploración con horizonte | pendiente | — | — |

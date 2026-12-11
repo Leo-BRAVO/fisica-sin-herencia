@@ -1,0 +1,238 @@
+{
+  "prerregistro": 71,
+  "semillas": [
+    821,
+    823,
+    827,
+    829,
+    839
+  ],
+  "grosores": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "lado": 32,
+  "lado_grande": 64,
+  "grosores_grandes": [
+    1,
+    2
+  ],
+  "piso_del_peso": 0.05,
+  "semilla_del_barajado": 9001,
+  "mejora_minima": 0.1,
+  "salto_minimo_en_la_curva": 0.2,
+  "spearman_minimo": 0.8,
+  "r2_que_abandona": 0.6,
+  "curva_de_grosor_32": {
+    "1": {
+      "fraccion_ocupada": 0.013828,
+      "pixel_mse": [
+        0.3523,
+        0.1868,
+        0.2573,
+        0.1946,
+        0.2766
+      ],
+      "keypoint_softmax": [
+        0.4449,
+        0.1405,
+        0.5151,
+        0.6387,
+        0.4567
+      ]
+    },
+    "2": {
+      "fraccion_ocupada": 0.030348,
+      "pixel_mse": [
+        0.4659,
+        0.4577,
+        0.4638,
+        0.4203,
+        0.4864
+      ],
+      "keypoint_softmax": [
+        0.6862,
+        0.5238,
+        0.7443,
+        0.8035,
+        0.7205
+      ]
+    },
+    "3": {
+      "fraccion_ocupada": 0.048349,
+      "pixel_mse": [
+        0.4637,
+        0.531,
+        0.61,
+        0.5766,
+        0.5822
+      ],
+      "keypoint_softmax": [
+        0.7719,
+        0.7868,
+        0.8442,
+        0.8333,
+        0.7306
+      ]
+    },
+    "4": {
+      "fraccion_ocupada": 0.067988,
+      "pixel_mse": [
+        0.5513,
+        0.5811,
+        0.6878,
+        0.6389,
+        0.6069
+      ],
+      "keypoint_softmax": [
+        0.8232,
+        0.8185,
+        0.8576,
+        0.8427,
+        0.823
+      ]
+    },
+    "6": {
+      "fraccion_ocupada": 0.112543,
+      "pixel_mse": [
+        0.6758,
+        0.7352,
+        0.6533,
+        0.6964,
+        0.784
+      ],
+      "keypoint_softmax": [
+        0.8226,
+        0.8454,
+        0.8765,
+        0.8445,
+        0.8465
+      ]
+    },
+    "8": {
+      "fraccion_ocupada": 0.164468,
+      "pixel_mse": [
+        0.7461,
+        0.744,
+        0.7945,
+        0.7273,
+        0.8126
+      ],
+      "keypoint_softmax": [
+        0.8363,
+        0.855,
+        0.8632,
+        0.8427,
+        0.8479
+      ]
+    }
+  },
+  "curva_media_32": {
+    "1": {
+      "pixel_mse": 0.25352,
+      "keypoint_softmax": 0.43918
+    },
+    "2": {
+      "pixel_mse": 0.45882000000000006,
+      "keypoint_softmax": 0.69566
+    },
+    "3": {
+      "pixel_mse": 0.5527000000000001,
+      "keypoint_softmax": 0.79336
+    },
+    "4": {
+      "pixel_mse": 0.6132000000000001,
+      "keypoint_softmax": 0.8330000000000002
+    },
+    "6": {
+      "pixel_mse": 0.7089400000000001,
+      "keypoint_softmax": 0.8471
+    },
+    "8": {
+      "pixel_mse": 0.7649000000000001,
+      "keypoint_softmax": 0.84902
+    }
+  },
+  "r2_al_grosor_1_con_MSE_plano": [
+    0.3523,
+    0.1868,
+    0.2573,
+    0.1946,
+    0.2766
+  ],
+  "r2_al_grosor_1_con_peso_de_movimiento": [
+    0.2425,
+    0.1984,
+    0.3863,
+    0.3727,
+    0.4336
+  ],
+  "r2_al_grosor_1_con_peso_barajado": [
+    0.1532,
+    0.2435,
+    0.2666,
+    0.198,
+    0.2612
+  ],
+  "curva_64": {
+    "1": {
+      "fraccion_ocupada": 0.007375,
+      "pixel_mse": [
+        -0.0207,
+        0.1005,
+        0.0475,
+        0.2025,
+        0.0776
+      ],
+      "keypoint_softmax": [
+        0.5712,
+        0.6007,
+        0.4949,
+        0.4625,
+        0.5023
+      ]
+    },
+    "2": {
+      "fraccion_ocupada": 0.015135,
+      "pixel_mse": [
+        0.0063,
+        0.3229,
+        0.4098,
+        0.4645,
+        0.2009
+      ],
+      "keypoint_softmax": [
+        0.6833,
+        0.7316,
+        0.5399,
+        0.5544,
+        0.7037
+      ]
+    }
+  },
+  "A_salto_de_pixel_entre_grosor_8_y_1": 0.5114,
+  "A_aprueba": true,
+  "B_spearman_de_pixel": 1.0,
+  "B_aprueba": true,
+  "C_subida_de_pixel": 0.5114,
+  "C_subida_de_keypoint": 0.4098,
+  "C_aprueba": true,
+  "D_semillas_en_que_el_movimiento_gana_al_MSE_plano": 3,
+  "D_aprueba": false,
+  "E_semillas_en_que_el_movimiento_gana_al_BARAJADO": 3,
+  "E_aprueba": false,
+  "F_el_signo_se_mantiene_a_64": true,
+  "F_aprueba": true,
+  "abandono_r2_de_pixel_al_grosor_1": 0.2535,
+  "abandono_se_declara": false,
+  "probabilidad_de_5_de_5": 0.03125,
+  "probabilidad_de_4_de_5_que_NO_se_uso": 0.1875,
+  "parametros_pixel_32": 48089,
+  "parametros_pixel_64": 152537,
+  "lo_que_no_se_afirma": "no se afirma que ponderar por movimiento sea la mejor perdida, ni que el efecto se mantenga a resoluciones de verdad: a 64x64 hay DOS puntos y con dos puntos solo se habla del signo",
+  "nodos_con_experimento_fisico_propio": "0 de 4"
+}
