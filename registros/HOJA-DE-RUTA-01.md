@@ -26,8 +26,9 @@ probar en un arranque limpio** hasta la primera tarea programada.
 3. **El módulo** pasa `python3 metodo.py --modulo <nombre>` → **LA PUERTA ABIERTA** o no se corre.
 4. **Correr con `--salida` a la ruta del acta**, nunca a secas. Error nº25, cometido dos veces.
 5. **Acta** en `resultados/INFORME-NN.md` con las palabras del archivo de datos.
-6. **Los ocho guardianes**, todos: `coherencia`, `actas`, `reglas`, `contratos`, `banco`,
-   `disciplina`, `pruebas`, y `guardianes_de_guardianes`. **Si uno está rojo, no se commitea.**
+6. **Los nueve guardianes**, todos: `coherencia`, `actas`, `reglas`, `contratos`, `banco`,
+   `disciplina`, `pruebas`, `guardianes_de_guardianes`, y **`preguntas`** (desde el INFORME-80).
+   **Si uno está rojo, no se commitea.**
 7. **Commit en `claude/mejoras-diego-3`**, merge a `main` con `--no-ff`, guardianes en main, push.
 8. **Marcar el bloque como hecho en este documento, con el número del informe.**
 
@@ -223,7 +224,15 @@ dentro y fuera del radio**. Si dentro es mucho peor y el desacuerdo no sube en c
 no sería «confunde ruido con ignorancia curable» sino **sesgo del modelo mal clasificado**.
 **Si sale positivo, hay que revisar el INFORME-72 y la ficha de G14 antes de construir encima.**
 
-### BLOQUE 11 — LA COLA DE PREGUNTAS ABIERTAS *(pendiente)*
+### BLOQUE 11 — LA COLA DE PREGUNTAS ABIERTAS *(CERRADO con B REPROBADO — INFORME-80, 10-dic-2026)*
+**Hecho:** `codigo/preguntas.py` (LA PUERTA ABIERTA), prerregistro 69, INFORME-80, y la cola en
+`registros/COLA-DE-PREGUNTAS.json`. **28 actas abren 29 preguntas; 2 estaban contestadas, 26 quedan
+encoladas a un bloque y 1 descartada por no ser medible.** El guardián entra en la lista obligatoria
+y es el **noveno**. **El criterio B reprobó:** el extractor cubre del INFORME-50 en adelante y pierde
+preguntas abiertas de los informes 1 al 49, que las abrían sin formato fijo —el 19 las rotulaba
+«Pregunta nueva que abre», el 45 las ponía en una lista «P1»—. **No se añadió una cuarta regla de
+formato para salvar el criterio.**
+
 **Encargo del director el 10-dic-2026, y es un agujero real del proyecto que él vio y yo no:**
 *«deberíamos agregar un proceso que al momento de responder la pregunta sigues y te haces nuevas
 preguntas de la hipótesis y sigues preguntando, probando y mejorando a Diego».*
@@ -257,6 +266,14 @@ que sí las tienen, no sirve; y si inventa preguntas donde no hay sección de Re
   una mantisa presente por casualidad validaba un exponente equivocado. Arreglado, y las 30 actas
   siguen limpias con el auditor corregido. **Daño nº20 añadido a la meta-auditoría** para que la
   regresión no vuelva en silencio.
+- **Nuevo, abierto por el INFORME-80: ¿cuántas preguntas abiertas hay en los 49 informes anteriores
+  a la Regla 18?** El criterio B del prerregistro 69 probó que hay **al menos dos** —el INFORME-19 y
+  el 45— en formatos que ninguna regla reconoce. Si en 49 actas hubiera otras tantas, la cola cubre
+  el tramo fácil y **deja fuera el histórico entero**, y lo que este proyecto olvida sería más que
+  27 de 29. **Medirlo exige decidir qué cuenta como pregunta abierta en un texto sin formato**, que
+  es justo la decisión que la Regla 18 vino a quitar de mis manos. **No está medido.**
+- **Las 26 preguntas encoladas por el INFORME-80 se cobran en sus bloques**, y el guardián
+  `preguntas` bloquea si alguna pierde su estado. Las que caen aquí, en el bloque 10, son **once**.
 - **Nuevo, abierto por el INFORME-78: ¿para qué sirve `TOPE_CONDICION`?** Sobre el caso del
   INFORME-54, que es el único que motivó su existencia, su efecto medido es **cero** —la guarda
   estricta y la laxa declaran las mismas 0 leyes de 75 casos—, y tiene un falso positivo en 15 de
@@ -289,6 +306,14 @@ implícito; la auditoría acota lo declarado, no lo latente.*
    evaluador**.
 3. **El envío a Jena.** Acordado para **después** de los bloques, y es un tiro único.
 4. **R19 nivel 2** y **R22**.
+5. **¿Debería Diego tener un cuerpo que alcance su mundo?** La abrió el INFORME-57 y llevaba
+   meses sin recoger. **No es una pregunta medible: es una decisión de diseño**, y la cola de
+   preguntas la descartó por eso, anotándola aquí (INFORME-80).
+6. **El criterio B del prerregistro 69 quedó REPROBADO y el guardián se adoptó igual.** El
+   extractor de preguntas cubre del INFORME-50 en adelante y **pierde preguntas abiertas de los
+   informes 1 al 49**, que las abrían sin formato fijo. Si usted considera que un criterio
+   reprobado impide adoptar el módulo, **se retira y se rehace con el histórico dentro**
+   (INFORME-80 §8).
 
 ## 6. REGISTRO DE AVANCE
 *Cada bloque, al cerrarse, se marca aquí con su número de informe y la fecha. Una sesión nueva lee
@@ -307,4 +332,4 @@ esta tabla para saber dónde está.*
 | 8 exploración con horizonte | pendiente | — | — |
 | 9 la prueba de una hora | pendiente | — | — |
 | 10 verificaciones | pendiente | — | — |
-| **11 la cola de preguntas abiertas** | pendiente | — | — |
+| **11 la cola de preguntas abiertas** | **CERRADO con B REPROBADO** | INFORME-80 | 10-dic-2026 |

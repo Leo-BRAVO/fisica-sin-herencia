@@ -288,6 +288,46 @@ def cifra_con_el_exponente_equivocado(raiz):
     return True
 
 
+def pregunta_abierta_que_nadie_recoge(raiz):
+    """Daño REAL, y era el estado NORMAL del proyecto hasta el INFORME-80: un acta abre una pregunta
+    de Regla 18 y nadie la recoge nunca. Veintisiete de veintinueve llevaban meses asi.
+
+    Se crea el ESTADO MALO —se le quita el estado a una fila de la cola, que es exactamente lo que
+    pasaba cuando la cola no existia— y no se toca ningun chequeo. Si `preguntas.py` aprueba esto,
+    la Regla 18 sigue siendo un ritual de cierre y no un proceso."""
+    ruta = os.path.join(raiz, "registros", "COLA-DE-PREGUNTAS.json")
+    if not os.path.exists(ruta):
+        return False
+    datos = json.load(open(ruta, encoding="utf-8"))
+    filas = datos.get("preguntas") or []
+    if not filas:
+        return False
+    filas[0]["estado"] = None
+    with open(ruta, "w", encoding="utf-8") as f:
+        json.dump(datos, f, indent=2, ensure_ascii=False)
+    return True
+
+
+def pregunta_contestada_por_un_informe_inventado(raiz):
+    """El otro lado del mismo guardian: declarar una pregunta CONTESTADA por un informe que no
+    existe. Es la forma comoda de vaciar la cola sin hacer el trabajo — poner 'contestada' y seguir.
+
+    Se crea el ESTADO MALO —una fila que apunta a un informe inexistente— y no se toca ningun
+    chequeo. Si `preguntas.py` aprueba esto, el estado 'contestada' no significa nada."""
+    ruta = os.path.join(raiz, "registros", "COLA-DE-PREGUNTAS.json")
+    if not os.path.exists(ruta):
+        return False
+    datos = json.load(open(ruta, encoding="utf-8"))
+    filas = datos.get("preguntas") or []
+    if not filas:
+        return False
+    filas[-1]["estado"] = "contestada"
+    filas[-1]["contestada_en"] = 999
+    with open(ruta, "w", encoding="utf-8") as f:
+        json.dump(datos, f, indent=2, ensure_ascii=False)
+    return True
+
+
 def criterio_que_pasa_el_azar(raiz):
     """Daño REAL, cometido en el prerregistro-60: congelar un criterio de 'k de n' que el azar pasa
     casi una de cada cinco veces. Alli el NULO gano 4 de 5 y anulo el estudio entero.
@@ -339,6 +379,10 @@ MUTACIONES = [
     ("se congela un criterio de conteo que el azar pasa", "disciplina.py", criterio_que_pasa_el_azar),
     ("un censo llama huerfano a un modulo que el latido ejecuta", "disciplina.py",
      censo_que_solo_mira_importaciones),
+    ("un acta abre una pregunta y nadie la recoge", "preguntas.py",
+     pregunta_abierta_que_nadie_recoge),
+    ("una pregunta se declara contestada por un informe inventado", "preguntas.py",
+     pregunta_contestada_por_un_informe_inventado),
 ]
 
 

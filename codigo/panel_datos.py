@@ -126,16 +126,27 @@ def errores():
 
 
 def preguntas_abiertas():
-    """Las preguntas de Regla 18 que cada acta abre. NADIE LAS COBRA: es el agujero que el director
-    encontro el 10-dic-2026 y el bloque 11 de la hoja de ruta."""
+    """Las preguntas de Regla 18 que cada acta abre, Y EN QUE ESTADO ESTA CADA UNA.
+
+    AQUI HABIA UNA MENTIRA MIA, y la cazo el bloque 11: este extractor tenia su propia expresion
+    regular, suponia UN solo encabezado y una sola linea, y decia 26 cuando son 28. Se perdia el
+    INFORME-58 (encabezado en plural), el 72 ('LA PREGUNTA QUE SIGUE ABIERTA') y las dos preguntas
+    que parten en dos lineas. Ahora NO HAY DOS EXTRACTORES: este panel pregunta al modulo sellado
+    'preguntas', el mismo que el guardian usa para bloquear, y el estado sale de la cola en vez de
+    ser el rotulo fijo 'sin cobrar' que yo escribia a mano."""
+    sys.path.insert(0, os.path.join(BASE, "codigo"))
+    import preguntas as P
+    cola = json.loads(_leer(P.COLA) or '{"preguntas": []}')["preguntas"]
+    estado_de = {c["pregunta"]: c for c in cola}
     filas = []
-    for p in sorted(glob.glob(os.path.join(BASE, "resultados", "INFORME-*.md")), key=_numero):
-        t = _leer(p)
-        m = re.search(r"PREGUNTA QUE ABRE.*?\n+>\s*\*\*(.+?)\*\*", t, re.S)
-        if m:
-            filas.append({"acta": f"INFORME-{_numero(p)}",
-                          "pregunta": re.sub(r"\s+", " ", m.group(1)).strip()[:300],
-                          "estado": "sin cobrar"})
+    for n, ruta in P.actas():
+        for q in P.extraer(ruta):
+            c = estado_de.get(q, {})
+            destino = c.get("contestada_en") or c.get("encolada_en") or ""
+            filas.append({"acta": f"INFORME-{n}",
+                          "pregunta": re.sub(r"\s+", " ", q).strip()[:300],
+                          "estado": c.get("estado") or "SIN ESTADO",
+                          "donde": str(destino)})
     return filas
 
 

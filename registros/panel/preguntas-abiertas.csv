@@ -1,27 +1,31 @@
-acta,pregunta,estado
-INFORME-50,"¿Cuál es la banda de escala en la que el motor ve, y qué campañas nuestras cayeron fuera?",sin cobrar
-INFORME-51,¿Cuánto de lo que Diego ha elegido explorar lo eligió por ruido y no por ignorancia?,sin cobrar
-INFORME-52,¿Cuánta de la atención que Diego ya repartió se fue a televisores?,sin cobrar
-INFORME-53,"Si ninguna de las cuatro arquitecturas codifica el cuerpo, ¿el problema es la arquitectura o es > que el cuerpo no se ve desde donde mira la cámara?",sin cobrar
-INFORME-54,¿A partir de qué variación propia empieza el motor a alucinar?,sin cobrar
-INFORME-55,¿Qué umbral interno del motor se apaga alrededor de 10⁻¹·⁵?,sin cobrar
-INFORME-56,"Si el detector pierde lo que no se mueve, ¿cómo reconocería Diego una parte de su cuerpo que > está inmovilizada?",sin cobrar
-INFORME-57,¿Debería Diego tener un cuerpo que alcance su mundo?,sin cobrar
-INFORME-59,"¿Cuántos de nuestros ""defectos de órgano"" son en realidad defectos de instrumento?",sin cobrar
-INFORME-60,"¿Se puede medir ""ignorancia curable"" sin que el ruido entre en la medida?",sin cobrar
-INFORME-61,¿Quién decide qué observa Diego?,sin cobrar
-INFORME-62,"¿Cuántos mundos hay donde los dos motores callan a la vez, y no porque no haya nada?",sin cobrar
-INFORME-63,"¿Cuánto de lo que Diego ""sabe"" viene de órganos que nadie puede comprobar?",sin cobrar
-INFORME-64,¿Qué haría falta para que Diego SUPIERA que puede pedir?,sin cobrar
-INFORME-65,¿Por qué se construyeron cuatro órganos que nadie llegó a conectar?,sin cobrar
-INFORME-66,¿Cambia todo esto con un brazo articulado en vez de un disco?,sin cobrar
-INFORME-67,¿Por qué se derrumba el softmax espacial en la semilla 263 y no en las otras cuatro?,sin cobrar
-INFORME-69,¿Cuántas de mis «líneas base tontas» son en realidad suposiciones mías?,sin cobrar
-INFORME-70,¿Cuántas listas escritas a mano tiene este proyecto que digan lo mismo dos veces?,sin cobrar
-INFORME-71,¿Cuántos criterios congelados de este proyecto los pasaría una moneda?,sin cobrar
-INFORME-73,¿Qué otras terceras vías hay?,sin cobrar
-INFORME-75,¿Cuántos términos aguanta un buscador de invariantes antes de empezar a fabricarlos?,sin cobrar
-INFORME-76,¿Cuántos de nuestros R² publicados exageran?,sin cobrar
-INFORME-77,¿Cuántos estudios nuestros abortaron por condición y tenían un invariante dentro?,sin cobrar
-INFORME-78,¿Para qué sirve `TOPE_CONDICION`?,sin cobrar
-INFORME-79,¿Cuánto hay que subir el presupuesto para que la puerta dimensional deje de servir de nada?,sin cobrar
+acta,pregunta,estado,donde
+INFORME-50,"¿Cuál es la banda de escala en la que el motor ve, y qué campañas nuestras cayeron fuera?",encolada,10
+INFORME-51,¿Cuánto de lo que Diego ha elegido explorar lo eligió por ruido y no por ignorancia?,encolada,8
+INFORME-52,¿Cuánta de la atención que Diego ya repartió se fue a televisores?,encolada,10
+INFORME-53,"Si ninguna de las cuatro arquitecturas codifica el cuerpo, ¿el problema es la arquitectura o es que el cuerpo no se ve desde donde mira la cámara?",encolada,6
+INFORME-54,¿A partir de qué variación propia empieza el motor a alucinar?,contestada,58
+INFORME-55,¿Qué umbral interno del motor se apaga alrededor de 10⁻¹·⁵?,contestada,58
+INFORME-56,"Si el detector pierde lo que no se mueve, ¿cómo reconocería Diego una parte de su cuerpo que está inmovilizada?",encolada,9
+INFORME-57,¿Debería Diego tener un cuerpo que alcance su mundo?,descartada,
+INFORME-58,¿Cómo se adimensionaliza un sistema con una coordenada no acotada?,encolada,7
+INFORME-58,¿Y cuánto vale un motor que calla?,encolada,4
+INFORME-59,"¿Cuántos de nuestros ""defectos de órgano"" son en realidad defectos de instrumento?",encolada,9
+INFORME-60,"¿Se puede medir ""ignorancia curable"" sin que el ruido entre en la medida?",encolada,8
+INFORME-61,¿Quién decide qué observa Diego?,encolada,6
+INFORME-62,"¿Cuántos mundos hay donde los dos motores callan a la vez, y no porque no haya nada?",encolada,4
+INFORME-63,"¿Cuánto de lo que Diego ""sabe"" viene de órganos que nadie puede comprobar?",encolada,9
+INFORME-64,¿Qué haría falta para que Diego SUPIERA que puede pedir?,encolada,8
+INFORME-65,¿Por qué se construyeron cuatro órganos que nadie llegó a conectar?,encolada,10
+INFORME-66,¿Cambia todo esto con un brazo articulado en vez de un disco?,encolada,5
+INFORME-67,¿Por qué se derrumba el softmax espacial en la semilla 263 y no en las otras cuatro?,encolada,5
+INFORME-69,¿Cuántas de mis «líneas base tontas» son en realidad suposiciones mías?,encolada,10
+INFORME-70,¿Cuántas listas escritas a mano tiene este proyecto que digan lo mismo dos veces?,encolada,10
+INFORME-71,¿Cuántos criterios congelados de este proyecto los pasaría una moneda?,encolada,10
+INFORME-72,¿Cuántas de mis «líneas base tontas» son en realidad suposiciones mías?,encolada,10
+INFORME-73,¿Qué otras terceras vías hay?,encolada,10
+INFORME-75,¿Cuántos términos aguanta un buscador de invariantes antes de empezar a fabricarlos?,encolada,7
+INFORME-76,¿Cuántos de nuestros R² publicados exageran?,encolada,10
+INFORME-77,¿Cuántos estudios nuestros abortaron por condición y tenían un invariante dentro?,encolada,10
+INFORME-78,¿Para qué sirve `TOPE_CONDICION`?,encolada,10
+INFORME-79,¿Cuánto hay que subir el presupuesto para que la puerta dimensional deje de servir de nada?,encolada,7
+INFORME-80,"¿Cuántas preguntas abiertas hay en los 49 informes anteriores a la Regla 18, y qué pasó con ellas?",encolada,10
