@@ -261,6 +261,29 @@ tomará), o **descartada con razón escrita**. Igual que la deuda de reglas: con
 que sí las tienen, no sirve; y si inventa preguntas donde no hay sección de Regla 18, miente.
 **Los dos lados se prueban.**
 
+### BLOQUE 12 — Adoptar la κ equilibrada *(pendiente — AUTORIZADO el 11-dic-2026)*
+Lo autoriza la firma 5. **No se edita `sindy4.py`**: el arreglo va en un módulo nuevo que lo
+importa. Lo que hay que medir con criterio congelado antes de correr: si la κ equilibrada por normas
+de columna **no rompe** lo que hoy funciona —las campañas del oscilador, donde κ cruda es ~9 y nunca
+toca el tope— y **rescata** lo que hoy se aborta. **Línea base tonta obligatoria: subir el tope en
+vez de equilibrar.** El INFORME-78 ya midió que esa línea base **empata** en el caso de su bloque,
+así que no es cómoda. Y el suelo de ruido numérico de la medida se calcula **antes** de congelar
+cualquier tolerancia (error nº32).
+
+### BLOQUE 13 — ¿Para qué sirve `TOPE_CONDICION`? *(pendiente — AUTORIZADO el 11-dic-2026)*
+Lo autoriza la firma 6, y es la pregunta abierta del INFORME-78. Dos medidas en contra ya en el
+registro: efecto **cero** sobre el caso del INFORME-54 (0 leyes de 75 con guarda estricta y laxa), y
+un sistema entero abortado en 15 de 15 (INFORME-81). **La guarda NO se borra por este estudio**: se
+mide qué cazaría una guarda sobre la κ **equilibrada** frente a la cruda, y qué se pierde sin
+ninguna. Depende del bloque 12.
+
+### BLOQUE 14 — ¿Qué compra el bootstrap que no compre un solo número? *(pendiente — AUTORIZADO el 11-dic-2026)*
+Lo autoriza la firma 7, y sale del hallazgo más incómodo del bloque 4: el rival tonto con *k* de
+regalo **empata en limpio y gana en los dos ruidos altos**. Antes de diseñar un piso adaptativo hay
+que medir si los 200 remuestreos por corrida compran algo. **El rival a batir es el ranking de
+magnitudes, y hay que quitarle el regalo**: una regla que estime *k* sin mirar la respuesta. Si CP
+no le gana a eso, el aparato entero sobra y hay que decirlo.
+
 ### BLOQUE 10 — Verificaciones pendientes *(pendiente)*
 - **Leer los dos artículos que el investigador no pudo abrir.** Uno de julio de 2026 sobre
   protocolos de evolución de hipótesis: **es el único riesgo de que el libro mayor ya exista.**
@@ -313,13 +336,39 @@ implícito; la auditoría acota lo declarado, no lo latente.*
 
 ---
 
-## 5. LO QUE ESPERA LA FIRMA DEL DIRECTOR
-1. **Sustituir «sin herencia» por «herencia declarada, y el descubrimiento medido como corrección
-   del error heredado».** Cambia la promesa del proyecto.
-2. **Autorizar el examen ciego con separación de poderes** — implica que **yo no escribo el
-   evaluador**.
-3. **El envío a Jena.** Acordado para **después** de los bloques, y es un tiro único.
-4. **R19 nivel 2** y **R22**.
+## 5. LO QUE ESPERABA LA FIRMA DEL DIRECTOR — **FIRMADO EL 11-dic-2026**
+> El director pidió la lista de decisiones con mi recomendación y respondió **«si de acuerdo con
+> tus recomendaciones»**. Las ocho quedan firmadas, con mi recomendación como contenido de la
+> firma, y el registro completo —qué recomendé y con qué razón medida— está en
+> **`registros/FIRMAS-02-DICIEMBRE.md`**. Revocable con una palabra.
+
+1. ~~Sustituir «sin herencia» por «herencia declarada…»~~ → **FIRMADO.** La promesa del proyecto es
+   ahora **«herencia declarada, y el descubrimiento medido como corrección del error heredado»**.
+   Enmienda escrita en `CIMIENTOS.md` §1. **El nombre del repositorio NO cambia: eso es R16.**
+2. ~~Autorizar el examen ciego con separación de poderes~~ → **FIRMADO.** **Yo no escribo el
+   evaluador, ni el generador de las leyes del examen, ni el baremo.** Hace falta un generador y un
+   evaluador que no vengan de mí; **la evaluación de Jena/ERBench es exactamente eso**, así que el
+   examen ciego y el envío son la misma pieza vista de dos lados.
+3. ~~El envío a Jena~~ → **FIRMADO: todavía NO.** Después de los bloques 5 al 10 **y** con la κ
+   equilibrada adoptada o descartada por medida. Razón: el bloque 4 midió que nuestro mejor
+   estadístico pierde contra un ranking de magnitudes y que el segundo sistema recupera 0 de 15.
+   El listón es 0.29 y cada identificador es un tiro único. **La decisión final sigue siendo suya.**
+4. **R19 nivel 2** y **R22**: siguen reservadas, no mecanizables y no delegadas. **0 de 7 nodos**
+   tienen revisión de doble uso escrita, y `reglas.py` lo cuenta en cada corrida.
+5. ~~La κ equilibrada del prerregistro 67~~ → **FIRMADO: SE ADOPTA**, por prerregistro nuevo y **sin
+   editar `sindy4.py`**. El criterio A no falló porque la invariancia fallara, sino porque congelé
+   una tolerancia **por debajo del suelo de ruido numérico** (error nº32). Precio medido de no
+   adoptarla: **45 corridas de 45** abortadas por un factor de 1.46. → **BLOQUE 12**.
+6. ~~`TOPE_CONDICION`~~ → **FIRMADO: se revisa con prerregistro, la guarda NO se borra.** Dos
+   medidas en contra (efecto cero en el caso que la motivó; un sistema entero abortado) y una razón
+   para no borrarla: quitándola, la caída pasa de 0 de 15 a sólo **2 de 15**. → **BLOQUE 13**.
+7. ~~`PISO_CP`~~ → **FIRMADO: no se mueve.** Ningún piso fijo puede ser el correcto. Y antes de
+   diseñar un piso adaptativo, se mide **qué compra el bootstrap de 200 remuestreos que no compre el
+   único número de regalo del rival tonto**. → **BLOQUE 14**.
+8. **R16 (repositorio y panel públicos)** → **FIRMADO: siguen privados.** No hay nada que publicar:
+   «nodos con experimento físico propio, 0 de 4».
+
+### LAS TRES QUE EL DIRECTOR DELEGÓ A MI CRITERIO EL 11-dic-2026
 5. **¿Debería Diego tener un cuerpo que alcance su mundo?** La abrió el INFORME-57 y llevaba
    meses sin recoger. **No es una pregunta medible: es una decisión de diseño**, y la cola de
    preguntas la descartó por eso, anotándola aquí (INFORME-80).
@@ -367,3 +416,6 @@ esta tabla para saber dónde está.*
 | 9 la prueba de una hora | pendiente | — | — |
 | 10 verificaciones | pendiente | — | — |
 | **11 la cola de preguntas abiertas** | **CERRADO con B REPROBADO** | INFORME-80 | 10-dic-2026 |
+| 12 adoptar la κ equilibrada | pendiente — **autorizado** | — | — |
+| 13 ¿para qué sirve TOPE_CONDICION? | pendiente — **autorizado** | — | — |
+| 14 ¿qué compra el bootstrap? | pendiente — **autorizado** | — | — |
