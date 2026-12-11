@@ -208,7 +208,29 @@ piso. A 32×32 en gris con fondo estático es casi flujo óptico exacto y **cues
 a 64×64 para mostrar que la tendencia se mantiene.
 **Esto alimenta el PAPER 2.**
 
-### BLOQUE 6 — Del «¿existe el invariante?» al «¿lo USA el predictor?» *(pendiente)*
+### BLOQUE 6 — Del «¿existe el invariante?» al «¿lo USA el predictor?» *(ABANDONADO por su propia condición — INFORME-84, 11-dic-2026)*
+**Hecho y abandonado:** prerregistro 73, `codigo/usa.py` (LA PUERTA ABIERTA), INFORME-84.
+**La condición de abandono estaba escrita antes de correr y se cumplió en la forma más
+extrema: 0 de 12 modelos decodifican el invariante, con R² NEGATIVO en los doce.**
+**La causa es mía y es instructiva: el arreglo de un defecto creó el siguiente.** La ficha
+cerró LA PUERTA con razón —el «fuera de distribución» se solapaba con el de dentro— y mi
+arreglo (llevar cada trayectoria a energía uno) dejó el invariante **constante, con
+desviación 1.603e-11**: no había nada que decodificar. **La tensión era cuantificable de
+antemano:** con un factor `f`, el fuera es disjunto si y sólo si **f²·mín(E) > máx(E)**, o
+sea **f > 2.4** con los números medidos, y congelé f = 2. **NO subí el factor para salvarlo.**
+El arreglo va al **BLOQUE 15**, con prerregistro nuevo y módulo nuevo que importa a `usa.py`,
+y la desigualdad irá **en la ficha** para que no se pueda correr con un factor inválido.
+**Lo que queda y se reutiliza tal cual:** la ablación probada por los dos lados (ablar la
+dirección cero no cambia nada, ablar una unitaria sí, deja la componente constante y no toca
+lo ortogonal) y el nulo por permutación (ρ>0.99 con p<0.02 sobre relación perfecta; ρ=0 con
+p>0.5 sobre ninguna). Y un **error nº33** nuevo en el catálogo, con detector y daño propios.
+
+### BLOQUE 15 — ¿Lo USA el predictor? (segundo intento, con la desigualdad en la ficha) *(pendiente)*
+Lo abre el INFORME-84. Mismo diseño que el prerregistro 73, con **tres** arreglos: (1) el
+factor fuera de distribución cumple **f²·mín(E) > máx(E)**, comprobado en la ficha; (2) las
+energías de entrenamiento **varían** y el objetivo de la sonda pasa por
+`disciplina.d_objetivo_sin_varianza` antes de juzgar nada; (3) el módulo **importa** a
+`usa.py` en vez de copiarlo, que es la regla de la casa para los sellados.
 En 12 modelos el invariante es decodificable con R² = 1.00 y en la mitad **es causalmente inerte**;
 la decodificabilidad **no predice nada** y la brecha de uso predice la exactitud fuera de
 distribución con r = +0.97. Se mide **sobrescribiendo esa dirección en las activaciones** y viendo
@@ -316,6 +338,13 @@ no le gana a eso, el aparato entero sobra y hay que decirlo.
   una mantisa presente por casualidad validaba un exponente equivocado. Arreglado, y las 30 actas
   siguen limpias con el auditor corregido. **Daño nº20 añadido a la meta-auditoría** para que la
   regresión no vuelva en silencio.
+- **Nuevo, abierto por el INFORME-84: ¿cuántas de nuestras fichas de sanidad comprueban que la
+  cantidad medida TENGA VARIANZA?** La del prerregistro 73 no lo hacía, y dejó pasar un
+  entrenamiento donde el objetivo era constante con desviación **1.603e-11**. Es el error nº28
+  —«aprueba sobre vacío»— una vuelta más adentro: **no es una lista vacía, es una lista llena de
+  valores idénticos**, que para una regresión es lo mismo. El detector ya existe
+  (`d_objetivo_sin_varianza`, error nº33, con su daño de meta-auditoría) **pero nadie ha repasado
+  las fichas anteriores.** No está medido.
 - **Nuevo, abierto por el INFORME-83: ¿hay en el repositorio alguna corrida real que caiga en el
   "caso B"?** La ENMIENDA 1 del INFORME-83 midió que la guarda tonta **pierde** una colinealidad real
   con las columnas ya bien escaladas (κ = 1.83833e+08, por debajo de su tope de 1e16) y que la
@@ -443,7 +472,8 @@ esta tabla para saber dónde está.*
 | 3b diccionario generado | **CERRADO** | INFORME-79 | 10-dic-2026 |
 | 4 CP recalibrado | **CERRADO con A, C1 y D REPROBADOS** | INFORME-81 | 11-dic-2026 |
 | 5 curva de grosor | **CERRADO con D y E REPROBADOS** | INFORME-82 | 11-dic-2026 |
-| 6 ¿lo usa el predictor? | pendiente | — | — |
+| 6 ¿lo usa el predictor? | **ABANDONADO por su propia condición** | INFORME-84 | 11-dic-2026 |
+| 15 ¿lo usa el predictor? (2º intento) | pendiente | — | — |
 | 7 generador con unidades | pendiente | — | — |
 | 8 exploración con horizonte | pendiente | — | — |
 | 9 la prueba de una hora | pendiente | — | — |

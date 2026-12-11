@@ -14,3 +14,4 @@ INFORME-80,"ACTA DEL PRERREGISTRO 69: la cola existe y el guardián muerde, pero
 INFORME-81,"ACTA DEL PRERREGISTRO 70: ningún piso fijo de CP puede ser el correcto, y el rival tonto nos gana","`A_aprueba: false`,",a favor
 INFORME-82,"ACTA DEL PRERREGISTRO 71: la pérdida por píxel subpondera objetos delgados, y está medido en curva; el arreglo",`A_aprueba: true` con,a favor
 INFORME-83,"ACTA DEL PRERREGISTRO 72: la guarda de hoy está demostrablemente mal, y lo que el barrido NO puede decir es qu","`A_aprueba: true`, `B1_aprueba: true`,",a favor
+INFORME-84,"ACTA DEL PRERREGISTRO 73: ESTUDIO ABANDONADO por su propia condición de abandono, y el arreglo de un defecto c","`abandono_se_declara: true`,",a favor

@@ -478,7 +478,62 @@ ERRORES = [
                           "un kappa de 1e14 es pedir mas cifras de las que el numero tiene"),
         "mecanizado": True,
     },
+    {
+        "id": "arreglo-que-destruye-la-varianza",
+        "titulo": "Arreglar un defecto del montaje DESTRUYENDO la variacion que la medida necesitaba",
+        "veces": 1,
+        "incidente": ("el prerregistro-73 quedo ABANDONADO por esto (INFORME-84). La ficha de "
+                      "sanidad cerro LA PUERTA con razon: el rango de energia del 'fuera de "
+                      "distribucion' se solapaba con el de dentro, porque las cinco trayectorias "
+                      "tenian energias 0.7551, 0.4938, 2.8449, 1.1835 y 1.3093 y el factor 2 no "
+                      "bastaba. ARREGLE ESO llevando cada trayectoria a energia UNO, y con ello "
+                      "deje el invariante CONSTANTE en todo el entrenamiento: desviacion 1.603e-11. "
+                      "La sonda no tenia nada que decodificar y su R2 salio NEGATIVO en los doce "
+                      "modelos. El guardian cazo el primer defecto y NO PODIA cazar el segundo, "
+                      "porque la ficha comprobaba que los rangos fueran disjuntos y NO que la "
+                      "señal tuviera varianza. Es el error nº28 —'aprueba sobre vacio'— una vuelta "
+                      "mas adentro: no es una lista vacia, es una lista llena de valores "
+                      "IDENTICOS, que para una regresion es lo mismo. Y la tension era "
+                      "cuantificable de antemano: con un factor f el fuera es disjunto si y solo "
+                      "si f^2 * min(E) > max(E), o sea f > 2.4 con los numeros medidos, y yo "
+                      "congele f = 2."),
+        "como_evitarlo": ("cuando se arregla un defecto del montaje, se comprueba que el arreglo no "
+                          "destruya la VARIACION de la cantidad que se mide: toda cantidad que se "
+                          "use como objetivo de una regresion pasa por d_objetivo_sin_varianza() "
+                          "ANTES de juzgar nada, y si su rango relativo no supera el suelo "
+                          "declarado, la medida no existe y la ficha reprueba"),
+        "mecanizado": True,
+    },
 ]
+
+# EL SUELO DE VARIACION RELATIVA por debajo del cual un objetivo de regresion no es un objetivo:
+# su R2 mide ruido numerico. 1e-6 es holgado a proposito — el caso que lo motivo tenia 5.6e-11.
+SUELO_DE_VARIACION = 1e-6
+
+
+def d_objetivo_sin_varianza(nombre, y, suelo=SUELO_DE_VARIACION):
+    """UN OBJETIVO DE REGRESION SIN VARIACION. Mecaniza el error 'arreglo-que-destruye-la-varianza'.
+
+    Es el error nº28 una vuelta mas adentro: una lista llena de valores IDENTICOS no esta vacia,
+    pero para una regresion es lo mismo que si lo estuviera — su suma de cuadrados centrada es
+    cero, y el R2 fuera de muestra sale negativo ajustando ruido.
+
+    Se mide el rango RELATIVO a la escala del propio objetivo, no la desviacion absoluta: un
+    objetivo que vale 1e-9 en todas partes y varia 1e-12 SI tiene variacion relativa."""
+    # EN PYTHON PURO, SIN NUMPY, y no es un capricho: este guardian corre en el paso 0.5 de LA
+    # PUERTA sobre cada modulo, y añadirle una dependencia pesada lo haria mas fragil que el codigo
+    # que vigila.
+    valores = [float(v) for v in (y if hasattr(y, "__iter__") else [y])]
+    if not valores:
+        return [f"'{nombre}' es un objetivo VACIO: no hay nada que ajustar"]
+    escala = max(abs(v) for v in valores)
+    if escala == 0.0:
+        return [f"'{nombre}' es identicamente cero: no hay nada que ajustar"]
+    relativa = (max(valores) - min(valores)) / escala
+    if relativa <= float(suelo):
+        return [f"'{nombre}' no varia: rango relativo {relativa:.3e}, por debajo del suelo "
+                f"{float(suelo):.0e}. Una regresion contra el no mide nada y su R2 sera ruido"]
+    return []
 
 
 # MODULOS CON UN DEFECTO CONOCIDO, PUBLICADO Y NO REPARABLE SIN MATAR SU SELLO.
@@ -1107,6 +1162,17 @@ def regla31(verbose=True):
     caso("potencia: NO marca un '4 de 5' que esta en PROSA, no en un criterio",
          d_criterio_sin_potencia("acusaria a 4 de 5 organos por una razon ajena", numero=61) == [])
 
+    caso("sin-varianza: MARCA un objetivo CONSTANTE — el caso del INFORME-84",
+         len(d_objetivo_sin_varianza("E", [1.0] * 50)) == 1)
+    caso("sin-varianza: MARCA un objetivo con variacion por debajo del suelo",
+         len(d_objetivo_sin_varianza("E", [1.0, 1.0 + 1e-11, 1.0])) == 1)
+    caso("sin-varianza: NO marca un objetivo que SI varia",
+         d_objetivo_sin_varianza("E", [0.4938, 1.1835, 2.8449]) == [])
+    caso("sin-varianza: mide el rango RELATIVO — un objetivo diminuto que varia NO se marca",
+         d_objetivo_sin_varianza("E", [1e-9, 2e-9, 3e-9]) == [])
+    caso("sin-varianza: MARCA un objetivo vacio", len(d_objetivo_sin_varianza("E", [])) == 1)
+    caso("sin-varianza: MARCA un objetivo identicamente cero",
+         len(d_objetivo_sin_varianza("E", [0.0, 0.0])) == 1)
     caso("huerfano-que-corre: MARCA a un huerfano que un workflow ejecuta",
          len(d_huerfano_que_si_corre(["a"], {"a"})) == 1)
     caso("huerfano-que-corre: NO marca a un huerfano que nadie ejecuta",

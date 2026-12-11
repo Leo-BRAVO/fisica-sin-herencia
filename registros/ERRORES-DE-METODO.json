@@ -255,9 +255,17 @@
       "incidente": "el prerregistro-67 congelo el criterio A: la variacion relativa del numero de condicion EQUILIBRADO a lo largo del barrido de unidades debe quedar por debajo de 1e-6. REPROBO con 2.595e-2. Y no reprobo porque la invariancia fallara: reprobo porque kappa NO SE PUEDE CALCULAR mas fino que kappa*eps. Medido en los cuatro mundos, la variacion observada sigue a kappa*eps a traves de CATORCE ordenes de magnitud: amortiguado 9.2e-16 contra 3.3e-16 predicho; variedad 2.1e-13 contra 8.3e-15; oscilador 1.6e-07 contra 9.8e-06; caida 2.6e-02 contra 5.3e-02. El mundo que tumba el criterio tiene kappa 2.4e14, a un factor 19 de 1/eps. EL CRITERIO ERA INSATISFACIBLE POR CONSTRUCCION justo en los mundos interesantes, que son los de kappa grande. Y el umbral NO SE MUEVE despues de ver los datos: eso esta reservado al director. Se publica el fallo y el criterio nuevo va en un prerregistro nuevo.",
       "como_evitarlo": "antes de congelar una tolerancia RELATIVA sobre una medida, se calcula el suelo de ruido numerico de esa medida y se comprueba que la tolerancia lo supere. Para un numero de condicion el suelo es kappa*eps, con eps = 2.22e-16 en float64: pedir 1e-6 de estabilidad a un kappa de 1e14 es pedir mas cifras de las que el numero tiene",
       "mecanizado": true
+    },
+    {
+      "id": "arreglo-que-destruye-la-varianza",
+      "titulo": "Arreglar un defecto del montaje DESTRUYENDO la variacion que la medida necesitaba",
+      "veces": 1,
+      "incidente": "el prerregistro-73 quedo ABANDONADO por esto (INFORME-84). La ficha de sanidad cerro LA PUERTA con razon: el rango de energia del 'fuera de distribucion' se solapaba con el de dentro, porque las cinco trayectorias tenian energias 0.7551, 0.4938, 2.8449, 1.1835 y 1.3093 y el factor 2 no bastaba. ARREGLE ESO llevando cada trayectoria a energia UNO, y con ello deje el invariante CONSTANTE en todo el entrenamiento: desviacion 1.603e-11. La sonda no tenia nada que decodificar y su R2 salio NEGATIVO en los doce modelos. El guardian cazo el primer defecto y NO PODIA cazar el segundo, porque la ficha comprobaba que los rangos fueran disjuntos y NO que la señal tuviera varianza. Es el error nº28 —'aprueba sobre vacio'— una vuelta mas adentro: no es una lista vacia, es una lista llena de valores IDENTICOS, que para una regresion es lo mismo. Y la tension era cuantificable de antemano: con un factor f el fuera es disjunto si y solo si f^2 * min(E) > max(E), o sea f > 2.4 con los numeros medidos, y yo congele f = 2.",
+      "como_evitarlo": "cuando se arregla un defecto del montaje, se comprueba que el arreglo no destruya la VARIACION de la cantidad que se mide: toda cantidad que se use como objetivo de una regresion pasa por d_objetivo_sin_varianza() ANTES de juzgar nada, y si su rango relativo no supera el suelo declarado, la medida no existe y la ficha reprueba",
+      "mecanizado": true
     }
   ],
-  "mecanizados": 15,
-  "total": 32,
-  "veces_en_total": 45
+  "mecanizados": 16,
+  "total": 33,
+  "veces_en_total": 46
 }

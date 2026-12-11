@@ -288,6 +288,27 @@ def cifra_con_el_exponente_equivocado(raiz):
     return True
 
 
+def detector_de_varianza_sin_dientes(raiz):
+    """Daño REAL, y es el que ABANDONO el prerregistro-73 (INFORME-84): un objetivo de regresion sin
+    variacion. Alli el invariante quedo constante con desviacion 1.603e-11 y el R2 de la sonda salio
+    NEGATIVO en los doce modelos, y ninguna ficha lo cazaba.
+
+    Se crea el ESTADO MALO —se sube el suelo de variacion de `disciplina.py` a 0.0, que es como
+    apagar el detector sin borrarlo— y no se toca ningun chequeo. La Regla 31 de disciplina exige
+    que marque un objetivo CONSTANTE; con el suelo en cero no lo marca. Si disciplina aprueba esto,
+    su detector de varianza es decorativo."""
+    ruta = os.path.join(raiz, "codigo", "disciplina.py")
+    if not os.path.exists(ruta):
+        return False
+    texto = open(ruta, encoding="utf-8").read()
+    viejo = "SUELO_DE_VARIACION = 1e-6"
+    if viejo not in texto:
+        return False
+    with open(ruta, "w", encoding="utf-8") as f:
+        f.write(texto.replace(viejo, "SUELO_DE_VARIACION = 0.0"))
+    return True
+
+
 def pregunta_abierta_que_nadie_recoge(raiz):
     """Daño REAL, y era el estado NORMAL del proyecto hasta el INFORME-80: un acta abre una pregunta
     de Regla 18 y nadie la recoge nunca. Veintisiete de veintinueve llevaban meses asi.
@@ -383,6 +404,8 @@ MUTACIONES = [
      pregunta_abierta_que_nadie_recoge),
     ("una pregunta se declara contestada por un informe inventado", "preguntas.py",
      pregunta_contestada_por_un_informe_inventado),
+    ("el detector de varianza se queda sin dientes", "disciplina.py",
+     detector_de_varianza_sin_dientes),
 ]
 
 
