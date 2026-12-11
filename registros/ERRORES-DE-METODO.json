@@ -263,9 +263,17 @@
       "incidente": "el prerregistro-73 quedo ABANDONADO por esto (INFORME-84). La ficha de sanidad cerro LA PUERTA con razon: el rango de energia del 'fuera de distribucion' se solapaba con el de dentro, porque las cinco trayectorias tenian energias 0.7551, 0.4938, 2.8449, 1.1835 y 1.3093 y el factor 2 no bastaba. ARREGLE ESO llevando cada trayectoria a energia UNO, y con ello deje el invariante CONSTANTE en todo el entrenamiento: desviacion 1.603e-11. La sonda no tenia nada que decodificar y su R2 salio NEGATIVO en los doce modelos. El guardian cazo el primer defecto y NO PODIA cazar el segundo, porque la ficha comprobaba que los rangos fueran disjuntos y NO que la señal tuviera varianza. Es el error nº28 —'aprueba sobre vacio'— una vuelta mas adentro: no es una lista vacia, es una lista llena de valores IDENTICOS, que para una regresion es lo mismo. Y la tension era cuantificable de antemano: con un factor f el fuera es disjunto si y solo si f^2 * min(E) > max(E), o sea f > 2.4 con los numeros medidos, y yo congele f = 2.",
       "como_evitarlo": "cuando se arregla un defecto del montaje, se comprueba que el arreglo no destruya la VARIACION de la cantidad que se mide: toda cantidad que se use como objetivo de una regresion pasa por d_objetivo_sin_varianza() ANTES de juzgar nada, y si su rango relativo no supera el suelo declarado, la medida no existe y la ficha reprueba",
       "mecanizado": true
+    },
+    {
+      "id": "control-cuyo-rango-contiene-lo-que-debe-excluir",
+      "titulo": "Un CONTROL sorteado de un rango que CONTIENE lo que el control debe excluir",
+      "veces": 1,
+      "incidente": "CORRECCION-04, 11-dic-2026. El control 'objetivo de otra trayectoria' de panel.py sortea las frecuencias con rng.uniform(0.7, 1.4), y LA ESCENA DE ojos_keypoint SE MUEVE A 0.9, dentro de ese rango. Nada impide que el control sea casi la misma trayectoria que la verdad. Con la verdad EXACTA como latente el control puntua por encima de cero en 4 de 15 semillas —397, 401, 409 y 431— y en la peor, la 431, el control saca 0.519 y la selectividad cae a 0.480. LO GRAVE NO ES ESO: la ficha de sanidad exige selectividad > 0.5 y la corre con UNA SOLA SEMILLA, la 3, que da 0.9998. CON LA 431 LA FICHA REPROBARIA. El control positivo del instrumento pasaba por el sorteo que le tocaba, y LA PUERTA lo aprobo. panel.py esta sellado, asi que el defecto queda CONTADO y el arreglo iria en un modulo nuevo.",
+      "como_evitarlo": "un control existe para EXCLUIR algo, asi que el rango del que se sortea NO puede contener ese algo: se declara el valor excluido y se comprueba con d_control_que_puede_predecir_la_verdad() que quede FUERA del rango. Y toda ficha de sanidad que dependa de un sorteo se corre sobre VARIAS semillas, no sobre una: una ficha de una sola semilla mide la suerte",
+      "mecanizado": true
     }
   ],
-  "mecanizados": 16,
-  "total": 33,
-  "veces_en_total": 46
+  "mecanizados": 17,
+  "total": 34,
+  "veces_en_total": 47
 }

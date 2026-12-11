@@ -16,6 +16,16 @@ El entorno **Payphone** instala `torch` (CPU), `opencv-python-headless`, `pybull
 instales en silencio: la siguiente sesión volvería a chocar. Verificado a mano el 10-dic-2026; **sin
 probar en un arranque limpio** hasta la primera tarea programada.
 
+### DOS LÍMITES DEL ENTORNO, anotados el 11-dic-2026 por orden del director
+> **1. Las rutinas programadas NO pueden empujar a GitHub** hasta que el director añada este
+> repositorio a las fuentes de la tarea programada. Una rutina que corra sin esa fuente puede medir
+> y escribir en su propio contenedor, pero **su push será rechazado y su trabajo se perderá al
+> reciclarse el contenedor**. Ya pasó: la auditoría del 10-dic se perdió así y su commit `2993486`
+> nunca llegó al remoto — la CORRECCIÓN-04 la rehizo desde cero.
+> **2. Sólo UNA sesión escribe en la rama a la vez.** Dos sesiones sobre `claude/mejoras-diego-3`
+> se pisan: la segunda ve su push rechazado y, si fuerza, borra trabajo ajeno. Antes de escribir,
+> una sesión comprueba que no haya otra en curso; si la hay, espera o trabaja en otra rama.
+
 ## 1. PROTOCOLO OBLIGATORIO DE CADA BLOQUE — sin excepción
 
 1. **Pre-vuelo:** `cd codigo && python3 disciplina.py --antes <modulo>`. **ANTES de escribir una
@@ -430,6 +440,29 @@ implícito; la auditoría acota lo declarado, no lo latente.*
 8. **R16 (repositorio y panel públicos)** → **FIRMADO: siguen privados.** No hay nada que publicar:
    «nodos con experimento físico propio, 0 de 4».
 
+9. **El criterio B del prerregistro 65 no tenía número** («la selectividad del latente verdadero
+   sale *alta*»). Medido ahora sobre las quince semillas (CORRECCIÓN-04): mínimo
+   **0.4804853508809416**, mediana **0.9998012839999312**, y **1 de 15** por debajo del piso que su
+   propia ficha exige. **Mi recomendación: tratarlo como REPROBADO, no por el valor —la mediana es
+   alta por cualquier lectura— sino porque no tenía número.** Y con él queda pendiente de rejuicio
+   todo lo que usa la selectividad: bloque 1, bloque 5, PAPER 2 e INFORME-67 (tabla del §6).
+   **Decisión suya.**
+10. **La enmienda 1 del prerregistro 68.** El 11-dic la juzgué yo por delegación suya y la declaré
+   «arreglo de código». **Lo retiro: usted me ha dicho que no use su delegación para juzgar mis
+   propios criterios, y tiene razón.** El argumento sigue en pie y está en
+   `registros/FIRMAS-02-DICIEMBRE.md`, pero **la decisión vuelve a ser suya** y el bloque 3b queda
+   **PENDIENTE DE CONFIRMACIÓN** en el §6.
+11. **¿Una dirección cuenta como número?** La regla de cierre dice que un criterio sin número
+   reprueba. El criterio B del prerregistro 66 dice «romper la simetría **BAJA** κ»: no tiene
+   número, pero **sí tiene dirección, y una dirección puede salir al revés**, así que es
+   falsificable — a diferencia de «alta», que no lo es. **Las relaciones metamórficas de todos los
+   módulos son de esa forma** (`esperado: "sube"/"baja"`), así que la lectura de este punto afecta
+   al paso 1 de LA PUERTA en todo el proyecto. **No la hago por usted.** Mi recomendación: una
+   dirección cuenta, un adjetivo no.
+12. **¿Una comprobación extra para cada arreglo de montaje?** Dos veces en dos días un arreglo mío
+   creó el defecto siguiente (INFORME-80 enmienda 1, INFORME-84). **Eso sería una regla nueva y
+   cambiar las reglas es suyo.**
+
 ### LAS TRES QUE EL DIRECTOR DELEGÓ A MI CRITERIO EL 11-dic-2026
 5. **¿Debería Diego tener un cuerpo que alcance su mundo?** La abrió el INFORME-57 y llevaba
    meses sin recoger. **No es una pregunta medible: es una decisión de diseño**, y la cola de
@@ -443,8 +476,9 @@ implícito; la auditoría acota lo declarado, no lo latente.*
      cazados) y el proyecto pasó de 0 a 30 preguntas recogidas. Retirarlo dejaría el repositorio
      **sin mecanismo mientras tanto**. La cobertura del histórico se cobra en el bloque 10 con
      prerregistro propio.
-   - **La enmienda 1 del prerregistro 68 es un ARREGLO DE CÓDIGO, no un cambio de criterio, así que
-     el criterio A del bloque 3b queda APROBADO.** Razón: el prerregistro declaró el conjunto
+   - ~~**La enmienda 1 del prerregistro 68 es un arreglo de código…**~~ **RETIRADO el 11-dic-2026
+     por orden del director: no se usa su delegación para juzgar mis propios criterios.** El
+     argumento queda escrito y la decisión vuelve a él (§5.10). Lo que sigue en pie: Razón: el prerregistro declaró el conjunto
      admisible **como conjunto** (`{x, v}`) y el orden nunca estuvo en el criterio escrito; mi
      código comparaba tuplas ordenadas. Y la enmienda es **conservadora en contenido**: la Regla 31
      comprueba que `{x,v} ≠ {x,v2}`, así que sigue rechazando todos los conjuntos equivocados. Un
@@ -461,24 +495,48 @@ implícito; la auditoría acota lo declarado, no lo latente.*
    (INFORME-80 §8).
 
 ## 6. REGISTRO DE AVANCE
+
+### REGLA DE CIERRE — fijada por el director el 11-dic-2026
+> **1. Un criterio sin número cuenta como REPROBADO.** Un criterio que se evalúa después de ver los
+> datos no es un criterio.
+> **2. Un bloque cuyo criterio de ADOPCIÓN reprobó se marca REPROBADO**, no «CERRADO con X
+> REPROBADO». El criterio de adopción es el que decide si lo que el bloque construía se usa.
+> **3. Esta regla reetiqueta la tabla. NO toca ninguna acta:** cada acta dice lo que midió, y lo que
+> cambia es cómo se cuenta aquí.
+
 *Cada bloque, al cerrarse, se marca aquí con su número de informe y la fecha. Una sesión nueva lee
 esta tabla para saber dónde está.*
 
 | bloque | estado | informe | fecha |
 |---|---|---|---|
-| 1 panel de métricas | **CERRADO** | INFORME-76 | 10-dic-2026 |
-| 2 κ y Noether | **CERRADO** | INFORME-77 + CORRECCIÓN-03 | 10-dic-2026 |
-| 3a κ invariante a unidades | **CERRADO con A REPROBADO** | INFORME-78 | 10-dic-2026 |
-| 3b diccionario generado | **CERRADO** | INFORME-79 | 10-dic-2026 |
-| 4 CP recalibrado | **CERRADO con A, C1 y D REPROBADOS** | INFORME-81 | 11-dic-2026 |
-| 5 curva de grosor | **CERRADO con D y E REPROBADOS** | INFORME-82 | 11-dic-2026 |
+| 1 panel de métricas | **REPROBADO** — su criterio B no tenía número (regla de cierre 1); y su ficha pasa por la semilla que le toca (CORRECCIÓN-04) · **pendiente de la decisión del director, §5.9** | INFORME-76 + CORRECCIÓN-04 | 11-dic-2026 |
+| 2 κ y Noether | **PENDIENTE DE LECTURA DE LA REGLA** — su criterio B («romper la simetría BAJA κ») no tiene número, pero sí **dirección**. §5.11 | INFORME-77 + CORRECCIÓN-03 | 10-dic-2026 |
+| 3a κ invariante a unidades | **REPROBADO** — el criterio A era el de adopción y reprobó (regla de cierre 2). Lo que sí quedó medido: κ cruda **no** es invariante a unidades | INFORME-78 | 10-dic-2026 |
+| 3b diccionario generado | **PENDIENTE DE CONFIRMACIÓN** — su criterio A aprueba sólo con la enmienda 1, y juzgar mis propios criterios no es delegable (§5.10) | INFORME-79 | 10-dic-2026 |
+| 4 CP recalibrado | **REPROBADO** — A, C1 y D reprobaron, y D era el de adopción (regla de cierre 2). Lo que sí quedó medido: **ningún piso fijo de CP puede ser el correcto** | INFORME-81 | 11-dic-2026 |
+| 5 curva de grosor | **PARTIDO: la CURVA aprueba (A, B, C, F) · el ARREGLO BARATO queda REPROBADO** (D y E eran su criterio de adopción). **No se llama publicable hasta medir la zancada, §3 bloque 16** | INFORME-82 | 11-dic-2026 |
 | 6 ¿lo usa el predictor? | **ABANDONADO por su propia condición** | INFORME-84 | 11-dic-2026 |
 | 15 ¿lo usa el predictor? (2º intento) | pendiente | — | — |
+| 16 ¿pérdida o zancada? (acota lo publicable del 5) | pendiente — **va antes que los demás** | — | — |
+| 17 primer contacto con un juez que no escribí (ERBench) | pendiente — **orden del director** | — | — |
+
+### LO QUE DEPENDE DEL PANEL, Y QUEDA PENDIENTE DE REJUICIO
+*La CORRECCIÓN-04 midió que la ficha de `panel.py` pasa por la semilla que le toca y que su criterio
+B no tenía número. Todo lo que use la selectividad como medida depende de esa decisión, que es del
+director (§5.9). Hasta que se resuelva:*
+
+| depende del panel | por qué | estado |
+|---|---|---|
+| **bloque 1** (el panel mismo, INFORME-76) | es el instrumento auditado | **pendiente de rejuicio** |
+| **bloque 5** (curva de grosor, INFORME-82) | su R² lineal fuera de muestra es el mismo instrumento, sin el control de selectividad | **pendiente de rejuicio** |
+| **PAPER 2** (la curva de grosor) | su figura principal sale del bloque 5 | **pendiente de rejuicio** |
+| **INFORME-67** (la ventaja del cuello de botella) | es la afirmación que el panel fue a controlar | **pendiente de rejuicio** |
+
 | 7 generador con unidades | pendiente | — | — |
 | 8 exploración con horizonte | pendiente | — | — |
 | 9 la prueba de una hora | pendiente | — | — |
 | 10 verificaciones | pendiente | — | — |
-| **11 la cola de preguntas abiertas** | **CERRADO con B REPROBADO** | INFORME-80 | 10-dic-2026 |
-| 12 adoptar la κ equilibrada | **CERRADO con B2 y D REPROBADOS** | INFORME-83 | 11-dic-2026 |
-| 13 ¿para qué sirve TOPE_CONDICION? | pendiente — **autorizado** | — | — |
-| 14 ¿qué compra el bootstrap? | pendiente — **autorizado** | — | — |
+| **11 la cola de preguntas abiertas** | **REPROBADO** — B era el criterio de adopción y reprobó (regla de cierre 2). **El guardián sigue en operación** —es el noveno y corre en cada ciclo— pero el bloque no se cuenta como cerrado | INFORME-80 | 10-dic-2026 |
+| 12 adoptar la κ equilibrada | **REPROBADO** — D era el criterio de adopción y dio CERO discrepancias en 255 corridas (regla de cierre 2). La adopción queda **por argumento, no por medida** | INFORME-83 | 11-dic-2026 |
+| 13 ¿para qué sirve TOPE_CONDICION? | **EN MORATORIA** por orden del director del 11-dic-2026 | — | — |
+| 14 ¿qué compra el bootstrap? | **EN MORATORIA** por orden del director del 11-dic-2026 | — | — |

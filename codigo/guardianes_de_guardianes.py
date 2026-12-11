@@ -288,6 +288,30 @@ def cifra_con_el_exponente_equivocado(raiz):
     return True
 
 
+def detector_de_control_sin_dientes(raiz):
+    """Daño REAL: el de la CORRECCION-04. El control 'otra trayectoria' de panel.py sortea
+    frecuencias en [0.7, 1.4] y la escena se mueve a 0.9, DENTRO del rango, asi que el control
+    puede salir casi igual a la verdad.
+
+    EL ESTADO MALO QUE SE CREA ES EL DETECTOR APAGADO, no el defecto: `panel.py` esta sellado y
+    tocarlo mataria su sello, asi que lo que se daña es el DETECTOR —se le hace devolver siempre
+    lista vacia— y se exige que la Regla 31 de disciplina lo note. Es la unica forma de probar este
+    detector sin romper un modulo sellado, y se dice en voz alta porque es distinto de los otros
+    daños: aqui el estado malo es 'el guardian no muerde', que es justo lo que la meta-auditoria
+    existe para cazar."""
+    ruta = os.path.join(raiz, "codigo", "disciplina.py")
+    if not os.path.exists(ruta):
+        return False
+    texto = open(ruta, encoding="utf-8").read()
+    viejo = "    bajo, alto = float(min(rango)), float(max(rango))"
+    if viejo not in texto:
+        return False
+    nuevo = "    return []\n    bajo, alto = float(min(rango)), float(max(rango))"
+    with open(ruta, "w", encoding="utf-8") as f:
+        f.write(texto.replace(viejo, nuevo, 1))
+    return True
+
+
 def detector_de_varianza_sin_dientes(raiz):
     """Daño REAL, y es el que ABANDONO el prerregistro-73 (INFORME-84): un objetivo de regresion sin
     variacion. Alli el invariante quedo constante con desviacion 1.603e-11 y el R2 de la sonda salio
@@ -406,6 +430,8 @@ MUTACIONES = [
      pregunta_contestada_por_un_informe_inventado),
     ("el detector de varianza se queda sin dientes", "disciplina.py",
      detector_de_varianza_sin_dientes),
+    ("el detector de controles que predicen la verdad se queda sin dientes", "disciplina.py",
+     detector_de_control_sin_dientes),
 ]
 
 

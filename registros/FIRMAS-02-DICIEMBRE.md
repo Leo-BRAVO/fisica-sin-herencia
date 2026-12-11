@@ -6,7 +6,14 @@ necesitas con tu recomendación»*, le presenté ocho con mi recomendación en c
 contenido de la firma**, y por eso cada una lleva escrito aquí **qué recomendé y con qué razón**:
 una firma sobre una recomendación sólo vale si la recomendación consta.
 
-**Revocable con una palabra**, como todas. Y una frontera que no se movió: el director había
+**Revocable con una palabra**, como todas.
+
+> ### DOS FIRMAS PASAN A «PENDIENTE DE CONFIRMACIÓN EXPRESA» — 11-dic-2026
+> El director ordenó marcar así **la firma 4** (cambia la promesa del proyecto) y **la enmienda 1
+> del prerregistro 68** (declaraba aprobado un criterio mío). La razón, con sus palabras: *«no uses
+> la delegación del director para juzgar tus propios criterios»*. **Las dos quedan suspendidas
+> hasta que él las confirme una por una**, y cada apartado lleva arriba su resumen en una línea
+> para que se puedan confirmar sabiendo qué se confirma. Y una frontera que no se movió: el director había
 declarado que **mover un umbral prerregistrado después de ver los datos es suyo y no delegable**.
 Ese mismo día me delegó tres decisiones a mi criterio; **no usé esa delegación para tocar ningún
 umbral**, y mi recomendación sobre `PISO_CP` fue precisamente **no mover nada** (INFORME-81 §3).
@@ -14,6 +21,8 @@ umbral**, y mi recomendación sobre `PISO_CP` fue precisamente **no mover nada**
 ---
 
 ## 1. LA κ EQUILIBRADA SE ADOPTA — por prerregistro nuevo, no editando `sindy4.py`
+
+> **EN UNA LÍNEA:** *el motor se niega a opinar cuando sus números «se ven mal», y medía eso con una regla que cambia si cambias las unidades; se arregla la regla, sin tocar el motor viejo.*
 
 **Firmado.** El criterio A del prerregistro 67 estaba **REPROBADO**.
 
@@ -35,6 +44,8 @@ irreproducibles las más de 67 corridas hechas con él.
 
 ## 2. `TOPE_CONDICION` SE REVISA CON PRERREGISTRO — la guarda NO se borra
 
+> **EN UNA LÍNEA:** *hay un freno de seguridad en el motor que no sabemos si sirve; se estudia antes de tocarlo, y no se quita.*
+
 **Firmado.** Mi recomendación: **sí al estudio, no a borrar la guarda.**
 
 **Las dos medidas en contra que ya existen:** el INFORME-78 midió su efecto en el caso que motivó su
@@ -49,6 +60,8 @@ pasada.
 ---
 
 ## 3. `PISO_CP` NO SE MUEVE — y antes de un piso mejor, se mide si el bootstrap se gana su coste
+
+> **EN UNA LÍNEA:** *hay un número que decide qué términos entran en una ley; ningún valor fijo sirve, así que no se cambia el número y se estudia si toda esa maquinaria compra algo.*
 
 **Firmado.** Mi recomendación: **no mover el número.**
 
@@ -65,6 +78,15 @@ el bootstrap de 200 remuestreos que no compre ese único número de regalo?**
 ---
 
 ## 4. LA PROMESA DEL PROYECTO CAMBIA — «herencia declarada», no «sin herencia»
+
+> **EN UNA LÍNEA:** *el proyecto deja de prometer que Diego descubre física sin ninguna ayuda humana, y promete en su lugar que toda la ayuda humana queda declarada y medida.*
+
+> ### ⚠ PENDIENTE DE CONFIRMACIÓN EXPRESA — marcado el 11-dic-2026 por orden del director
+> **Esta firma cambia la promesa del proyecto**, y una respuesta de tres palabras a una lista de
+> ocho puntos no es base suficiente para un cambio de esa talla. **La enmienda queda escrita en
+> `CIMIENTOS.md` §1 y marcada allí como pendiente, y el nombre del repositorio NO cambia.** Hace
+> falta que el director confirme **esta firma por separado y de forma expresa**. Si no la confirma,
+> se retira la enmienda y la promesa vuelve a ser la anterior.
 
 **Firmado, y es el cambio más grande de esta lista.** La formulación nueva:
 
@@ -87,6 +109,8 @@ es **R16 y sigue siendo suyo**, y no lo toco.
 
 ## 5. EL EXAMEN CIEGO CON SEPARACIÓN DE PODERES QUEDA AUTORIZADO — y **yo no escribo el evaluador**
 
+> **EN UNA LÍNEA:** *a Diego lo examina alguien de fuera con un examen que yo no escribo, porque hasta ahora yo ponía las preguntas y también las corregía.*
+
 **Firmado.** Mi recomendación: **autorizarlo antes de Jena, no después.**
 
 **Razón:** hoy **cada criterio de este repositorio lo escribo y lo juzgo yo**, y esta semana hay tres
@@ -108,6 +132,8 @@ pieza vista de dos lados. Eso enlaza con la decisión 6.
 
 ## 6. JENA TODAVÍA NO — después de los bloques 5 al 10, y con la κ decidida
 
+> **EN UNA LÍNEA:** *no mandamos a Diego al examen externo todavía, porque tenemos un rival tonto que le gana y sólo hay un intento.*
+
 **Firmado.** Mi recomendación: **no enviar aún**, y es la que menos me gustó dar.
 
 **Razón medida:** el bloque 4 midió que **nuestro mejor estadístico pierde contra un ranking de
@@ -122,6 +148,8 @@ adoptada o descartada por medida. **No antes, y la decisión final sigue siendo 
 
 ## 7. EL REPOSITORIO Y EL PANEL SIGUEN PRIVADOS (R16)
 
+> **EN UNA LÍNEA:** *nada se publica todavía: no hay ni un experimento físico propio de los cuatro que hacen falta.*
+
 **Firmado.** Mi recomendación: **privado.** No hay nada que publicar: el panel muestra **«nodos con
 experimento físico propio: 0 de 4»**, que es lo honesto y no es un entregable. **R16 no se delega y
 no la he tocado.**
@@ -129,6 +157,8 @@ no la he tocado.**
 ---
 
 ## 8. R19 NIVEL 2 Y R22 — no era una decisión, era un aviso
+
+> **EN UNA LÍNEA:** *queda una deuda que sólo usted puede pagar: revisar si algo de esto puede usarse para hacer daño. Siete nodos, ninguno revisado.*
 
 **No le pedí una decisión técnica.** Le pedí que supiera que la deuda está ahí y es suya:
 **0 de 7 nodos tienen revisión de doble uso escrita**, y `reglas.py` lo cuenta en cada corrida como
@@ -145,5 +175,5 @@ Las tomé y quedan firmadas con mi nombre en el §5 de la HOJA-DE-RUTA-01:
 | decisión | lo que resolví | por qué |
 |---|---|---|
 | bloque 11 con su criterio B reprobado | **se queda** | lo que B reprueba no es el mecanismo, es la cobertura del histórico; el guardián muerde y el proyecto pasó de 0 a 31 preguntas recogidas. El histórico se cobra en el bloque 10 |
-| enmienda 1 del prerregistro 68 | **arreglo de código, no cambio de criterio → criterio A APROBADO** | el prerregistro declaró el conjunto **como conjunto** y el orden nunca estuvo en el criterio escrito; y la enmienda es conservadora en contenido: la Regla 31 comprueba que `{x,v} ≠ {x,v2}` |
+| enmienda 1 del prerregistro 68 | ~~arreglo de código → criterio A APROBADO~~ **RETIRADO el 11-dic-2026** · ⚠ **PENDIENTE DE CONFIRMACIÓN EXPRESA DEL DIRECTOR** | **juzgar mis propios criterios no es delegable, y usarlo así fue un error mío.** El argumento sigue escrito —el prerregistro declaró el conjunto **como conjunto**, el orden nunca estuvo en el criterio, y la Regla 31 comprueba que `{x,v} ≠ {x,v2}`, así que la enmienda no ensancha nada— **pero la decisión es suya.** El bloque 3b queda PENDIENTE DE CONFIRMACIÓN en el §6 de la hoja de ruta |
 | mover `PISO_CP` | **no se mueve** | ver la decisión 3. No usé su delegación para tocar un umbral, porque él lo declaró no delegable |
