@@ -591,6 +591,14 @@ CON_DEFECTO_PUBLICADO = {
                       "11-ago-2026; el arreglo va en un modulo nuevo con su prerregistro."),
     "ojos_brazo": ("semilla-que-no-controla-todo, heredado: importa `entrenar` de ojos_keypoint. "
                    "Publicado en CORRECCION-01."),
+    "panel_ficha": ("su ficha REPRUEBA, y eso es lo que viene a hacer: corrida sobre LAS QUINCE "
+                    "semillas por orden del director del 11-dic-2026 —en vez de la 3 que usa "
+                    "panel.py—, la semilla 431 da selectividad 0.4805 con un r2 de control de "
+                    "0.5193, por debajo del piso de 0.5 que el fijo. NO es un fallo del modulo: es "
+                    "el defecto nº34 de `panel` SALIENDO A LA LUZ en vez de pasar por el sorteo "
+                    "favorable. Arreglar el CONTROL —un rango que excluya la frecuencia de la "
+                    "escena— exige prerregistro propio y un modulo nuevo, porque panel.py esta "
+                    "sellado. Mientras no se arregle, esta deuda se CUENTA aqui."),
     "panel": ("control-cuyo-rango-contiene-lo-que-debe-excluir: su control 'otra trayectoria' "
               "sortea frecuencias en [0.7, 1.4] y la escena de ojos_keypoint se mueve a 0.9, "
               "DENTRO del rango. Con la verdad exacta como latente el control puntua en 4 de 15 "

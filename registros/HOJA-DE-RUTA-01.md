@@ -39,6 +39,14 @@ probar en un arranque limpio** hasta la primera tarea programada.
 6. **Los nueve guardianes**, todos: `coherencia`, `actas`, `reglas`, `contratos`, `banco`,
    `disciplina`, `pruebas`, `guardianes_de_guardianes`, y **`preguntas`** (desde el INFORME-80).
    **Si uno está rojo, no se commitea.**
+   **Y `panel_ficha`, que NO bloquea y por qué:** corre la ficha de `panel.py` sobre **las quince
+   semillas** en vez de la 3, por orden del director del 11-dic-2026. **Reprueba, y debe reprobar:**
+   la semilla **431** da selectividad **0.4805** con un control de **0.5193**, por debajo del piso
+   de **0.5** que él fijó. Eso **no es un fallo del módulo nuevo: es el defecto nº34 de `panel`
+   saliendo a la luz** en vez de pasar por el sorteo favorable. **No bloquea los commits porque el
+   defecto vive en un módulo SELLADO** y arreglar el control —un rango que excluya la frecuencia
+   0.9 de la escena— **exige prerregistro propio**. Mientras no se arregle, la deuda se **cuenta**
+   en `disciplina.CON_DEFECTO_PUBLICADO`, como la de R22.
 7. **Commit en `claude/mejoras-diego-3`**, merge a `main` con `--no-ff`, guardianes en main, push.
 8. **Marcar el bloque como hecho en este documento, con el número del informe.**
 
@@ -336,6 +344,16 @@ que medir si los 200 remuestreos por corrida compran algo. **El rival a batir es
 magnitudes, y hay que quitarle el regalo**: una regla que estime *k* sin mirar la respuesta. Si CP
 no le gana a eso, el aparato entero sobra y hay que decirlo.
 
+### BLOQUE 20 — ¿Por qué PySR rinde tres veces menos que su cifra publicada? *(pendiente — y sólo tiene sentido si la línea de física NO se archiva)*
+Lo abre el INFORME-86. La línea base midió **0.096667** de recuperación global donde su paper
+publica 0.29 ± 0.04, y el acta **no** separa las tres causas candidatas: la muestra de 300 cargada
+de OEIS, el presupuesto por defecto de su `regressors.PySR`, y el ruido de 190 de los 900
+problemas. La distancia de árbol **sí** cuadra con la suya —13.0 contra 13.4 ± 0.7—, así que el
+arnés no está roto de forma obvia. **Esto no cambia el veredicto del bloque 17**: Diego perdió
+contra una línea base que estaba por debajo de su nivel publicado, lo que endurece la derrota. Se
+mide porque cualquier comparación futura contra PySR arrastra esta duda, y **sólo si el director no
+archiva la línea de física**.
+
 ### BLOQUE 10 — Verificaciones pendientes *(pendiente)*
 - **Leer los dos artículos que el investigador no pudo abrir.** Uno de julio de 2026 sobre
   protocolos de evolución de hipótesis: **es el único riesgo de que el libro mayor ya exista.**
@@ -548,7 +566,9 @@ esta tabla para saber dónde está.*
 | 15 ¿lo usa el predictor? (2º intento) | pendiente | — | — |
 | 16 ¿pérdida o zancada? | **CERRADO — contesta que NO es la zancada** | INFORME-85 | 11-dic-2026 |
 | 18 ¿cuánta de la curva de grosor es capacidad? | pendiente — **lo abre el INFORME-85** | — | — |
-| 17 primer contacto con un juez que no escribí (ERBench) | pendiente — **orden del director** | — | — |
+| 19 un control que EXCLUYA la frecuencia de la escena | pendiente — **lo exige la ficha corregida del panel, que reprueba en la semilla 431** | — | — |
+| 20 ¿por qué PySR rinde tres veces menos que su cifra publicada? | pendiente — **lo abre el INFORME-86; sólo si la línea de física no se archiva** | — | — |
+| 17 primer contacto con un juez que no escribí (ERBench) | **REPROBADO — la condición de archivo falla por las dos mitades: PySR recupera 17 veces más que Diego** | INFORME-86 | 11-dic-2026 |
 
 ### LO QUE DEPENDE DEL PANEL, Y QUEDA PENDIENTE DE REJUICIO
 *La CORRECCIÓN-04 midió que la ficha de `panel.py` pasa por la semilla que le toca y que su criterio

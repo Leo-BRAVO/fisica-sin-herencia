@@ -1,286 +1,294 @@
 {
-  "de_donde": "codigo/preguntas.py --sembrar (prerregistro-69)",
-  "preguntas": [
-    {
-      "abierta_en": 50,
-      "pregunta": "¿Cuál es la banda de escala en la que el motor ve, y qué campañas nuestras cayeron fuera?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "la banda de escala del motor se midio en el INFORME-58 sobre 25 escalas, pero NADIE ha revisado que campañas nuestras cayeron fuera de ella: eso es una auditoria de corridas pasadas"
-    },
-    {
-      "abierta_en": 51,
-      "pregunta": "¿Cuánto de lo que Diego ha elegido explorar lo eligió por ruido y no por ignorancia?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "8",
-      "porque": "separar ruido de ignorancia en lo que Diego eligio explorar es exactamente lo que el bloque 8 mide con horizonte y progreso"
-    },
-    {
-      "abierta_en": 52,
-      "pregunta": "¿Cuánta de la atención que Diego ya repartió se fue a televisores?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "el INFORME-60 midio que el televisor PIERDE, no cuanta atencion ya repartida se le fue: el reparto historico no esta medido"
-    },
-    {
-      "abierta_en": 53,
-      "pregunta": "Si ninguna de las cuatro arquitecturas codifica el cuerpo, ¿el problema es la arquitectura o es que el cuerpo no se ve desde donde mira la cámara?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "6",
-      "porque": "si el techo es del ojo o de la escena se decide con un control que SI tenga el cuerpo dentro, y eso cae en el bloque 6, que pregunta si el predictor usa lo que hay"
-    },
-    {
-      "abierta_en": 54,
-      "pregunta": "¿A partir de qué variación propia empieza el motor a alucinar?",
-      "estado": "contestada",
-      "contestada_en": 58,
-      "encolada_en": null,
-      "porque": "el INFORME-58 §2 la mide sobre 25 escalas y 25 casos de señal casi constante: la alucinacion esta muerta y el numero es limpio"
-    },
-    {
-      "abierta_en": 55,
-      "pregunta": "¿Qué umbral interno del motor se apaga alrededor de 10⁻¹·⁵?",
-      "estado": "contestada",
-      "contestada_en": 58,
-      "encolada_en": null,
-      "porque": "el INFORME-58 §3 confirma el INFORME-55 y su §5 mide POR QUE CALLA en vez de suponerlo"
-    },
-    {
-      "abierta_en": 56,
-      "pregunta": "Si el detector pierde lo que no se mueve, ¿cómo reconocería Diego una parte de su cuerpo que está inmovilizada?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "9",
-      "porque": "reconocer un miembro inmovilizado es el caso que puede reclasificar el detector de cuerpo, y el bloque 9 es la prueba de una hora que reclasifica organos"
-    },
-    {
-      "abierta_en": 57,
-      "pregunta": "¿Debería Diego tener un cuerpo que alcance su mundo?",
-      "estado": "descartada",
-      "contestada_en": null,
-      "encolada_en": null,
-      "porque": "NO ES UNA PREGUNTA MEDIBLE: '¿deberia Diego tener un cuerpo que alcance su mundo?' es una decision de diseño, y las decisiones de diseño las toma el director. Queda anotada en el §5 de la HOJA-DE-RUTA-01, no en esta cola"
-    },
-    {
-      "abierta_en": 58,
-      "pregunta": "¿Cómo se adimensionaliza un sistema con una coordenada no acotada?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "7",
-      "porque": "adimensionalizar una coordenada no acotada es el problema central del generador de leyes CON UNIDADES. El INFORME-78 equilibro por norma de columna, que es justo el metodo que esta pregunta dice que falla cuando la señal es una rampa: no la contesta"
-    },
-    {
-      "abierta_en": 58,
-      "pregunta": "¿Y cuánto vale un motor que calla?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "4",
-      "porque": "cuanto vale un motor que calla es el intercambio entre falso positivo y silencio, y se decide recalibrando CP con un segundo estadistico"
-    },
-    {
-      "abierta_en": 59,
-      "pregunta": "¿Cuántos de nuestros \"defectos de órgano\" son en realidad defectos de instrumento?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "9",
-      "porque": "distinguir defecto de organo de defecto de instrumento ES el bloque 9: la prueba de una hora que puede reclasificar un organo reprobado"
-    },
-    {
-      "abierta_en": 60,
-      "pregunta": "¿Se puede medir \"ignorancia curable\" sin que el ruido entre en la medida?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "8",
-      "porque": "medir ignorancia curable sin que el ruido entre en la medida es el nucleo de la exploracion con horizonte y progreso"
-    },
-    {
-      "abierta_en": 61,
-      "pregunta": "¿Quién decide qué observa Diego?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "6",
-      "porque": "quien decide que observa Diego —hoy el mundo publica seis columnas porque yo elegi seis— se ataca con el bloque 6; el bloque 3b ya quito mi mano del DICCIONARIO, no de las COLUMNAS"
-    },
-    {
-      "abierta_en": 62,
-      "pregunta": "¿Cuántos mundos hay donde los dos motores callan a la vez, y no porque no haya nada?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "4",
-      "porque": "contar los mundos donde los dos motores callan a la vez habiendo algo que encontrar exige el CP recalibrado del bloque 4"
-    },
-    {
-      "abierta_en": 63,
-      "pregunta": "¿Cuánto de lo que Diego \"sabe\" viene de órganos que nadie puede comprobar?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "9",
-      "porque": "cuanto de lo que Diego 'sabe' viene de organos que nadie puede comprobar se responde examinando organos, que es el bloque 9"
-    },
-    {
-      "abierta_en": 64,
-      "pregunta": "¿Qué haría falta para que Diego SUPIERA que puede pedir?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "8",
-      "porque": "que haria falta para que Diego SUPIERA que puede pedir es una pregunta de exploracion dirigida, no de capacidad: bloque 8"
-    },
-    {
-      "abierta_en": 65,
-      "pregunta": "¿Por qué se construyeron cuatro órganos que nadie llegó a conectar?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "por que se construyeron cuatro organos que nadie conecto es una auditoria de mi propio proceso. El INFORME-73 corrigio el CENSO —eran uno, no tres— pero no contesto POR QUE se construyeron"
-    },
-    {
-      "abierta_en": 66,
-      "pregunta": "¿Cambia todo esto con un brazo articulado en vez de un disco?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "5",
-      "porque": "si cambia todo con un brazo articulado en vez de un disco es exactamente la curva de grosor del bloque 5"
-    },
-    {
-      "abierta_en": 67,
-      "pregunta": "¿Por qué se derrumba el softmax espacial en la semilla 263 y no en las otras cuatro?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "5",
-      "porque": "el derrumbe del softmax espacial en la semilla 263 es un caso de la misma curva de grosor: bloque 5"
-    },
-    {
-      "abierta_en": 69,
-      "pregunta": "¿Cuántas de mis «líneas base tontas» son en realidad suposiciones mías?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "un censo de TODAS mis lineas base tontas pasadas es una auditoria del repositorio. Los prerregistros 67 y 68 ya traen linea base tonta con su nulo escrito, y en el 67 la tonta EMPATO; pero las anteriores no estan revisadas"
-    },
-    {
-      "abierta_en": 70,
-      "pregunta": "¿Cuántas listas escritas a mano tiene este proyecto que digan lo mismo dos veces?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "contar las listas escritas a mano que dicen lo mismo dos veces es una auditoria del repositorio"
-    },
-    {
-      "abierta_en": 71,
-      "pregunta": "¿Cuántos criterios congelados de este proyecto los pasaría una moneda?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "cuantos criterios congelados los pasaria una moneda es la auditoria que el error nº26 hizo obligatoria hacia delante, pero NO hacia atras: nadie ha repasado los criterios ya congelados"
-    },
-    {
-      "abierta_en": 72,
-      "pregunta": "¿Cuántas de mis «líneas base tontas» son en realidad suposiciones mías?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "ES LA MISMA PREGUNTA, PALABRA POR PALABRA, QUE ABRE EL INFORME-69, y nadie se dio cuenta hasta que esta cola existio. Encolada al mismo bloque, y el hecho queda escrito"
-    },
-    {
-      "abierta_en": 73,
-      "pregunta": "¿Qué otras terceras vías hay?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "que otras terceras vias hay —ni huerfano ni conectado por import, sino invocado por el latido— es una auditoria del censo de conexion"
-    },
-    {
-      "abierta_en": 75,
-      "pregunta": "¿Cuántos términos aguanta un buscador de invariantes antes de empezar a fabricarlos?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "7",
-      "porque": "cuantos terminos aguanta un buscador de invariantes antes de fabricarlos es una pregunta sobre el tamaño del diccionario, y el bloque 7 genera leyes con unidades para medirlo"
-    },
-    {
-      "abierta_en": 76,
-      "pregunta": "¿Cuántos de nuestros R² publicados exageran?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "revisar los R² publicados en 74 informes contra el control del INFORME-76 es mecanico y no lo he hecho: auditoria del repositorio"
-    },
-    {
-      "abierta_en": 77,
-      "pregunta": "¿Cuántos estudios nuestros abortaron por condición y tenían un invariante dentro?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "recuperar los vectores que TOPE_CONDICION tiro exige volver a correr estudios pasados, y el propio INFORME-77 dice que no lo hice. El INFORME-78 midio el efecto de la guarda en UN caso, no en los estudios abortados"
-    },
-    {
-      "abierta_en": 78,
-      "pregunta": "¿Para qué sirve `TOPE_CONDICION`?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "para que sirve TOPE_CONDICION ya esta anotado en el bloque 10 con su razon: no se borra una guarda por un resultado de pasada, necesita prerregistro propio"
-    },
-    {
-      "abierta_en": 79,
-      "pregunta": "¿Cuánto hay que subir el presupuesto para que la puerta dimensional deje de servir de nada?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "7",
-      "porque": "cuanto hay que subir el presupuesto para que la puerta dimensional deje de servir de nada se mide añadiendo la masa como tercera dimension base y subiendo el grado, y eso es el generador de leyes con unidades del bloque 7"
-    },
-    {
-      "abierta_en": 80,
-      "pregunta": "¿Cuántas preguntas abiertas hay en los 49 informes anteriores a la Regla 18, y qué pasó con ellas?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "la abre el acta de este mismo bloque, y el bloque 10 ya la lleva escrita: medir cuantas preguntas abiertas hay en los 49 informes anteriores a la Regla 18 exige decidir que cuenta como pregunta abierta en un texto sin formato"
-    },
-    {
-      "abierta_en": 81,
-      "pregunta": "¿Cuántas de nuestras guardas disparan sobre una cantidad que no es invariante a unidades?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "censar que guardas del proyecto disparan sobre una cantidad que no es invariante a unidades es una auditoria del repositorio, y el bloque 10 ya la lleva escrita con el precio medido por el INFORME-81: 45 corridas de 45 habrian sobrevivido con la kappa equilibrada"
-    },
-    {
-      "abierta_en": 82,
-      "pregunta": "¿Cuánta de la penalización por delgadez es de la PÉRDIDA y cuánta del MUESTREO de la convolución?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "5",
-      "porque": "separar la penalizacion de la PERDIDA de la del MUESTREO de la convolucion es una variante del mismo barrido: misma escena, misma curva, cambiando la zancada en vez del grosor. Cae en el bloque 5, que es el que tiene el montaje"
-    },
-    {
-      "abierta_en": 83,
-      "pregunta": "¿Hay en el repositorio alguna corrida real que caiga en el caso B?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "13",
-      "porque": "censar el kappa equilibrado de todas las matrices de diseño que el proyecto ha construido, buscando cuantas caen entre 1e6 y 1e16 con las columnas ya escaladas, es exactamente el trabajo del bloque 13: para que sirve una guarda de condicion y cual"
-    },
-    {
-      "abierta_en": 84,
-      "pregunta": "¿Cuántas de nuestras fichas de sanidad comprueban que la cantidad medida TENGA VARIANZA?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "10",
-      "porque": "revisar cuantas fichas de sanidad del proyecto comprueban que la cantidad medida TENGA VARIANZA es una auditoria del repositorio. El detector ya existe —d_objetivo_sin_varianza, error nº33— pero nadie ha repasado las fichas anteriores"
-    },
-    {
-      "abierta_en": 85,
-      "pregunta": "¿Cuánta de la «curva de grosor» es una curva de capacidad?",
-      "estado": "encolada",
-      "contestada_en": null,
-      "encolada_en": "5",
-      "porque": "barrer grosor x capacidad es una variante del mismo montaje del bloque 5: misma escena, misma curva, añadiendo la capacidad como segunda dimension. Necesita prerregistro propio y acota lo que el PAPER 2 puede prometer"
-    }
-  ],
-  "clasificada_por": "la clasificacion la hizo el autor (Claude) el 10-dic-2026 leyendo cada pregunta y buscando a mano un informe posterior que la tomara. La busqueda fue DIRIGIDA, no exhaustiva: pudo dejar en 'encolada' alguna pregunta que un acta posterior si contesto, y ese sesgo corre A FAVOR de mi propia prediccion del criterio C. Queda dicho"
+ "de_donde": "codigo/preguntas.py --sembrar (prerregistro-69)",
+ "preguntas": [
+  {
+   "abierta_en": 50,
+   "pregunta": "¿Cuál es la banda de escala en la que el motor ve, y qué campañas nuestras cayeron fuera?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "la banda de escala del motor se midio en el INFORME-58 sobre 25 escalas, pero NADIE ha revisado que campañas nuestras cayeron fuera de ella: eso es una auditoria de corridas pasadas"
+  },
+  {
+   "abierta_en": 51,
+   "pregunta": "¿Cuánto de lo que Diego ha elegido explorar lo eligió por ruido y no por ignorancia?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "8",
+   "porque": "separar ruido de ignorancia en lo que Diego eligio explorar es exactamente lo que el bloque 8 mide con horizonte y progreso"
+  },
+  {
+   "abierta_en": 52,
+   "pregunta": "¿Cuánta de la atención que Diego ya repartió se fue a televisores?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "el INFORME-60 midio que el televisor PIERDE, no cuanta atencion ya repartida se le fue: el reparto historico no esta medido"
+  },
+  {
+   "abierta_en": 53,
+   "pregunta": "Si ninguna de las cuatro arquitecturas codifica el cuerpo, ¿el problema es la arquitectura o es que el cuerpo no se ve desde donde mira la cámara?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "6",
+   "porque": "si el techo es del ojo o de la escena se decide con un control que SI tenga el cuerpo dentro, y eso cae en el bloque 6, que pregunta si el predictor usa lo que hay"
+  },
+  {
+   "abierta_en": 54,
+   "pregunta": "¿A partir de qué variación propia empieza el motor a alucinar?",
+   "estado": "contestada",
+   "contestada_en": 58,
+   "encolada_en": null,
+   "porque": "el INFORME-58 §2 la mide sobre 25 escalas y 25 casos de señal casi constante: la alucinacion esta muerta y el numero es limpio"
+  },
+  {
+   "abierta_en": 55,
+   "pregunta": "¿Qué umbral interno del motor se apaga alrededor de 10⁻¹·⁵?",
+   "estado": "contestada",
+   "contestada_en": 58,
+   "encolada_en": null,
+   "porque": "el INFORME-58 §3 confirma el INFORME-55 y su §5 mide POR QUE CALLA en vez de suponerlo"
+  },
+  {
+   "abierta_en": 56,
+   "pregunta": "Si el detector pierde lo que no se mueve, ¿cómo reconocería Diego una parte de su cuerpo que está inmovilizada?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "9",
+   "porque": "reconocer un miembro inmovilizado es el caso que puede reclasificar el detector de cuerpo, y el bloque 9 es la prueba de una hora que reclasifica organos"
+  },
+  {
+   "abierta_en": 57,
+   "pregunta": "¿Debería Diego tener un cuerpo que alcance su mundo?",
+   "estado": "descartada",
+   "contestada_en": null,
+   "encolada_en": null,
+   "porque": "NO ES UNA PREGUNTA MEDIBLE: '¿deberia Diego tener un cuerpo que alcance su mundo?' es una decision de diseño, y las decisiones de diseño las toma el director. Queda anotada en el §5 de la HOJA-DE-RUTA-01, no en esta cola"
+  },
+  {
+   "abierta_en": 58,
+   "pregunta": "¿Cómo se adimensionaliza un sistema con una coordenada no acotada?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "7",
+   "porque": "adimensionalizar una coordenada no acotada es el problema central del generador de leyes CON UNIDADES. El INFORME-78 equilibro por norma de columna, que es justo el metodo que esta pregunta dice que falla cuando la señal es una rampa: no la contesta"
+  },
+  {
+   "abierta_en": 58,
+   "pregunta": "¿Y cuánto vale un motor que calla?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "4",
+   "porque": "cuanto vale un motor que calla es el intercambio entre falso positivo y silencio, y se decide recalibrando CP con un segundo estadistico"
+  },
+  {
+   "abierta_en": 59,
+   "pregunta": "¿Cuántos de nuestros \"defectos de órgano\" son en realidad defectos de instrumento?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "9",
+   "porque": "distinguir defecto de organo de defecto de instrumento ES el bloque 9: la prueba de una hora que puede reclasificar un organo reprobado"
+  },
+  {
+   "abierta_en": 60,
+   "pregunta": "¿Se puede medir \"ignorancia curable\" sin que el ruido entre en la medida?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "8",
+   "porque": "medir ignorancia curable sin que el ruido entre en la medida es el nucleo de la exploracion con horizonte y progreso"
+  },
+  {
+   "abierta_en": 61,
+   "pregunta": "¿Quién decide qué observa Diego?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "6",
+   "porque": "quien decide que observa Diego —hoy el mundo publica seis columnas porque yo elegi seis— se ataca con el bloque 6; el bloque 3b ya quito mi mano del DICCIONARIO, no de las COLUMNAS"
+  },
+  {
+   "abierta_en": 62,
+   "pregunta": "¿Cuántos mundos hay donde los dos motores callan a la vez, y no porque no haya nada?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "4",
+   "porque": "contar los mundos donde los dos motores callan a la vez habiendo algo que encontrar exige el CP recalibrado del bloque 4"
+  },
+  {
+   "abierta_en": 63,
+   "pregunta": "¿Cuánto de lo que Diego \"sabe\" viene de órganos que nadie puede comprobar?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "9",
+   "porque": "cuanto de lo que Diego 'sabe' viene de organos que nadie puede comprobar se responde examinando organos, que es el bloque 9"
+  },
+  {
+   "abierta_en": 64,
+   "pregunta": "¿Qué haría falta para que Diego SUPIERA que puede pedir?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "8",
+   "porque": "que haria falta para que Diego SUPIERA que puede pedir es una pregunta de exploracion dirigida, no de capacidad: bloque 8"
+  },
+  {
+   "abierta_en": 65,
+   "pregunta": "¿Por qué se construyeron cuatro órganos que nadie llegó a conectar?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "por que se construyeron cuatro organos que nadie conecto es una auditoria de mi propio proceso. El INFORME-73 corrigio el CENSO —eran uno, no tres— pero no contesto POR QUE se construyeron"
+  },
+  {
+   "abierta_en": 66,
+   "pregunta": "¿Cambia todo esto con un brazo articulado en vez de un disco?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "5",
+   "porque": "si cambia todo con un brazo articulado en vez de un disco es exactamente la curva de grosor del bloque 5"
+  },
+  {
+   "abierta_en": 67,
+   "pregunta": "¿Por qué se derrumba el softmax espacial en la semilla 263 y no en las otras cuatro?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "5",
+   "porque": "el derrumbe del softmax espacial en la semilla 263 es un caso de la misma curva de grosor: bloque 5"
+  },
+  {
+   "abierta_en": 69,
+   "pregunta": "¿Cuántas de mis «líneas base tontas» son en realidad suposiciones mías?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "un censo de TODAS mis lineas base tontas pasadas es una auditoria del repositorio. Los prerregistros 67 y 68 ya traen linea base tonta con su nulo escrito, y en el 67 la tonta EMPATO; pero las anteriores no estan revisadas"
+  },
+  {
+   "abierta_en": 70,
+   "pregunta": "¿Cuántas listas escritas a mano tiene este proyecto que digan lo mismo dos veces?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "contar las listas escritas a mano que dicen lo mismo dos veces es una auditoria del repositorio"
+  },
+  {
+   "abierta_en": 71,
+   "pregunta": "¿Cuántos criterios congelados de este proyecto los pasaría una moneda?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "cuantos criterios congelados los pasaria una moneda es la auditoria que el error nº26 hizo obligatoria hacia delante, pero NO hacia atras: nadie ha repasado los criterios ya congelados"
+  },
+  {
+   "abierta_en": 72,
+   "pregunta": "¿Cuántas de mis «líneas base tontas» son en realidad suposiciones mías?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "ES LA MISMA PREGUNTA, PALABRA POR PALABRA, QUE ABRE EL INFORME-69, y nadie se dio cuenta hasta que esta cola existio. Encolada al mismo bloque, y el hecho queda escrito"
+  },
+  {
+   "abierta_en": 73,
+   "pregunta": "¿Qué otras terceras vías hay?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "que otras terceras vias hay —ni huerfano ni conectado por import, sino invocado por el latido— es una auditoria del censo de conexion"
+  },
+  {
+   "abierta_en": 75,
+   "pregunta": "¿Cuántos términos aguanta un buscador de invariantes antes de empezar a fabricarlos?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "7",
+   "porque": "cuantos terminos aguanta un buscador de invariantes antes de fabricarlos es una pregunta sobre el tamaño del diccionario, y el bloque 7 genera leyes con unidades para medirlo"
+  },
+  {
+   "abierta_en": 76,
+   "pregunta": "¿Cuántos de nuestros R² publicados exageran?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "revisar los R² publicados en 74 informes contra el control del INFORME-76 es mecanico y no lo he hecho: auditoria del repositorio"
+  },
+  {
+   "abierta_en": 77,
+   "pregunta": "¿Cuántos estudios nuestros abortaron por condición y tenían un invariante dentro?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "recuperar los vectores que TOPE_CONDICION tiro exige volver a correr estudios pasados, y el propio INFORME-77 dice que no lo hice. El INFORME-78 midio el efecto de la guarda en UN caso, no en los estudios abortados"
+  },
+  {
+   "abierta_en": 78,
+   "pregunta": "¿Para qué sirve `TOPE_CONDICION`?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "para que sirve TOPE_CONDICION ya esta anotado en el bloque 10 con su razon: no se borra una guarda por un resultado de pasada, necesita prerregistro propio"
+  },
+  {
+   "abierta_en": 79,
+   "pregunta": "¿Cuánto hay que subir el presupuesto para que la puerta dimensional deje de servir de nada?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "7",
+   "porque": "cuanto hay que subir el presupuesto para que la puerta dimensional deje de servir de nada se mide añadiendo la masa como tercera dimension base y subiendo el grado, y eso es el generador de leyes con unidades del bloque 7"
+  },
+  {
+   "abierta_en": 80,
+   "pregunta": "¿Cuántas preguntas abiertas hay en los 49 informes anteriores a la Regla 18, y qué pasó con ellas?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "la abre el acta de este mismo bloque, y el bloque 10 ya la lleva escrita: medir cuantas preguntas abiertas hay en los 49 informes anteriores a la Regla 18 exige decidir que cuenta como pregunta abierta en un texto sin formato"
+  },
+  {
+   "abierta_en": 81,
+   "pregunta": "¿Cuántas de nuestras guardas disparan sobre una cantidad que no es invariante a unidades?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "censar que guardas del proyecto disparan sobre una cantidad que no es invariante a unidades es una auditoria del repositorio, y el bloque 10 ya la lleva escrita con el precio medido por el INFORME-81: 45 corridas de 45 habrian sobrevivido con la kappa equilibrada"
+  },
+  {
+   "abierta_en": 82,
+   "pregunta": "¿Cuánta de la penalización por delgadez es de la PÉRDIDA y cuánta del MUESTREO de la convolución?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "5",
+   "porque": "separar la penalizacion de la PERDIDA de la del MUESTREO de la convolucion es una variante del mismo barrido: misma escena, misma curva, cambiando la zancada en vez del grosor. Cae en el bloque 5, que es el que tiene el montaje"
+  },
+  {
+   "abierta_en": 83,
+   "pregunta": "¿Hay en el repositorio alguna corrida real que caiga en el caso B?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "13",
+   "porque": "censar el kappa equilibrado de todas las matrices de diseño que el proyecto ha construido, buscando cuantas caen entre 1e6 y 1e16 con las columnas ya escaladas, es exactamente el trabajo del bloque 13: para que sirve una guarda de condicion y cual"
+  },
+  {
+   "abierta_en": 84,
+   "pregunta": "¿Cuántas de nuestras fichas de sanidad comprueban que la cantidad medida TENGA VARIANZA?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "10",
+   "porque": "revisar cuantas fichas de sanidad del proyecto comprueban que la cantidad medida TENGA VARIANZA es una auditoria del repositorio. El detector ya existe —d_objetivo_sin_varianza, error nº33— pero nadie ha repasado las fichas anteriores"
+  },
+  {
+   "abierta_en": 85,
+   "pregunta": "¿Cuánta de la «curva de grosor» es una curva de capacidad?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "5",
+   "porque": "barrer grosor x capacidad es una variante del mismo montaje del bloque 5: misma escena, misma curva, añadiendo la capacidad como segunda dimension. Necesita prerregistro propio y acota lo que el PAPER 2 puede prometer"
+  },
+  {
+   "abierta_en": 86,
+   "pregunta": "¿Por qué PySR recupera 0.0967 en mi montaje y 0.29 en su paper, y cuál de las tres causas candidatas lo explica: la muestra de 300 cargada de OEIS, el presupuesto por defecto de su regressors.PySR, o el ruido de 190 de los 900 problemas?",
+   "estado": "encolada",
+   "contestada_en": null,
+   "encolada_en": "20",
+   "porque": "el INFORME-86 mide la linea base tres veces por debajo de la cifra publicada y NO separa las tres causas. La distancia de arbol si cuadra (13.0 contra 13.4 de ellos), asi que el arnes no esta roto de forma obvia, pero mientras no se separe, cualquier comparacion futura contra PySR arrastra esta duda"
+  }
+ ],
+ "clasificada_por": "la clasificacion la hizo el autor (Claude) el 10-dic-2026 leyendo cada pregunta y buscando a mano un informe posterior que la tomara. La busqueda fue DIRIGIDA, no exhaustiva: pudo dejar en 'encolada' alguna pregunta que un acta posterior si contesto, y ese sesgo corre A FAVOR de mi propia prediccion del criterio C. Queda dicho"
 }

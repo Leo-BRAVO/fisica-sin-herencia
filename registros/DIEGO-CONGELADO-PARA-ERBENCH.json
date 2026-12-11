@@ -7,8 +7,7 @@
     "codigo/sindy3.py": "2de58e5bf631f542d843546d7abedee3ef3e58c1439011136353ca266ae274aa",
     "codigo/sindy4.py": "c0efccbc03b0071cd9f6aa49632bc79ce94866f5c1b4fe03df101facca4e1b35",
     "codigo/diccionario.py": "b935ce0d394ea6562316f4e86c149e9b394093ca912631e58bb8cbf32cdbb04b",
-    "codigo/escala.py": "1375923844cf3778b6bf6060d7d515e2c9805bcb5d4ea5fbc5b874af131b5520",
-    "registros/METODO-SELLOS.json": "9248262615a3eab21bf7cbd00fdf17040e41f409ea339cff0e2e8c90cc9fb4c4"
+    "codigo/escala.py": "1375923844cf3778b6bf6060d7d515e2c9805bcb5d4ea5fbc5b874af131b5520"
   },
   "sellos_vigentes_de_las_piezas_relevantes": {
     "diccionario": "sellado 2026-12-10 23:27:09",
@@ -25,5 +24,36 @@
   "modulos_sellados_en_total": 41,
   "que_significa_congelado": "si cualquiera de esas huellas cambia, la corrida de ERBench ya no es la de esta version y su acta no vale. El modulo erbench.py comprobara estas huellas al arrancar y se negara a correr si no coinciden",
   "lo_que_NO_se_congela_y_por_que": "el modulo erbench.py todavia no existe: es el envoltorio que el arnes de ellos exige, y se escribira despues de este congelado. Lo que se congela es EL MOTOR que el envoltorio va a llamar, no el envoltorio",
-  "ESTADO": "ERBENCH NO SE HA CORRIDO. Esperando el umbral y el OK del director."
+  "ESTADO": "ERBENCH NO SE HA CORRIDO. Esperando el umbral y el OK del director.",
+  "sellos_congelados_de_los_modulos_del_motor": {
+    "diccionario": {
+      "cuando": "2026-12-10 23:27:09",
+      "huella": "b935ce0d394ea656"
+    },
+    "escala": {
+      "cuando": "2026-08-10 18:41:31",
+      "huella": "1375923844cf3778"
+    },
+    "simetria": {
+      "cuando": "2026-12-10 22:27:12",
+      "huella": "8abbdc552a42f4e7"
+    },
+    "unidades": {
+      "cuando": "2026-12-10 23:10:03",
+      "huella": "a97da1c9a41d5610"
+    }
+  },
+  "ENMIENDA_1_por_que_se_corrigio_la_granularidad": {
+    "que_paso": "la primera version del congelado incluia la HUELLA DEL ARCHIVO ENTERO registros/METODO-SELLOS.json, y ese archivo CRECE cada vez que se sella cualquier modulo, incluido el propio erbench.py. Asi escrito, el congelado NO PODIA PASAR NUNCA: la corrida se nego a arrancar y tenia razon en negarse",
+    "se_probo_con_el_historial_antes_de_tocar_nada": {
+      "los_cuatro_archivos_del_motor": "BYTE A BYTE IDENTICOS al congelado",
+      "el_registro_de_sellos_cambio_por": "UNA SOLA ADICION: erbench",
+      "quitados": [],
+      "modificados": [],
+      "sellos_de_diccionario_escala_simetria_unidades": "IDENTICOS",
+      "comparado_contra": "git show 5ce796f:registros/METODO-SELLOS.json"
+    },
+    "que_se_cambio": "se congelan los SELLOS DE LOS MODULOS DEL MOTOR uno por uno, en vez de la huella del archivo que los contiene. Es MAS estricto donde importa —cada sello por separado— y quita una comprobacion que solo podia dar falsos positivos",
+    "que_NO_se_cambio": "ninguna huella del motor. Las cuatro siguen siendo las mismas, y la version de Diego es la misma que el director congelo"
+  }
 }
