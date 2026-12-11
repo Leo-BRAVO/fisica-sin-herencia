@@ -1,0 +1,133 @@
+{
+  "prerregistro": 69,
+  "censo": {
+    "actas_con_seccion": 29,
+    "preguntas": 30,
+    "sin_seccion_debiendo_tenerla": [
+      74
+    ],
+    "huecos_de_numeracion": [
+      68
+    ]
+  },
+  "testigo_escrito_a_mano": {
+    "50": 1,
+    "51": 1,
+    "52": 1,
+    "53": 1,
+    "54": 1,
+    "55": 1,
+    "56": 1,
+    "57": 1,
+    "58": 2,
+    "59": 1,
+    "60": 1,
+    "61": 1,
+    "62": 1,
+    "63": 1,
+    "64": 1,
+    "65": 1,
+    "66": 1,
+    "67": 1,
+    "69": 1,
+    "70": 1,
+    "71": 1,
+    "72": 1,
+    "73": 1,
+    "75": 1,
+    "76": 1,
+    "77": 1,
+    "78": 1,
+    "79": 1
+  },
+  "medido_por_el_extractor": {
+    "50": 1,
+    "51": 1,
+    "52": 1,
+    "53": 1,
+    "54": 1,
+    "55": 1,
+    "56": 1,
+    "57": 1,
+    "58": 2,
+    "59": 1,
+    "60": 1,
+    "61": 1,
+    "62": 1,
+    "63": 1,
+    "64": 1,
+    "65": 1,
+    "66": 1,
+    "67": 1,
+    "69": 1,
+    "70": 1,
+    "71": 1,
+    "72": 1,
+    "73": 1,
+    "75": 1,
+    "76": 1,
+    "77": 1,
+    "78": 1,
+    "79": 1
+  },
+  "A_el_testigo_se_reproduce_exacto": true,
+  "B_cuantas_lineas_pierde_el_estricto_frente_al_tonto": 61,
+  "B_muestra_fijada_con_semilla_701": [
+    {
+      "acta": 50,
+      "linea": "tocaba, porque nadie había preguntado *\"¿y si los mismos datos vinieran en otras unidades?\"*. Lo"
+    },
+    {
+      "acta": 35,
+      "linea": "| Característica | ¿Sirve para Diego? |"
+    },
+    {
+      "acta": 41,
+      "linea": "que detectar. Un observador pasivo no puede ni plantearse \"¿cuál de estas cosas soy yo?\"."
+    },
+    {
+      "acta": 19,
+      "linea": "- Pregunta nueva que abre: ¿unos ojos entrenados con pérdida de CONSERVACIÓN (además de predicción) verían las cantidades eternas directamente? (Conecta con Noether Networks — pero nuestra versión sería gobernada.)"
+    },
+    {
+      "acta": 25,
+      "linea": "cuánta es autocorrelación?** El nulo por barajado la responderá."
+    },
+    {
+      "acta": 56,
+      "linea": "> está inmovilizada?** Un humano sabe que su brazo dormido sigue siendo suyo. Diego, hoy, no —y no"
+    },
+    {
+      "acta": 45,
+      "linea": "> **P1** — *\"¿Nulos surrogados de las campañas insignia? (mendeley: se corre en la NUBE vía"
+    },
+    {
+      "acta": 47,
+      "linea": "| ¿Clasifica bien qué es su cuerpo? | **3 aciertos positivos, 4 negativos, CERO falsos** |"
+    },
+    {
+      "acta": 34,
+      "linea": "## 3. Verdicto honesto: ¿es ya un ente completo?"
+    },
+    {
+      "acta": 44,
+      "linea": "en un cuerpo de tres articulaciones acopladas?* El criterio del 1.5× viene de un experimento con"
+    }
+  ],
+  "C_reparto_de_estados": {
+    "contestada": 2,
+    "encolada": 27,
+    "descartada": 1
+  },
+  "C_prediccion_menos_de_10_contestadas": true,
+  "C_la_acusacion_del_director_quedaria_refutada_con_mas_de_20": false,
+  "C_todas_tienen_estado_valido": true,
+  "D_regla31_aprueba": true,
+  "E_denuncia_el_informe_74": true,
+  "E_denuncia_el_hueco_del_68": true,
+  "fallos_del_guardian_ahora": [],
+  "tonto_lineas_totales_en_el_corpus_del_testigo": 88,
+  "corpus_del_testigo": 79,
+  "lo_que_no_se_afirma": "el guardian comprueba la FORMA, no el contenido: 'contestada' significa que un informe posterior la toma, NO que la contesto bien. Y la clasificacion en los tres estados la hago yo",
+  "nodos_con_experimento_fisico_propio": "0 de 4"
+}
