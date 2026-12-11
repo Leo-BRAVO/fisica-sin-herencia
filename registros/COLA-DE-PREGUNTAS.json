@@ -248,6 +248,14 @@
       "contestada_en": null,
       "encolada_en": "10",
       "porque": "censar que guardas del proyecto disparan sobre una cantidad que no es invariante a unidades es una auditoria del repositorio, y el bloque 10 ya la lleva escrita con el precio medido por el INFORME-81: 45 corridas de 45 habrian sobrevivido con la kappa equilibrada"
+    },
+    {
+      "abierta_en": 82,
+      "pregunta": "¿Cuánta de la penalización por delgadez es de la PÉRDIDA y cuánta del MUESTREO de la convolución?",
+      "estado": "encolada",
+      "contestada_en": null,
+      "encolada_en": "5",
+      "porque": "separar la penalizacion de la PERDIDA de la del MUESTREO de la convolucion es una variante del mismo barrido: misma escena, misma curva, cambiando la zancada en vez del grosor. Cae en el bloque 5, que es el que tiene el montaje"
     }
   ],
   "clasificada_por": "la clasificacion la hizo el autor (Claude) el 10-dic-2026 leyendo cada pregunta y buscando a mano un informe posterior que la tomara. La busqueda fue DIRIGIDA, no exhaustiva: pudo dejar en 'encolada' alguna pregunta que un acta posterior si contesto, y ese sesgo corre A FAVOR de mi propia prediccion del criterio C. Queda dicho"

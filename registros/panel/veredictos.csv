@@ -12,3 +12,4 @@ INFORME-78,"ACTA DEL PRERREGISTRO 67: el número de condición no era invariante
 INFORME-79,"ACTA DEL PRERREGISTRO 68: el diccionario se genera sin que yo elija nada, y el presupuesto de constantes tiene",EL DICCIONARIO SE GENERA SIN QUE YO ELIJA,a favor
 INFORME-80,"ACTA DEL PRERREGISTRO 69: la cola existe y el guardián muerde, pero el extractor pierde preguntas reales de an","`A_el_testigo_se_reproduce_exacto: true`,",a favor
 INFORME-81,"ACTA DEL PRERREGISTRO 70: ningún piso fijo de CP puede ser el correcto, y el rival tonto nos gana","`A_aprueba: false`,",a favor
+INFORME-82,"ACTA DEL PRERREGISTRO 71: la pérdida por píxel subpondera objetos delgados, y está medido en curva; el arreglo",`A_aprueba: true` con,a favor
