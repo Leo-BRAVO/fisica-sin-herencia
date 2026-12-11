@@ -15,3 +15,4 @@ INFORME-81,"ACTA DEL PRERREGISTRO 70: ningún piso fijo de CP puede ser el corre
 INFORME-82,"ACTA DEL PRERREGISTRO 71: la pérdida por píxel subpondera objetos delgados, y está medido en curva; el arreglo",`A_aprueba: true` con,a favor
 INFORME-83,"ACTA DEL PRERREGISTRO 72: la guarda de hoy está demostrablemente mal, y lo que el barrido NO puede decir es qu","`A_aprueba: true`, `B1_aprueba: true`,",a favor
 INFORME-84,"ACTA DEL PRERREGISTRO 73: ESTUDIO ABANDONADO por su propia condición de abandono, y el arreglo de un defecto c","`abandono_se_declara: true`,",a favor
+INFORME-85,"ACTA DEL PRERREGISTRO 75: la penalización por delgadez NO es de la zancada, y quitar el submuestreo empeora la",`A_aprueba: true` con,a favor
