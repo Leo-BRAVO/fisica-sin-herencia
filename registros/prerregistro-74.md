@@ -105,7 +105,39 @@ en `registros/FIRMAS-02-DICIEMBRE.md`. Estado de cada una:
 | estimar tiempo de cómputo y uso de sesión | **HECHO**: `resultados/p74-erbench/estimacion-de-coste.json` |
 | proponer una muestra al azar de 300 y fijarla antes de correr | **HECHO y sellada** con su sha256 |
 
-### EL UMBRAL QUE DECIDE SI SE ARCHIVA LA LÍNEA DE FÍSICA — su decisión, mi recomendación
+### EL UMBRAL QUEDA FIJADO POR EL DIRECTOR — **(b)**, el 11-dic-2026
+> Sus palabras: *«Voy con tu recomendación: apruebo el umbral (b). Diego ≥ PySR en el subconjunto
+> polinómico de grado ≤ 3 y al menos 0,50 en absoluto.»*
+>
+> **CONDICIÓN DE ARCHIVO, congelada:** sobre el subconjunto de la muestra de 300 cuyos objetivos
+> **son polinomios de grado ≤ 3** en sus variables —el único donde la biblioteca de Diego puede
+> expresar la respuesta—, Diego debe **recuperar al menos tantas tareas como PySR** y **al menos el
+> 0.50 de ese subconjunto**. **Si no llega, se archiva la línea de física.**
+>
+> **TITULAR, por orden suya:** la **recuperación global** contra PySR sobre las 300, **sin
+> maquillaje**, se reporta como resultado principal aunque sea una derrota.
+>
+> **EL ÍNDICE DE JACCARD NO SE REPORTA**, por orden suya y porque el código del juez se rompe al
+> calcularlo.
+
+### MI PREDICCIÓN, ESCRITA ANTES DE CORRER Y ANTES DE QUE EXISTA UN SOLO DATO
+**Se compara con el resultado en el acta, acierte o falle.**
+
+| | predicción |
+|---|---|
+| **(a) recuperación global de Diego** | **0.00 – 0.05** |
+| **(a) recuperación global de PySR** | **0.20 – 0.35** (el paper da 0.29 ± 0.04 con esta misma configuración) |
+| **(a) quién gana el titular** | **PySR, y por mucho** |
+| **cuántas de las 300 son polinómicas de grado ≤ 3** | **entre 15 y 60** (5 % a 20 %) |
+| **(b) recuperación de Diego en el subconjunto** | **0.40 – 0.80** |
+| **(b) recuperación de PySR en el subconjunto** | **0.60 – 0.95** — PySR recupera polinomios con facilidad |
+| **(b) ¿aprueba la condición de archivo?** | **NO LO SÉ, y es la apuesta de verdad.** Diego ≥ PySR en el subconjunto es genuinamente incierto: allí la biblioteca contiene la verdad exacta, pero PySR también los encuentra bien |
+
+**Y una cosa que puede invalidar (b) sin que nadie falle:** si el subconjunto polinómico sale **muy
+pequeño** —menos de 15 tareas— una tasa sobre él no distingue casi nada y lo diré en el acta en vez
+de citarla como si fuera una medida.
+
+### LA RECOMENDACIÓN QUE EL DIRECTOR ACEPTÓ — queda como registro de qué se firmó
 **(a) Recuperación global:** Diego ≥ PySR sobre las 300.
 **Le digo antes de que lo fije: esto archiva la línea de física casi con certeza.** Una biblioteca de
 monomios de grado 3 **no puede expresar** `sin`, `exp`, `log` ni `sqrt`, y la muestra está llena de
