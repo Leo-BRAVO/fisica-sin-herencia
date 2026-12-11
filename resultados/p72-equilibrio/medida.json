@@ -1,0 +1,265 @@
+{
+  "prerregistro": 72,
+  "semillas": [
+    853,
+    857,
+    859,
+    863,
+    877,
+    881,
+    883,
+    887,
+    907,
+    911,
+    919,
+    929,
+    937,
+    941,
+    947
+  ],
+  "betas": [
+    1.0,
+    10.0,
+    100.0,
+    300.0,
+    1000.0,
+    10000.0
+  ],
+  "guardas": [
+    "actual",
+    "tonta",
+    "equilibrada"
+  ],
+  "tope": 1000000.0,
+  "tope_tonto": 1e+16,
+  "amplitudes": [
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+  ],
+  "barridos": {
+    "caida_con_roce": {
+      "actual": {
+        "1": {
+          "recupera": 0,
+          "aborta": 15
+        },
+        "10": {
+          "recupera": 0,
+          "aborta": 15
+        },
+        "100": {
+          "recupera": 0,
+          "aborta": 15
+        },
+        "300": {
+          "recupera": 0,
+          "aborta": 15
+        },
+        "1000": {
+          "recupera": 0,
+          "aborta": 15
+        },
+        "10000": {
+          "recupera": 0,
+          "aborta": 15
+        }
+      },
+      "tonta": {
+        "1": {
+          "recupera": 0,
+          "aborta": 0
+        },
+        "10": {
+          "recupera": 0,
+          "aborta": 0
+        },
+        "100": {
+          "recupera": 0,
+          "aborta": 0
+        },
+        "300": {
+          "recupera": 0,
+          "aborta": 0
+        },
+        "1000": {
+          "recupera": 0,
+          "aborta": 0
+        },
+        "10000": {
+          "recupera": 0,
+          "aborta": 0
+        }
+      },
+      "equilibrada": {
+        "1": {
+          "recupera": 0,
+          "aborta": 0
+        },
+        "10": {
+          "recupera": 0,
+          "aborta": 0
+        },
+        "100": {
+          "recupera": 0,
+          "aborta": 0
+        },
+        "300": {
+          "recupera": 0,
+          "aborta": 0
+        },
+        "1000": {
+          "recupera": 0,
+          "aborta": 0
+        },
+        "10000": {
+          "recupera": 0,
+          "aborta": 0
+        }
+      }
+    },
+    "oscilador": {
+      "actual": {
+        "1": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "10": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "100": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "300": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "1000": {
+          "recupera": 0,
+          "aborta": 15
+        },
+        "10000": {
+          "recupera": 0,
+          "aborta": 15
+        }
+      },
+      "tonta": {
+        "1": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "10": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "100": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "300": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "1000": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "10000": {
+          "recupera": 7,
+          "aborta": 0
+        }
+      },
+      "equilibrada": {
+        "1": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "10": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "100": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "300": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "1000": {
+          "recupera": 7,
+          "aborta": 0
+        },
+        "10000": {
+          "recupera": 7,
+          "aborta": 0
+        }
+      }
+    }
+  },
+  "alucinaciones_sobre_señal_plana_de_75": {
+    "actual": 0,
+    "tonta": 0,
+    "equilibrada": 0
+  },
+  "A_por_beta_la_equilibrada_no_pierde": {
+    "1": true,
+    "10": true,
+    "100": true,
+    "300": true,
+    "1000": true,
+    "10000": true
+  },
+  "A_aprueba": true,
+  "B1_aborta_la_actual_de_15": 15,
+  "B1_aborta_la_equilibrada_de_15": 0,
+  "B1_aprueba": true,
+  "B2_recupera_la_actual": 0,
+  "B2_recupera_la_equilibrada": 0,
+  "B2_aprueba": false,
+  "B2_sin_valor_estadistico": "'al menos 1 de 15' lo pasa casi cualquier cosa bajo p=0.5: P(X>=1|15,0.5) = 0.9999694824. Es una REPLICA del bloque 4, que midio 2 de 15 con otras semillas, no una prueba",
+  "C_alucinaciones_de_la_equilibrada": 0,
+  "C_aprueba": true,
+  "D_corridas_en_que_discrepan_equilibrada_y_tonta": 0,
+  "D_aprueba": false,
+  "D_muestra_de_discrepancias": [],
+  "D_si_es_cero_que_significa": "los datos NO justifican preferir la guarda equilibrada a subir el tope, aunque tenga mejor argumento teorico. El INFORME-78 ya midio que empatan en su barrido",
+  "E_el_veredicto_de_la_equilibrada_no_cambia_con_las_unidades": {
+    "caida_con_roce": true,
+    "oscilador": true
+  },
+  "E_aprueba": true,
+  "E_y_la_tonta_tambien_lo_pasa": "E demuestra que la guarda ACTUAL esta mal, no que la equilibrada sea mejor que la tonta: un tope de 1e16 no se activa casi nunca",
+  "abandono_se_declara": false,
+  "probabilidad_de_15_de_15": 3.0517578125e-05,
+  "lo_que_no_se_afirma": "no se afirma que la guarda equilibrada sea la correcta, solo si rompe, rescata, calla, y si algo la distingue de subir el tope. El bloque 4 midio que el tope era UNA causa del cero de la caida, no LA causa, y la otra sigue sin medir",
+  "ENMIENDA_1_quien_caza_que": {
+    "degeneracion_exacta": {
+      "kappa_cruda": 1.523487301172547e+16,
+      "kappa_equilibrada": 1.5917553373913792e+16,
+      "la_caza_la_actual": true,
+      "la_caza_la_tonta": true,
+      "la_caza_la_equilibrada": true
+    },
+    "colinealidad_real": {
+      "kappa_cruda": 183832542.3375392,
+      "kappa_equilibrada": 183832542.91927582,
+      "la_caza_la_actual": true,
+      "la_caza_la_tonta": false,
+      "la_caza_la_equilibrada": true
+    },
+    "solo_un_cambio_de_unidades": {
+      "kappa_cruda": 1116132301819.7373,
+      "kappa_equilibrada": 1.1867369040603621,
+      "la_caza_la_actual": true,
+      "la_caza_la_tonta": false,
+      "la_caza_la_equilibrada": false
+    }
+  },
+  "ENMIENDA_1_no_es_un_criterio": "medido DESPUES de ver que el criterio D salio CERO. NO rescata ningun criterio: el apoyo empirico del barrido para preferir la equilibrada a subir el tope sigue siendo nulo. Mide si la diferencia existe EN PRINCIPIO, sobre tres matrices construidas a mano",
+  "nodos_con_experimento_fisico_propio": "0 de 4"
+}

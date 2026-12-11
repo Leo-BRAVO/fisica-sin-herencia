@@ -256,6 +256,14 @@
       "contestada_en": null,
       "encolada_en": "5",
       "porque": "separar la penalizacion de la PERDIDA de la del MUESTREO de la convolucion es una variante del mismo barrido: misma escena, misma curva, cambiando la zancada en vez del grosor. Cae en el bloque 5, que es el que tiene el montaje"
+    },
+    {
+      "abierta_en": 83,
+      "pregunta": "¿Hay en el repositorio alguna corrida real que caiga en el caso B?",
+      "estado": "encolada",
+      "contestada_en": null,
+      "encolada_en": "13",
+      "porque": "censar el kappa equilibrado de todas las matrices de diseño que el proyecto ha construido, buscando cuantas caen entre 1e6 y 1e16 con las columnas ya escaladas, es exactamente el trabajo del bloque 13: para que sirve una guarda de condicion y cual"
     }
   ],
   "clasificada_por": "la clasificacion la hizo el autor (Claude) el 10-dic-2026 leyendo cada pregunta y buscando a mano un informe posterior que la tomara. La busqueda fue DIRIGIDA, no exhaustiva: pudo dejar en 'encolada' alguna pregunta que un acta posterior si contesto, y ese sesgo corre A FAVOR de mi propia prediccion del criterio C. Queda dicho"
