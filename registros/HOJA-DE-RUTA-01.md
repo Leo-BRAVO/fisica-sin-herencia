@@ -496,23 +496,52 @@ implícito; la auditoría acota lo declarado, no lo latente.*
 
 ## 6. REGISTRO DE AVANCE
 
-### REGLA DE CIERRE — fijada por el director el 11-dic-2026
-> **1. Un criterio sin número cuenta como REPROBADO.** Un criterio que se evalúa después de ver los
-> datos no es un criterio.
+### REGLA DE CIERRE — fijada por el director el 11-dic-2026 y **precisada por él el mismo día**
+> **1. QUÉ CUENTA COMO CRITERIO.** Precisión del director:
+> - **Un criterio con DIRECCIÓN escrita** (signo o sentido del cambio) **CUENTA como criterio
+>   válido**, porque **puede reprobar si sale al revés**.
+> - **Un criterio de TAMAÑO sin número** («alto», «bueno», «claro») **NO cuenta y se da por
+>   REPROBADO.**
+> - *(Lectura que aplico y declaro: un **predicado binario** —«se rechaza», «no está vacía», «da el
+>   mismo veredicto»— también cuenta, porque puede fallar. No es un criterio de tamaño.)*
 > **2. Un bloque cuyo criterio de ADOPCIÓN reprobó se marca REPROBADO**, no «CERRADO con X
 > REPROBADO». El criterio de adopción es el que decide si lo que el bloque construía se usa.
 > **3. Esta regla reetiqueta la tabla. NO toca ninguna acta:** cada acta dice lo que midió, y lo que
 > cambia es cómo se cuenta aquí.
+
+### EL BARRIDO DE LA REGLA 1, hecho el 11-dic-2026 sobre LOS 74 PRERREGISTROS
+**Resultado: UN SOLO criterio cae en todo el proyecto, y es el que el director ya había señalado.**
+
+| prerregistro | criterio | cómo está escrito | veredicto |
+|---|---|---|---|
+| **65** | **B** | *«la selectividad es **alta** en las 15»* | **REPROBADO — tamaño sin número** |
+| 47 | D | «`sindy3` debe **seguir fallando** A y B» | válido, predicado binario |
+| 50 | A | «la intersección **no está vacía**» | válido, predicado binario |
+| 52 | A | «declara invariante en **5 de 5**» | válido, umbral de conteo |
+| 52 | C | «**no** declara invariante en **5 de 5**» | válido, umbral de conteo |
+| 52 | D | «da **el mismo veredicto** en las 5 semillas» | válido, igualdad |
+| 58 | B | «se lleva **menos de 2.0 de 10**» | válido, comparación numérica |
+| 62 | B | «**menos de 2.0 de 10**» | válido, comparación numérica |
+| 66 | **B** | «romper la simetría **BAJA** κ» | **válido, DIRECCIÓN** — salió ×7 348 401 682 |
+| 72 | E | «**el mismo** en los seis β» | válido, igualdad |
+
+> **Y UNA COSA QUE NO PUEDO MECANIZAR, con la prueba de por qué.** Intenté convertir la regla en un
+> detector de texto y **no se puede con listas de palabras**: mi primer barrido dio por bueno el
+> criterio B del prerregistro 65 **porque contiene un «15»** —el número de semillas, que no es un
+> umbral— y marcó como sospechosos nueve criterios válidos. **«Contiene un dígito» no es «tiene
+> umbral».** Lo mecanizable es **hacia delante**: que cada prerregistro nuevo escriba su umbral en
+> forma comprobable (`UMBRAL A: recuperacion >= 12/15`), y eso sí se puede exigir. Hacia atrás hay
+> que leer cada criterio a mano, y está leído: la tabla de arriba es ese trabajo.
 
 *Cada bloque, al cerrarse, se marca aquí con su número de informe y la fecha. Una sesión nueva lee
 esta tabla para saber dónde está.*
 
 | bloque | estado | informe | fecha |
 |---|---|---|---|
-| 1 panel de métricas | **REPROBADO** — su criterio B no tenía número (regla de cierre 1); y su ficha pasa por la semilla que le toca (CORRECCIÓN-04) · **pendiente de la decisión del director, §5.9** | INFORME-76 + CORRECCIÓN-04 | 11-dic-2026 |
-| 2 κ y Noether | **PENDIENTE DE LECTURA DE LA REGLA** — su criterio B («romper la simetría BAJA κ») no tiene número, pero sí **dirección**. §5.11 | INFORME-77 + CORRECCIÓN-03 | 10-dic-2026 |
+| 1 panel de métricas | **REPROBADO — CONFIRMADO POR EL DIRECTOR el 11-dic-2026** por no tener número; y su ficha pasa por la semilla que le toca (CORRECCIÓN-04). **El umbral para su sucesor ya está fijado por él: selectividad ≥ 0.5 en TODAS las semillas** | INFORME-76 + CORRECCIÓN-04 | 11-dic-2026 |
+| 2 κ y Noether | **CERRADO** — la precisión del director del 11-dic resuelve su criterio B: tiene **dirección**, luego es válido, y aprobó con ×7 348 401 682. Los cinco criterios aprueban | INFORME-77 + CORRECCIÓN-03 | 11-dic-2026 |
 | 3a κ invariante a unidades | **REPROBADO** — el criterio A era el de adopción y reprobó (regla de cierre 2). Lo que sí quedó medido: κ cruda **no** es invariante a unidades | INFORME-78 | 10-dic-2026 |
-| 3b diccionario generado | **PENDIENTE DE CONFIRMACIÓN** — su criterio A aprueba sólo con la enmienda 1, y juzgar mis propios criterios no es delegable (§5.10) | INFORME-79 | 10-dic-2026 |
+| 3b diccionario generado | **CERRADO** — **el director aprobó la enmienda 1 el 11-dic-2026 como arreglo de código, no como cambio de criterio.** La decisión es SUYA, no mía | INFORME-79 | 11-dic-2026 |
 | 4 CP recalibrado | **REPROBADO** — A, C1 y D reprobaron, y D era el de adopción (regla de cierre 2). Lo que sí quedó medido: **ningún piso fijo de CP puede ser el correcto** | INFORME-81 | 11-dic-2026 |
 | 5 curva de grosor | **PARTIDO: la CURVA aprueba (A, B, C, F) · el ARREGLO BARATO queda REPROBADO** (D y E eran su criterio de adopción). **No se llama publicable hasta medir la zancada, §3 bloque 16** | INFORME-82 | 11-dic-2026 |
 | 6 ¿lo usa el predictor? | **ABANDONADO por su propia condición** | INFORME-84 | 11-dic-2026 |

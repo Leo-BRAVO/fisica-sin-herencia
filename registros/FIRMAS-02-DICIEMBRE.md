@@ -8,7 +8,23 @@ una firma sobre una recomendación sólo vale si la recomendación consta.
 
 **Revocable con una palabra**, como todas.
 
-> ### DOS FIRMAS PASAN A «PENDIENTE DE CONFIRMACIÓN EXPRESA» — 11-dic-2026
+> ### LAS DOS SUSPENDIDAS QUEDAN RESUELTAS — 11-dic-2026, por decisión expresa del director
+> **1. La firma 4 está CONFIRMADA.** Sus palabras: *«Firma 4: confirmo el cambio de promesa a
+> "herencia declarada". El nombre del repositorio no cambia.»* La enmienda de `CIMIENTOS.md` §1
+> queda **vigente**.
+> **2. La enmienda 1 del prerregistro 68 está APROBADA, Y LA DECISIÓN ES SUYA.** Sus palabras:
+> *«la apruebo como arreglo de código, no como cambio de criterio. Registra que la decisión es
+> mía.»* **Queda registrado: la aprobó él, no yo.** Mi dictamen del 11-dic sigue retirado y el
+> argumento queda como argumento, no como decisión. El bloque 3b pasa a **CERRADO**.
+> **3. El criterio B del prerregistro 65 queda REPROBADO** por no tener número, confirmado por él.
+> Y fija el umbral para su sucesor: **selectividad de al menos 0.5 en TODAS las semillas**, escrito
+> antes de correr.
+> **4. Precisión de la regla de cierre:** *«un criterio con dirección escrita (signo o sentido del
+> cambio) cuenta como criterio válido, porque puede reprobar si sale al revés. Un criterio de tamaño
+> sin número ("alto", "bueno", "claro") no cuenta y se da por reprobado.»* Aplicada y barrida sobre
+> los 74 prerregistros: **cae uno solo**, el B del 65. El bloque 2 queda **CERRADO**.
+
+> ### DOS FIRMAS PASARON POR «PENDIENTE DE CONFIRMACIÓN EXPRESA» — 11-dic-2026
 > El director ordenó marcar así **la firma 4** (cambia la promesa del proyecto) y **la enmienda 1
 > del prerregistro 68** (declaraba aprobado un criterio mío). La razón, con sus palabras: *«no uses
 > la delegación del director para juzgar tus propios criterios»*. **Las dos quedan suspendidas
@@ -17,6 +33,26 @@ una firma sobre una recomendación sólo vale si la recomendación consta.
 declarado que **mover un umbral prerregistrado después de ver los datos es suyo y no delegable**.
 Ese mismo día me delegó tres decisiones a mi criterio; **no usé esa delegación para tocar ningún
 umbral**, y mi recomendación sobre `PISO_CP` fue precisamente **no mover nada** (INFORME-81 §3).
+
+---
+
+## CONDICIONES DEL DIRECTOR ANTES DE CORRER ERBENCH — copiadas literalmente, 11-dic-2026
+
+**Primer bloque de condiciones, con sus palabras:**
+
+> *«Antes de correr ERBench, cumple tres condiciones y espera mi OK. Primero, cierra los pasos que
+> faltan del plan de correcciones. Segundo, congela una versión de Diego y no la cambies después.
+> Tercero, escribe en un prerregistro, antes de correr, cuánto le tiene que ganar a PySR en el
+> conjunto público para seguir; si no llega, se archiva la línea de física.»*
+
+**Segundo bloque, con sus palabras:**
+
+> *«Antes de correr ERBench, estímame cuánto tiempo de cómputo y cuánto uso de sesión tomaría correr
+> Diego y PySR sobre las 10.000 fórmulas. Propón primero una muestra al azar de 300 fórmulas, fija
+> la muestra antes de correr y espera mi OK.»*
+
+**Estado: ERBENCH NO SE CORRE. Esperando su OK.** Lo que queda por hacer antes de pedírselo está en
+el §3 del prerregistro-74 y en el bloque 16 de la hoja de ruta.
 
 ---
 

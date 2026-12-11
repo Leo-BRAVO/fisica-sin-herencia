@@ -1,0 +1,89 @@
+{
+  "que_es": "estimacion de coste pedida por el director antes de correr ERBench. Medido, no supuesto",
+  "medido_en_el_sondeo": {
+    "tareas_del_sondeo": [
+      "oeis_384",
+      "syneq_1242",
+      "syneq_3284"
+    ],
+    "de_donde_salen": "del COMPLEMENTO de la muestra de 300, para no contaminarla",
+    "problemas_por_tarea": 3,
+    "segundos_por_problema": {
+      "generar_el_problema": 0.0,
+      "ajuste_de_diego": 0.008,
+      "ajuste_de_pysr_configuracion_por_defecto_de_sus_autores": {
+        "mediana": 5.6,
+        "media": 6.8,
+        "maximo": 9.4
+      },
+      "evaluar_recovery": 0.2884,
+      "evaluar_ted": 0.0027,
+      "evaluar_numeric": 0.004,
+      "evaluar_complexity": 0.002,
+      "evaluar_tradeoff": 0.003,
+      "evaluar_todo_lo_que_corre": 0.3001
+    }
+  },
+  "estimacion_muestra_de_300_tareas_900_problemas": {
+    "diego_ajuste_segundos": 7.2,
+    "diego_evaluacion_segundos": 270.1,
+    "diego_total_minutos": 4.6,
+    "pysr_ajuste_segundos": 6120.0,
+    "pysr_evaluacion_segundos": 270.1,
+    "pysr_total_horas": 1.78,
+    "linreg_total_minutos": 4.5,
+    "TOTAL_HORAS": 1.93
+  },
+  "estimacion_las_10000_tareas_30000_problemas": {
+    "diego_total_horas": 2.6,
+    "pysr_ajuste_horas": 56.7,
+    "pysr_evaluacion_horas": 2.5,
+    "pysr_total_horas": 59.2,
+    "linreg_total_horas": 2.5,
+    "TOTAL_HORAS": 64.3,
+    "TOTAL_DIAS": 2.68,
+    "y_es_un_SUELO_no_un_techo": "las tres tareas del sondeo tienen 2 variables. El coste de PySR crece con la dimension y con el numero de muestras, y la muestra tiene tareas de mas variables. Rango realista: 2.5 a 5 dias",
+    "no_es_viable_en_esta_sesion": "el contenedor se recicla por inactividad y esta sesion ya se reinicio una vez hoy. Una corrida de dos dias y medio no sobrevive, y una rutina programada NO PUEDE EMPUJAR hasta que el director añada el repositorio a sus fuentes (§0 de la hoja de ruta)"
+  },
+  "uso_de_sesion": {
+    "la_corrida_es_UN_comando_en_segundo_plano": true,
+    "coste_en_tokens_mio": "unas pocas llamadas de herramienta, del orden de miles de tokens",
+    "el_coste_real_es_reloj_de_pared_y_el_riesgo_de_perder_el_contenedor": true
+  },
+  "DOS_DEFECTOS_DEL_JUEZ_ENCONTRADOS_Y_NO_ARREGLADOS": {
+    "1_numpy": {
+      "que_pasa": "benchmark.py linea 470 usa np.row_stack, retirado en numpy 2. Aqui hay numpy 2.5.3",
+      "cuantos_simbolos_retirados_usan": 1,
+      "como_se_resuelve": "restaurando el alias EN MI CODIGO, nunca en el suyo: np.row_stack = np.vstack antes de importarlos. row_stack era un alias documentado de vstack, asi que la restauracion conserva la semantica",
+      "su_fichero_queda_intacto": true
+    },
+    "2_jaccard": {
+      "que_pasa": "metrics.jaccard_index llama a utils.get_alternatives, que da a cada simplificacion de sympy timeout/12 = 8.3 ms y llama a p.terminate() ANTES de mirar p.exitcode. Un hijo terminado por señal tiene exitcode -15, que NO es None, asi que no entra en la rama de 'expiro' y q.get(block=False) lanza _queue.Empty",
+      "es_un_defecto_de_SU_codigo": true,
+      "no_lo_arreglo": "el director ordeno no modificar el evaluador",
+      "consecuencia": "el Jaccard NO SE PUEDE REPORTAR en esta maquina. recovery y ted SI corren, y recovery es la metrica titular"
+    }
+  },
+  "metricas_que_SI_corren": [
+    "recovery",
+    "ted",
+    "numeric (8)",
+    "complexity (3)",
+    "tradeoff (1)"
+  ],
+  "metricas_que_NO_corren": [
+    "jaccard"
+  ],
+  "huellas_del_evaluador_sin_cambios": {
+    "src/benchmark.py": "122aee3f6d9741065555c629bb0439eeed7644ce8be9757374da4cf97a678d1d",
+    "src/metrics.py": "170a11eb039d5bb2aaaeb6e7b3cb03ac2db1ceab092f4a4fdfef9201b24786f1",
+    "train.csv": "03c0ceb53ed0348650c0a94ed5cd1e452325d2b7c7d3be68f9a458316eda33b1"
+  },
+  "muestra": {
+    "cuantas": 300,
+    "semilla": 10111,
+    "sha256": "b398cceebf48198a788b02d4d05abc68413a6fa7c644d98ac769241e357e9737",
+    "fijada_antes_de_correr": true
+  },
+  "ESTADO": "ERBENCH NO SE HA CORRIDO. Esperando el OK del director."
+}
