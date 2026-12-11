@@ -1,0 +1,29 @@
+{
+  "que_es": "VERSION CONGELADA DE DIEGO para la corrida de ERBench. Condicion 2 del director del 11-dic-2026: \"congela una version de Diego y no la cambies despues\"",
+  "cuando": "11 de diciembre de 2026",
+  "commit_de_la_rama": "b451df606f8853fc2c2829d3a7f0e59eb5bcfba6",
+  "commit_de_main_empujado": "5ce796f6b05a47217632fd078fcac3fca0a78351",
+  "huellas_de_las_piezas_que_la_corrida_usara": {
+    "codigo/sindy3.py": "2de58e5bf631f542d843546d7abedee3ef3e58c1439011136353ca266ae274aa",
+    "codigo/sindy4.py": "c0efccbc03b0071cd9f6aa49632bc79ce94866f5c1b4fe03df101facca4e1b35",
+    "codigo/diccionario.py": "b935ce0d394ea6562316f4e86c149e9b394093ca912631e58bb8cbf32cdbb04b",
+    "codigo/escala.py": "1375923844cf3778b6bf6060d7d515e2c9805bcb5d4ea5fbc5b874af131b5520",
+    "registros/METODO-SELLOS.json": "9248262615a3eab21bf7cbd00fdf17040e41f409ea339cff0e2e8c90cc9fb4c4"
+  },
+  "sellos_vigentes_de_las_piezas_relevantes": {
+    "diccionario": "sellado 2026-12-10 23:27:09",
+    "unidades": "sellado 2026-12-10 23:10:03",
+    "escala": "sellado 2026-08-10 18:41:31",
+    "simetria": "sellado 2026-12-10 22:27:12",
+    "grosor": "sellado 2026-12-11 02:26:06",
+    "zancada": "sellado 2026-12-11 03:59:53",
+    "cp": "sellado 2026-12-11 01:57:22",
+    "equilibrio": "sellado 2026-12-11 02:45:07",
+    "preguntas": "sellado 2026-12-10 23:53:40",
+    "usa": "sellado 2026-12-11 03:04:37"
+  },
+  "modulos_sellados_en_total": 41,
+  "que_significa_congelado": "si cualquiera de esas huellas cambia, la corrida de ERBench ya no es la de esta version y su acta no vale. El modulo erbench.py comprobara estas huellas al arrancar y se negara a correr si no coinciden",
+  "lo_que_NO_se_congela_y_por_que": "el modulo erbench.py todavia no existe: es el envoltorio que el arnes de ellos exige, y se escribira despues de este congelado. Lo que se congela es EL MOTOR que el envoltorio va a llamar, no el envoltorio",
+  "ESTADO": "ERBENCH NO SE HA CORRIDO. Esperando el umbral y el OK del director."
+}
