@@ -13,11 +13,12 @@ Las "leyes físicas" humanas no son el universo: son **compresiones humanas de o
 
 **Hipótesis del proyecto:** si un sistema de IA comprime datos experimentales crudos SIN acceso a las teorías humanas, puede encontrar compresiones alternativas — posiblemente mejores — de la misma realidad.
 
-> ### ENMIENDA A LA PROMESA — ⚠ PENDIENTE DE CONFIRMACIÓN EXPRESA DEL DIRECTOR
-> **Firmada el 11 de diciembre de 2026 dentro de una lista de ocho puntos, y SUSPENDIDA el
-> mismo día por orden suya: una respuesta de tres palabras a ocho puntos no basta para
-> cambiar la promesa del proyecto. Hasta que la confirme por separado, la promesa vigente
-> sigue siendo la de arriba.** Registro: `registros/FIRMAS-02-DICIEMBRE.md` §4.
+> ### ENMIENDA A LA PROMESA — **CONFIRMADA EXPRESAMENTE POR EL DIRECTOR el 11 de diciembre de 2026**
+> Firmada primero dentro de una lista de ocho puntos, **suspendida el mismo día** por él —una
+> respuesta de tres palabras a ocho puntos no bastaba para un cambio de esta talla— y **confirmada
+> por separado**, con sus palabras: *«Firma 4: confirmo el cambio de promesa a "herencia declarada".
+> El nombre del repositorio no cambia.»* **La enmienda está VIGENTE. El nombre del repositorio NO
+> cambia.** Registro: `registros/FIRMAS-02-DICIEMBRE.md` §4.
 > **La promesa del proyecto deja de ser «sin herencia» y pasa a ser:**
 >
 > > **Herencia declarada, y el descubrimiento medido como corrección del error heredado.**
