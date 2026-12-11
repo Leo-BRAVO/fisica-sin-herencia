@@ -1,0 +1,148 @@
+{
+  "QUE_ES": "desglose DESCRIPTIVO y POSTERIOR de la corrida del prerregistro 74. No es un criterio y no decide nada: el veredicto esta en medida.json",
+  "problemas": 900,
+  "tareas": 300,
+  "tareas_polinomicas_de_grado_<=3": 30,
+  "problemas_polinomicos": 90,
+  "cuadra_tareas_por_tres": true,
+  "brazos": {
+    "diego": {
+      "recuperadas": 5,
+      "problemas": 900,
+      "recuperadas_en_el_subconjunto_polinomico": 5,
+      "problemas_polinomicos": 90,
+      "recuperadas_fuera_del_subconjunto": 0,
+      "problemas_fuera_del_subconjunto": 810,
+      "recuperadas_con_ruido_mayor_que_cero": 0,
+      "problemas_con_ruido_mayor_que_cero": 190,
+      "recuperadas_sin_ruido": 5,
+      "problemas_sin_ruido": 710,
+      "ted_mediano": 13.5,
+      "respuestas_que_son_constante_pura": 178,
+      "por_nivel_de_ruido": {
+        "0.0": {
+          "recuperadas": 5,
+          "problemas": 710
+        },
+        "1e-06": {
+          "recuperadas": 0,
+          "problemas": 26
+        },
+        "1e-05": {
+          "recuperadas": 0,
+          "problemas": 33
+        },
+        "0.0001": {
+          "recuperadas": 0,
+          "problemas": 33
+        },
+        "0.001": {
+          "recuperadas": 0,
+          "problemas": 30
+        },
+        "0.01": {
+          "recuperadas": 0,
+          "problemas": 26
+        },
+        "0.1": {
+          "recuperadas": 0,
+          "problemas": 42
+        }
+      }
+    },
+    "pysr": {
+      "recuperadas": 87,
+      "problemas": 900,
+      "recuperadas_en_el_subconjunto_polinomico": 16,
+      "problemas_polinomicos": 90,
+      "recuperadas_fuera_del_subconjunto": 71,
+      "problemas_fuera_del_subconjunto": 810,
+      "recuperadas_con_ruido_mayor_que_cero": 9,
+      "problemas_con_ruido_mayor_que_cero": 190,
+      "recuperadas_sin_ruido": 78,
+      "problemas_sin_ruido": 710,
+      "ted_mediano": 13.0,
+      "respuestas_que_son_constante_pura": 39,
+      "por_nivel_de_ruido": {
+        "0.0": {
+          "recuperadas": 78,
+          "problemas": 710
+        },
+        "1e-06": {
+          "recuperadas": 3,
+          "problemas": 26
+        },
+        "1e-05": {
+          "recuperadas": 3,
+          "problemas": 33
+        },
+        "0.0001": {
+          "recuperadas": 2,
+          "problemas": 33
+        },
+        "0.001": {
+          "recuperadas": 1,
+          "problemas": 30
+        },
+        "0.01": {
+          "recuperadas": 0,
+          "problemas": 26
+        },
+        "0.1": {
+          "recuperadas": 0,
+          "problemas": 42
+        }
+      }
+    },
+    "lineal": {
+      "recuperadas": 2,
+      "problemas": 900,
+      "recuperadas_en_el_subconjunto_polinomico": 2,
+      "problemas_polinomicos": 90,
+      "recuperadas_fuera_del_subconjunto": 0,
+      "problemas_fuera_del_subconjunto": 810,
+      "recuperadas_con_ruido_mayor_que_cero": 0,
+      "problemas_con_ruido_mayor_que_cero": 190,
+      "recuperadas_sin_ruido": 2,
+      "problemas_sin_ruido": 710,
+      "ted_mediano": 11.0,
+      "respuestas_que_son_constante_pura": 29,
+      "por_nivel_de_ruido": {
+        "0.0": {
+          "recuperadas": 2,
+          "problemas": 710
+        },
+        "1e-06": {
+          "recuperadas": 0,
+          "problemas": 26
+        },
+        "1e-05": {
+          "recuperadas": 0,
+          "problemas": 33
+        },
+        "0.0001": {
+          "recuperadas": 0,
+          "problemas": 33
+        },
+        "0.001": {
+          "recuperadas": 0,
+          "problemas": 30
+        },
+        "0.01": {
+          "recuperadas": 0,
+          "problemas": 26
+        },
+        "0.1": {
+          "recuperadas": 0,
+          "problemas": 42
+        }
+      }
+    }
+  },
+  "cuadra_con_la_medida": {
+    "diego": true,
+    "pysr": true,
+    "lineal": true
+  },
+  "veces_que_pysr_recupera_lo_de_diego": 17.4
+}

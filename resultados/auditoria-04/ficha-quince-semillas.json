@@ -1,0 +1,305 @@
+{
+  "que_es": "la ficha de panel.py corrida sobre LAS QUINCE SEMILLAS en vez de la 3. panel.py esta SELLADO y no se edita: el arreglo va en este modulo nuevo que lo importa, como manda la lista del director",
+  "umbral_fijado_por_el_director": 0.5,
+  "la_ficha_de_panel_usa_una_sola_semilla": 3,
+  "semillas": [
+    373,
+    379,
+    383,
+    389,
+    397,
+    401,
+    409,
+    419,
+    421,
+    431,
+    433,
+    439,
+    443,
+    449,
+    457
+  ],
+  "por_semilla": [
+    {
+      "semilla": 373,
+      "verdad": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 379,
+      "verdad": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 383,
+      "verdad": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 389,
+      "verdad": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 397,
+      "verdad": {
+        "selectividad": 0.6863254729252534,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.3134758110746778
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 401,
+      "verdad": {
+        "selectividad": 0.8658973842031162,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.13390389979681494
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 409,
+      "verdad": {
+        "selectividad": 0.6722194595560055,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.3275818244439257
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 419,
+      "verdad": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 421,
+      "verdad": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 431,
+      "verdad": {
+        "selectividad": 0.4804853508809416,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.5193159331189896
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 433,
+      "verdad": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 439,
+      "verdad": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 443,
+      "verdad": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 449,
+      "verdad": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    },
+    {
+      "semilla": 457,
+      "verdad": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0
+      },
+      "ruido": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      },
+      "memorizador": {
+        "selectividad": 0.0,
+        "r2_real": 0.0,
+        "r2_de_control": 0.0
+      }
+    }
+  ],
+  "latente_verdad_minimo": 0.4804853508809416,
+  "latente_verdad_mediana": 0.9998012839999312,
+  "latente_verdad_maximo": 0.9998012839999312,
+  "semillas_por_debajo_del_piso": [
+    431
+  ],
+  "fallos": [
+    "semilla 431: el latente que ES LA VERDAD saca selectividad 0.4805, por debajo del piso 0.5 — el control esta borrando señal real, y su r2 de control es 0.5193"
+  ],
+  "la_causa": "error nº34 del catalogo: el control 'otra trayectoria' sortea frecuencias en [0.7, 1.4] y la escena de ojos_keypoint se mueve a 0.9, DENTRO del rango, asi que el control puede salir casi igual a la verdad",
+  "lo_que_esta_ficha_NO_arregla": "el defecto de panel.py sigue ahi y sigue contado como deuda en disciplina.CON_DEFECTO_PUBLICADO. Esta ficha DETECTA que falla; no arregla el control"
+}

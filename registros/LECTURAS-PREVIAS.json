@@ -104,6 +104,16 @@
       "huella_del_catalogo": "98f67334773a8a81",
       "errores_en_ese_momento": 34,
       "cuando": "sin marca de tiempo"
+    },
+    "erbench": {
+      "huella_del_catalogo": "98f67334773a8a81",
+      "errores_en_ese_momento": 34,
+      "cuando": "sin marca de tiempo"
+    },
+    "panel_ficha": {
+      "huella_del_catalogo": "98f67334773a8a81",
+      "errores_en_ese_momento": 34,
+      "cuando": "sin marca de tiempo"
     }
   }
 }

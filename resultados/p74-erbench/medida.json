@@ -1,0 +1,66 @@
+{
+  "prerregistro": 74,
+  "que_NO_es": "NO es un examen ciego: el conjunto de desarrollo es visible. Y ERBench no trae unidades, asi que la puerta dimensional del bloque 3b no puede ayudar",
+  "jaccard": "NO SE REPORTA, por orden del director y porque el codigo del juez se rompe",
+  "muestra_sha256": "b398cceebf48198a788b02d4d05abc68413a6fa7c644d98ac769241e357e9737",
+  "problemas": 900,
+  "problemas_polinomicos_de_grado_<=3": 90,
+  "fraccion_polinomica": 0.1,
+  "congelado": "5ce796f6b05a47217632fd078fcac3fca0a78351",
+  "PREDICCION_escrita_antes_de_correr": {
+    "a_global_diego": [
+      0.0,
+      0.05
+    ],
+    "a_global_pysr": [
+      0.2,
+      0.35
+    ],
+    "a_quien_gana_el_titular": "PySR, y por mucho",
+    "cuantas_polinomicas_de_300": [
+      15,
+      60
+    ],
+    "b_subconjunto_diego": [
+      0.4,
+      0.8
+    ],
+    "b_subconjunto_pysr": [
+      0.6,
+      0.95
+    ],
+    "b_aprueba_la_condicion_de_archivo": "NO LO SE, y es la apuesta de verdad"
+  },
+  "A_TITULAR_recuperacion_global": {
+    "diego": 0.005555555555555556,
+    "pysr": 0.09666666666666666,
+    "lineal": 0.0022222222222222222
+  },
+  "B_recuperacion_en_el_subconjunto_polinomico": {
+    "diego": 0.05555555555555555,
+    "pysr": 0.17777777777777778,
+    "lineal": 0.022222222222222223
+  },
+  "B_minimo_absoluto_exigido": 0.5,
+  "B_diego_gana_o_iguala_a_pysr": false,
+  "B_diego_llega_al_minimo": false,
+  "B_APRUEBA_LA_CONDICION_DE_ARCHIVO": false,
+  "el_subconjunto_dice_algo": true,
+  "ted_mediano": {
+    "diego": 13.5,
+    "pysr": 13.0,
+    "lineal": 11.0
+  },
+  "metricas_que_NO_se_piden_y_por_que": {
+    "jaccard": "orden del director, y su utils.get_alternatives lanza _queue.Empty por una carrera en su propio multiprocessing",
+    "numeric_y_tradeoff": "su utils.predict devuelve un ESCALAR cuando la expresion estimada es constante, y su r2_score lo rechaza. Diego emite constante pura en 178 de 900 problemas, y su propio run_training escribe sympify('0') cuando un regresor falla. No se toca su codigo ni la respuesta de Diego: no se le piden las metricas que no puede calcular. Los tres brazos, igual"
+  },
+  "expresiones_constantes_de_diego_de_900": 178,
+  "respuestas_heredadas_del_segmento_anterior": {
+    "diego": 900,
+    "pysr": 833,
+    "lineal": 0
+  },
+  "por_que_en_dos_segmentos": "el tope de una tarea de fondo en esta sesion son 2 horas y el brazo de PySR tarda mas; se reanudo con SU propio overwrite=False tras comprobar que generate_dataset reproduce los mismos 900 problemas",
+  "nodos_con_experimento_fisico_propio": "0 de 4"
+}
