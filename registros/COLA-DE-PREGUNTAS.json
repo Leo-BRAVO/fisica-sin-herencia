@@ -240,6 +240,14 @@
       "contestada_en": null,
       "encolada_en": "10",
       "porque": "la abre el acta de este mismo bloque, y el bloque 10 ya la lleva escrita: medir cuantas preguntas abiertas hay en los 49 informes anteriores a la Regla 18 exige decidir que cuenta como pregunta abierta en un texto sin formato"
+    },
+    {
+      "abierta_en": 81,
+      "pregunta": "¿Cuántas de nuestras guardas disparan sobre una cantidad que no es invariante a unidades?",
+      "estado": "encolada",
+      "contestada_en": null,
+      "encolada_en": "10",
+      "porque": "censar que guardas del proyecto disparan sobre una cantidad que no es invariante a unidades es una auditoria del repositorio, y el bloque 10 ya la lleva escrita con el precio medido por el INFORME-81: 45 corridas de 45 habrian sobrevivido con la kappa equilibrada"
     }
   ],
   "clasificada_por": "la clasificacion la hizo el autor (Claude) el 10-dic-2026 leyendo cada pregunta y buscando a mano un informe posterior que la tomara. La busqueda fue DIRIGIDA, no exhaustiva: pudo dejar en 'encolada' alguna pregunta que un acta posterior si contesto, y ese sesgo corre A FAVOR de mi propia prediccion del criterio C. Queda dicho"

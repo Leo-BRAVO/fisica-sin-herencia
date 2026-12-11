@@ -1,0 +1,1131 @@
+{
+  "prerregistro": 70,
+  "semillas": [
+    709,
+    719,
+    727,
+    733,
+    739,
+    743,
+    751,
+    757,
+    761,
+    769,
+    773,
+    787,
+    797,
+    809,
+    811
+  ],
+  "ruidos": [
+    0.002,
+    0.01,
+    0.05
+  ],
+  "rejilla_cp": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    8.0,
+    10.0
+  ],
+  "umbral_de_frecuencia": 0.8,
+  "piso_de_la_casa": 3.0,
+  "piso_rival_del_criterio_A": 2.0,
+  "remuestreos": 200,
+  "minimo_a_favor": 12,
+  "maximo_del_tonto": 3,
+  "curva_de_cp": {
+    "caida_con_roce": {
+      "0.002": {
+        "0.5": 0,
+        "1": 0,
+        "1.5": 0,
+        "2": 0,
+        "2.5": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0
+      },
+      "0.01": {
+        "0.5": 0,
+        "1": 0,
+        "1.5": 0,
+        "2": 0,
+        "2.5": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0
+      },
+      "0.05": {
+        "0.5": 0,
+        "1": 0,
+        "1.5": 0,
+        "2": 0,
+        "2.5": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0
+      }
+    },
+    "oscilador": {
+      "0.002": {
+        "0.5": 2,
+        "1": 2,
+        "1.5": 2,
+        "2": 2,
+        "2.5": 5,
+        "3": 6,
+        "4": 8,
+        "5": 14,
+        "6": 15,
+        "8": 15,
+        "10": 15
+      },
+      "0.01": {
+        "0.5": 0,
+        "1": 0,
+        "1.5": 1,
+        "2": 3,
+        "2.5": 2,
+        "3": 4,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0
+      },
+      "0.05": {
+        "0.5": 0,
+        "1": 0,
+        "1.5": 0,
+        "2": 0,
+        "2.5": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "8": 0,
+        "10": 0
+      }
+    }
+  },
+  "frecuencia_de_inclusion_umbral_0.8": {
+    "caida_con_roce": {
+      "0.002": 0,
+      "0.01": 0,
+      "0.05": 0
+    },
+    "oscilador": {
+      "0.002": 9,
+      "0.01": 0,
+      "0.05": 0
+    }
+  },
+  "tonto_favorecido_por_magnitud": {
+    "caida_con_roce": {
+      "0.002": 0,
+      "0.01": 0,
+      "0.05": 0
+    },
+    "oscilador": {
+      "0.002": 15,
+      "0.01": 6,
+      "0.05": 2
+    }
+  },
+  "A_margen_de_piso2_sobre_piso3_en_oscilador_facil": -4,
+  "A_aprueba": false,
+  "B1_la_curva_no_es_plana": true,
+  "B2_maximos_por_sistema_y_ruido": [
+    {
+      "sistema": "caida_con_roce",
+      "ruido": 0.002,
+      "mejores": [
+        "0.5",
+        "1",
+        "1.5",
+        "2",
+        "2.5",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "10"
+      ],
+      "tasa": 0,
+      "cp3_es_maximo_unico": false
+    },
+    {
+      "sistema": "caida_con_roce",
+      "ruido": 0.01,
+      "mejores": [
+        "0.5",
+        "1",
+        "1.5",
+        "2",
+        "2.5",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "10"
+      ],
+      "tasa": 0,
+      "cp3_es_maximo_unico": false
+    },
+    {
+      "sistema": "caida_con_roce",
+      "ruido": 0.05,
+      "mejores": [
+        "0.5",
+        "1",
+        "1.5",
+        "2",
+        "2.5",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "10"
+      ],
+      "tasa": 0,
+      "cp3_es_maximo_unico": false
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.002,
+      "mejores": [
+        "6",
+        "8",
+        "10"
+      ],
+      "tasa": 15,
+      "cp3_es_maximo_unico": false
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.01,
+      "mejores": [
+        "3"
+      ],
+      "tasa": 4,
+      "cp3_es_maximo_unico": true
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.05,
+      "mejores": [
+        "0.5",
+        "1",
+        "1.5",
+        "2",
+        "2.5",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "10"
+      ],
+      "tasa": 0,
+      "cp3_es_maximo_unico": false
+    }
+  ],
+  "B2_cp3_es_maximo_unico_en_los_seis": false,
+  "C1_frecuencia_en_oscilador_facil": 9,
+  "C1_aprueba": false,
+  "C2_corridas_en_que_discrepa_de_cp3": 34,
+  "C2_aprueba": true,
+  "C2_muestra_de_discrepancias": [
+    {
+      "sistema": "oscilador",
+      "ruido": 0.002,
+      "semilla": 709,
+      "cp3": {
+        "dx/dt": [
+          "v",
+          "x"
+        ],
+        "dv/dt": [
+          "v",
+          "x"
+        ]
+      },
+      "frecuencia": {
+        "dx/dt": [
+          "1",
+          "v",
+          "x"
+        ],
+        "dv/dt": [
+          "v",
+          "x"
+        ]
+      }
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.002,
+      "semilla": 751,
+      "cp3": {
+        "dx/dt": [
+          "v",
+          "x"
+        ],
+        "dv/dt": [
+          "v",
+          "x"
+        ]
+      },
+      "frecuencia": {
+        "dx/dt": [
+          "v"
+        ],
+        "dv/dt": [
+          "v",
+          "x"
+        ]
+      }
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.002,
+      "semilla": 757,
+      "cp3": {
+        "dx/dt": [
+          "v",
+          "x2"
+        ],
+        "dv/dt": [
+          "v",
+          "x"
+        ]
+      },
+      "frecuencia": {
+        "dx/dt": [
+          "v"
+        ],
+        "dv/dt": [
+          "v",
+          "x"
+        ]
+      }
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.002,
+      "semilla": 787,
+      "cp3": {
+        "dx/dt": [
+          "v",
+          "x"
+        ],
+        "dv/dt": [
+          "v",
+          "x"
+        ]
+      },
+      "frecuencia": {
+        "dx/dt": [
+          "v"
+        ],
+        "dv/dt": [
+          "v",
+          "x"
+        ]
+      }
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.01,
+      "semilla": 709,
+      "cp3": {
+        "dx/dt": [
+          "v",
+          "v2"
+        ],
+        "dv/dt": [
+          "v",
+          "x"
+        ]
+      },
+      "frecuencia": {
+        "dx/dt": [
+          "1",
+          "v",
+          "v2",
+          "x",
+          "x2"
+        ],
+        "dv/dt": [
+          "1",
+          "v",
+          "v2",
+          "x",
+          "x2"
+        ]
+      }
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.01,
+      "semilla": 719,
+      "cp3": {
+        "dx/dt": [
+          "v"
+        ],
+        "dv/dt": [
+          "x"
+        ]
+      },
+      "frecuencia": {
+        "dx/dt": [
+          "1",
+          "v",
+          "v2",
+          "x2"
+        ],
+        "dv/dt": [
+          "1",
+          "v",
+          "x"
+        ]
+      }
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.01,
+      "semilla": 727,
+      "cp3": {
+        "dx/dt": [
+          "v"
+        ],
+        "dv/dt": [
+          "v2",
+          "x"
+        ]
+      },
+      "frecuencia": {
+        "dx/dt": [
+          "v",
+          "v2"
+        ],
+        "dv/dt": [
+          "1",
+          "v",
+          "v2",
+          "x"
+        ]
+      }
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.01,
+      "semilla": 733,
+      "cp3": {
+        "dx/dt": [
+          "v"
+        ],
+        "dv/dt": [
+          "x"
+        ]
+      },
+      "frecuencia": {
+        "dx/dt": [
+          "1",
+          "v"
+        ],
+        "dv/dt": [
+          "x"
+        ]
+      }
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.01,
+      "semilla": 739,
+      "cp3": {
+        "dx/dt": [
+          "v"
+        ],
+        "dv/dt": [
+          "x"
+        ]
+      },
+      "frecuencia": {
+        "dx/dt": [
+          "v",
+          "x2",
+          "xv"
+        ],
+        "dv/dt": [
+          "v",
+          "x",
+          "xv"
+        ]
+      }
+    },
+    {
+      "sistema": "oscilador",
+      "ruido": 0.01,
+      "semilla": 743,
+      "cp3": {
+        "dx/dt": [
+          "v"
+        ],
+        "dv/dt": [
+          "x"
+        ]
+      },
+      "frecuencia": {
+        "dx/dt": [
+          "1",
+          "v",
+          "v2",
+          "x"
+        ],
+        "dv/dt": [
+          "1",
+          "v",
+          "v2",
+          "x"
+        ]
+      }
+    }
+  ],
+  "D_mejor_estadistico_al_ruido_duro": {
+    "caida_con_roce": 0,
+    "oscilador": 0
+  },
+  "D_tonto_al_ruido_duro": {
+    "caida_con_roce": 0,
+    "oscilador": 2
+  },
+  "D_aprueba": false,
+  "ENMIENDA_1_por_que_calla_la_caida_con_roce": [
+    {
+      "semilla": 709,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 719,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 727,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 733,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 739,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 743,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 751,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 757,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 761,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 769,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 773,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 787,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 797,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 809,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    },
+    {
+      "semilla": 811,
+      "muere_en": "las guardas previas: pocas ventanas o condicion por las nubes"
+    }
+  ],
+  "ENMIENDA_2_condiciones_de_la_caida": {
+    "0.002": [
+      {
+        "semilla": 709,
+        "cruda": 1454676.6185189886,
+        "equilibrada": 842.2130372242697
+      },
+      {
+        "semilla": 719,
+        "cruda": 1521715.992753495,
+        "equilibrada": 1065.7185411411847
+      },
+      {
+        "semilla": 727,
+        "cruda": 1476130.1166722141,
+        "equilibrada": 864.6252783052096
+      },
+      {
+        "semilla": 733,
+        "cruda": 1423036.7028084642,
+        "equilibrada": 842.0675186842891
+      },
+      {
+        "semilla": 739,
+        "cruda": 1495917.6172577345,
+        "equilibrada": 718.7805370173295
+      },
+      {
+        "semilla": 743,
+        "cruda": 1423591.2803307625,
+        "equilibrada": 685.3931982587444
+      },
+      {
+        "semilla": 751,
+        "cruda": 1485068.838067179,
+        "equilibrada": 927.8693536367658
+      },
+      {
+        "semilla": 757,
+        "cruda": 1446657.136490734,
+        "equilibrada": 1020.9819734716971
+      },
+      {
+        "semilla": 761,
+        "cruda": 1459288.613586136,
+        "equilibrada": 1128.501804718712
+      },
+      {
+        "semilla": 769,
+        "cruda": 1474867.2897962998,
+        "equilibrada": 908.6181084588906
+      },
+      {
+        "semilla": 773,
+        "cruda": 1435400.5092809664,
+        "equilibrada": 821.178435450309
+      },
+      {
+        "semilla": 787,
+        "cruda": 1527281.7775187825,
+        "equilibrada": 1038.1860080279355
+      },
+      {
+        "semilla": 797,
+        "cruda": 1454209.775734022,
+        "equilibrada": 872.5619201849582
+      },
+      {
+        "semilla": 809,
+        "cruda": 1441684.502590983,
+        "equilibrada": 784.5713650798622
+      },
+      {
+        "semilla": 811,
+        "cruda": 1477019.545608181,
+        "equilibrada": 806.223775939526
+      }
+    ],
+    "0.01": [
+      {
+        "semilla": 709,
+        "cruda": 1474026.9426533834,
+        "equilibrada": 409.85456439588495
+      },
+      {
+        "semilla": 719,
+        "cruda": 1554982.9240803674,
+        "equilibrada": 477.10993881245525
+      },
+      {
+        "semilla": 727,
+        "cruda": 1359220.6068232683,
+        "equilibrada": 408.1153238905205
+      },
+      {
+        "semilla": 733,
+        "cruda": 1223020.1865843153,
+        "equilibrada": 355.9071752374086
+      },
+      {
+        "semilla": 739,
+        "cruda": 1517923.2222955772,
+        "equilibrada": 440.7608554530463
+      },
+      {
+        "semilla": 743,
+        "cruda": 1148872.2422527054,
+        "equilibrada": 329.99298259968367
+      },
+      {
+        "semilla": 751,
+        "cruda": 1241123.9610043592,
+        "equilibrada": 381.3832588133288
+      },
+      {
+        "semilla": 757,
+        "cruda": 1183521.4276630725,
+        "equilibrada": 361.1416799388533
+      },
+      {
+        "semilla": 761,
+        "cruda": 1292705.1148179106,
+        "equilibrada": 403.10024868426825
+      },
+      {
+        "semilla": 769,
+        "cruda": 1311858.5105901812,
+        "equilibrada": 416.2433148670962
+      },
+      {
+        "semilla": 773,
+        "cruda": 1271600.9183718686,
+        "equilibrada": 376.57367944377916
+      },
+      {
+        "semilla": 787,
+        "cruda": 1546315.848929672,
+        "equilibrada": 426.21124042309617
+      },
+      {
+        "semilla": 797,
+        "cruda": 1316087.048798154,
+        "equilibrada": 392.81415313107914
+      },
+      {
+        "semilla": 809,
+        "cruda": 1262055.0578068679,
+        "equilibrada": 356.1296871605154
+      },
+      {
+        "semilla": 811,
+        "cruda": 1542017.8688387456,
+        "equilibrada": 431.53162692988025
+      }
+    ],
+    "0.05": [
+      {
+        "semilla": 709,
+        "cruda": 817192.17195715,
+        "equilibrada": 174.30619320578205
+      },
+      {
+        "semilla": 719,
+        "cruda": 908738.6948311861,
+        "equilibrada": 262.4059493868534
+      },
+      {
+        "semilla": 727,
+        "cruda": 729588.1984853537,
+        "equilibrada": 225.49328780605987
+      },
+      {
+        "semilla": 733,
+        "cruda": 646551.2462770059,
+        "equilibrada": 157.98202369978222
+      },
+      {
+        "semilla": 739,
+        "cruda": 808719.516994433,
+        "equilibrada": 203.66118902655484
+      },
+      {
+        "semilla": 743,
+        "cruda": 524373.2004319703,
+        "equilibrada": 112.11575513711344
+      },
+      {
+        "semilla": 751,
+        "cruda": 601992.6163382399,
+        "equilibrada": 147.40249271915476
+      },
+      {
+        "semilla": 757,
+        "cruda": 539094.2986005164,
+        "equilibrada": 127.36060129634174
+      },
+      {
+        "semilla": 761,
+        "cruda": 644078.8850786493,
+        "equilibrada": 210.8261334010054
+      },
+      {
+        "semilla": 769,
+        "cruda": 563023.3609468358,
+        "equilibrada": 188.53730356702386
+      },
+      {
+        "semilla": 773,
+        "cruda": 628506.5885944266,
+        "equilibrada": 174.2930116371821
+      },
+      {
+        "semilla": 787,
+        "cruda": 1526910.6008056698,
+        "equilibrada": 315.21425688018024
+      },
+      {
+        "semilla": 797,
+        "cruda": 695999.6561283991,
+        "equilibrada": 190.0166128620606
+      },
+      {
+        "semilla": 809,
+        "cruda": 652603.7409467592,
+        "equilibrada": 145.90578526660997
+      },
+      {
+        "semilla": 811,
+        "cruda": 1310303.9939035785,
+        "equilibrada": 289.2789885508325
+      }
+    ]
+  },
+  "ENMIENDA_2_condiciones_del_oscilador": {
+    "0.002": [
+      {
+        "semilla": 709,
+        "cruda": 8.78720060940535,
+        "equilibrada": 4.955203093739886
+      },
+      {
+        "semilla": 719,
+        "cruda": 9.373935979750645,
+        "equilibrada": 3.024885062768028
+      },
+      {
+        "semilla": 727,
+        "cruda": 8.501190965546623,
+        "equilibrada": 3.3034519704249945
+      },
+      {
+        "semilla": 733,
+        "cruda": 9.466511678347002,
+        "equilibrada": 4.021721216904046
+      },
+      {
+        "semilla": 739,
+        "cruda": 10.445124722182431,
+        "equilibrada": 3.0436091475853804
+      },
+      {
+        "semilla": 743,
+        "cruda": 9.27713455398611,
+        "equilibrada": 3.898735055966854
+      },
+      {
+        "semilla": 751,
+        "cruda": 10.12454330462136,
+        "equilibrada": 3.0989401973932815
+      },
+      {
+        "semilla": 757,
+        "cruda": 10.025091551035995,
+        "equilibrada": 3.11565851373024
+      },
+      {
+        "semilla": 761,
+        "cruda": 8.76038772659121,
+        "equilibrada": 4.340310767041306
+      },
+      {
+        "semilla": 769,
+        "cruda": 8.34001118489978,
+        "equilibrada": 3.869198008359353
+      },
+      {
+        "semilla": 773,
+        "cruda": 9.603623420135657,
+        "equilibrada": 3.2636672386835968
+      },
+      {
+        "semilla": 787,
+        "cruda": 9.627744458554917,
+        "equilibrada": 3.8007643336708488
+      },
+      {
+        "semilla": 797,
+        "cruda": 7.879588615443469,
+        "equilibrada": 3.7124738958803847
+      },
+      {
+        "semilla": 809,
+        "cruda": 8.707881013568311,
+        "equilibrada": 4.027486666190652
+      },
+      {
+        "semilla": 811,
+        "cruda": 11.165847030179773,
+        "equilibrada": 3.101684327958705
+      }
+    ],
+    "0.01": [
+      {
+        "semilla": 709,
+        "cruda": 5.952765585586693,
+        "equilibrada": 5.96391033430152
+      },
+      {
+        "semilla": 719,
+        "cruda": 6.692615771043883,
+        "equilibrada": 3.0999683610301356
+      },
+      {
+        "semilla": 727,
+        "cruda": 4.8333200014423845,
+        "equilibrada": 3.068427415294942
+      },
+      {
+        "semilla": 733,
+        "cruda": 5.65585893526489,
+        "equilibrada": 4.48275906987646
+      },
+      {
+        "semilla": 739,
+        "cruda": 11.093043079638573,
+        "equilibrada": 2.5106192676206205
+      },
+      {
+        "semilla": 743,
+        "cruda": 7.8557292351051915,
+        "equilibrada": 6.217220847913171
+      },
+      {
+        "semilla": 751,
+        "cruda": 10.262372857684547,
+        "equilibrada": 2.5715398950955812
+      },
+      {
+        "semilla": 757,
+        "cruda": 9.854617845936117,
+        "equilibrada": 2.983053634389341
+      },
+      {
+        "semilla": 761,
+        "cruda": 6.385532844968084,
+        "equilibrada": 6.385164269454205
+      },
+      {
+        "semilla": 769,
+        "cruda": 5.487867313886766,
+        "equilibrada": 5.294974688748774
+      },
+      {
+        "semilla": 773,
+        "cruda": 7.668674857426317,
+        "equilibrada": 3.5196901714655286
+      },
+      {
+        "semilla": 787,
+        "cruda": 8.26100648398819,
+        "equilibrada": 5.919609510153813
+      },
+      {
+        "semilla": 797,
+        "cruda": 3.8716725558964367,
+        "equilibrada": 3.802778111337996
+      },
+      {
+        "semilla": 809,
+        "cruda": 5.27936501244396,
+        "equilibrada": 4.904645554867131
+      },
+      {
+        "semilla": 811,
+        "cruda": 14.768447647776647,
+        "equilibrada": 3.2594182505371343
+      }
+    ],
+    "0.05": [
+      {
+        "semilla": 709,
+        "cruda": 17.93841204958491,
+        "equilibrada": 3.457692393643397
+      },
+      {
+        "semilla": 719,
+        "cruda": 9.541726920544914,
+        "equilibrada": 4.527869593144303
+      },
+      {
+        "semilla": 727,
+        "cruda": 7.627827352702502,
+        "equilibrada": 3.006903476481033
+      },
+      {
+        "semilla": 733,
+        "cruda": 9.624977501580346,
+        "equilibrada": 3.06566649350767
+      },
+      {
+        "semilla": 739,
+        "cruda": 3.4885439640562232,
+        "equilibrada": 2.6299748722752314
+      },
+      {
+        "semilla": 743,
+        "cruda": 7.1131808935392336,
+        "equilibrada": 3.684080388532789
+      },
+      {
+        "semilla": 751,
+        "cruda": 3.5755146754590608,
+        "equilibrada": 2.957315551718164
+      },
+      {
+        "semilla": 757,
+        "cruda": 3.3927761797598706,
+        "equilibrada": 2.7567959935686988
+      },
+      {
+        "semilla": 761,
+        "cruda": 21.84205048529949,
+        "equilibrada": 3.874667410878149
+      },
+      {
+        "semilla": 769,
+        "cruda": 15.885722489492737,
+        "equilibrada": 5.088250320386391
+      },
+      {
+        "semilla": 773,
+        "cruda": 5.171876869647925,
+        "equilibrada": 3.2054681140959573
+      },
+      {
+        "semilla": 787,
+        "cruda": 6.599228284952397,
+        "equilibrada": 3.335209781238529
+      },
+      {
+        "semilla": 797,
+        "cruda": 17.15431494320007,
+        "equilibrada": 3.3397227024006977
+      },
+      {
+        "semilla": 809,
+        "cruda": 11.112915203066223,
+        "equilibrada": 3.202821293830261
+      },
+      {
+        "semilla": 811,
+        "cruda": 6.415123069246478,
+        "equilibrada": 4.544766607594024
+      }
+    ]
+  },
+  "ENMIENDA_2_direccion_casi_nula_de_la_caida": {
+    "columnas": [
+      "1",
+      "x",
+      "v",
+      "x2",
+      "xv",
+      "v2"
+    ],
+    "valores_singulares": [
+      2.338506685940399,
+      0.7134114277553213,
+      0.13168007328579082,
+      0.07104545871472659,
+      0.005983813967786097,
+      0.002776621332825184
+    ],
+    "direccion_casi_nula": [
+      0.02794017799708343,
+      0.713669865147248,
+      -0.09382246390078366,
+      -0.017393373097806357,
+      -0.6908729582602322,
+      0.05902576910826294
+    ],
+    "v_al_final_de_la_trayectoria": 2.8326371046274192,
+    "desviacion_de_v_en_la_segunda_mitad": 0.016658490412675333
+  },
+  "ENMIENDA_2_curva_de_la_caida_SIN_el_tope_crudo": {
+    "0.002": {
+      "0.5": 0,
+      "1": 0,
+      "1.5": 0,
+      "2": 0,
+      "2.5": 0,
+      "3": 2,
+      "4": 1,
+      "5": 0,
+      "6": 0,
+      "8": 0,
+      "10": 0
+    },
+    "0.01": {
+      "0.5": 0,
+      "1": 0,
+      "1.5": 0,
+      "2": 0,
+      "2.5": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "8": 0,
+      "10": 0
+    },
+    "0.05": {
+      "0.5": 0,
+      "1": 0,
+      "1.5": 0,
+      "2": 0,
+      "2.5": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "8": 0,
+      "10": 0
+    }
+  },
+  "ENMIENDA_2_no_es_un_criterio": "medido DESPUES de ver los datos. NO entra en ningun criterio y NO rescata ninguno de los tres reprobados. Quitar el tope crudo lleva la caida de 0 de 15 a 2 de 15: el tope es UNA causa, no LA causa, y mi primera lectura era de mas. Cambiar el tope exige prerregistro propio y no se hace aqui",
+  "E_niveles_reportados": 11,
+  "E_aprueba": true,
+  "abandono_mejor_tasa_en_el_caso_facil": 15,
+  "abandono_se_declara": false,
+  "probabilidad_al_menos_12_de_15": 0.017578125,
+  "probabilidad_hasta_3_de_15": 0.017578125,
+  "piso_de_sindy4_sin_tocar": 3.0,
+  "lo_que_no_se_afirma": "no se afirma cual es el piso correcto: se reporta la curva. Mover PISO_CP en sindy4.py es cambiar un umbral prerregistrado despues de ver datos, y eso esta reservado al director",
+  "nodos_con_experimento_fisico_propio": "0 de 4"
+}
