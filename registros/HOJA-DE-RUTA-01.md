@@ -546,7 +546,8 @@ esta tabla para saber dónde está.*
 | 5 curva de grosor | **PARTIDO: la CURVA aprueba (A, B, C, F) · el ARREGLO BARATO queda REPROBADO** (D y E eran su criterio de adopción). **No se llama publicable hasta medir la zancada, §3 bloque 16** | INFORME-82 | 11-dic-2026 |
 | 6 ¿lo usa el predictor? | **ABANDONADO por su propia condición** | INFORME-84 | 11-dic-2026 |
 | 15 ¿lo usa el predictor? (2º intento) | pendiente | — | — |
-| 16 ¿pérdida o zancada? (acota lo publicable del 5) | pendiente — **va antes que los demás** | — | — |
+| 16 ¿pérdida o zancada? | **CERRADO — contesta que NO es la zancada** | INFORME-85 | 11-dic-2026 |
+| 18 ¿cuánta de la curva de grosor es capacidad? | pendiente — **lo abre el INFORME-85** | — | — |
 | 17 primer contacto con un juez que no escribí (ERBench) | pendiente — **orden del director** | — | — |
 
 ### LO QUE DEPENDE DEL PANEL, Y QUEDA PENDIENTE DE REJUICIO
@@ -558,6 +559,7 @@ director (§5.9). Hasta que se resuelva:*
 |---|---|---|
 | **bloque 1** (el panel mismo, INFORME-76) | es el instrumento auditado | **pendiente de rejuicio** |
 | **bloque 5** (curva de grosor, INFORME-82) | su R² lineal fuera de muestra es el mismo instrumento, sin el control de selectividad | **pendiente de rejuicio** |
+| **bloque 5**, segundo frente | el INFORME-85 midió que **la curva es sensible a la CAPACIDAD**: el softmax ensanchado pasa de 0.5390 a **0.7505** en el caso delgado sin tocar zancada ni pérdida | **pendiente del bloque 18** |
 | **PAPER 2** (la curva de grosor) | su figura principal sale del bloque 5 | **pendiente de rejuicio** |
 | **INFORME-67** (la ventaja del cuello de botella) | es la afirmación que el panel fue a controlar | **pendiente de rejuicio** |
 

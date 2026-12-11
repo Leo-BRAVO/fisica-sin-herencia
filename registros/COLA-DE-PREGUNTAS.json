@@ -272,6 +272,14 @@
       "contestada_en": null,
       "encolada_en": "10",
       "porque": "revisar cuantas fichas de sanidad del proyecto comprueban que la cantidad medida TENGA VARIANZA es una auditoria del repositorio. El detector ya existe —d_objetivo_sin_varianza, error nº33— pero nadie ha repasado las fichas anteriores"
+    },
+    {
+      "abierta_en": 85,
+      "pregunta": "¿Cuánta de la «curva de grosor» es una curva de capacidad?",
+      "estado": "encolada",
+      "contestada_en": null,
+      "encolada_en": "5",
+      "porque": "barrer grosor x capacidad es una variante del mismo montaje del bloque 5: misma escena, misma curva, añadiendo la capacidad como segunda dimension. Necesita prerregistro propio y acota lo que el PAPER 2 puede prometer"
     }
   ],
   "clasificada_por": "la clasificacion la hizo el autor (Claude) el 10-dic-2026 leyendo cada pregunta y buscando a mano un informe posterior que la tomara. La busqueda fue DIRIGIDA, no exhaustiva: pudo dejar en 'encolada' alguna pregunta que un acta posterior si contesto, y ese sesgo corre A FAVOR de mi propia prediccion del criterio C. Queda dicho"

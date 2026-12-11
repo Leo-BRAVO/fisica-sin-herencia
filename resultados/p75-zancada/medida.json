@@ -1,0 +1,218 @@
+{
+  "prerregistro": 75,
+  "semillas": [
+    997,
+    1009,
+    1013,
+    1019,
+    1021
+  ],
+  "zancadas": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "grosores": [
+    1,
+    8
+  ],
+  "lado": 32,
+  "encogimiento_minimo": 0.1,
+  "ventaja_minima_sobre_el_ensanchado": 0.1,
+  "tolerancia_del_control": 1e-12,
+  "rejilla": {
+    "2-2": {
+      "1": {
+        "pixel_mse": [
+          0.3247,
+          0.3402,
+          0.2395,
+          0.2573,
+          0.3155
+        ],
+        "keypoint_softmax": [
+          0.7885,
+          0.5481,
+          0.3339,
+          0.3658,
+          0.6588
+        ],
+        "parametros_pixel": 48089
+      },
+      "8": {
+        "pixel_mse": [
+          0.7556,
+          0.7477,
+          0.7717,
+          0.7647,
+          0.7242
+        ],
+        "keypoint_softmax": [
+          0.8197,
+          0.8453,
+          0.8432,
+          0.8372,
+          0.8623
+        ],
+        "parametros_pixel": 48089
+      }
+    },
+    "2-1": {
+      "1": {
+        "pixel_mse": [
+          0.1478,
+          0.4046,
+          0.1873,
+          0.0391,
+          0.266
+        ],
+        "keypoint_softmax": [
+          0.3092,
+          0.6987,
+          0.6997,
+          0.4919,
+          0.5631
+        ],
+        "parametros_pixel": 148953
+      },
+      "8": {
+        "pixel_mse": [
+          0.6726,
+          0.77,
+          0.7293,
+          0.8157,
+          0.7559
+        ],
+        "keypoint_softmax": [
+          0.8699,
+          0.8414,
+          0.8707,
+          0.7969,
+          0.8454
+        ],
+        "parametros_pixel": 148953
+      }
+    },
+    "1-1": {
+      "1": {
+        "pixel_mse": [
+          0.1365,
+          0.1518,
+          -1.2783,
+          0.0992,
+          0.1505
+        ],
+        "keypoint_softmax": [
+          0.7661,
+          0.7712,
+          0.2329,
+          0.7554,
+          0.666
+        ],
+        "parametros_pixel": 566633
+      },
+      "8": {
+        "pixel_mse": [
+          0.8044,
+          0.5779,
+          0.0852,
+          0.7353,
+          0.7498
+        ],
+        "keypoint_softmax": [
+          0.8438,
+          0.8767,
+          0.8478,
+          0.8562,
+          0.8858
+        ],
+        "parametros_pixel": 566633
+      }
+    }
+  },
+  "brazo_ensanchado": {
+    "1": {
+      "pixel_mse": [
+        0.1666,
+        0.5593,
+        0.2772,
+        0.4291,
+        0.3705
+      ],
+      "keypoint_softmax": [
+        0.7736,
+        0.7533,
+        0.7714,
+        0.7526,
+        0.7016
+      ],
+      "parametros_pixel": 496409
+    },
+    "8": {
+      "pixel_mse": [
+        0.791,
+        0.7422,
+        0.7658,
+        0.766,
+        0.7546
+      ],
+      "keypoint_softmax": [
+        0.8368,
+        0.8376,
+        0.827,
+        0.7498,
+        0.7919
+      ],
+      "parametros_pixel": 496409
+    }
+  },
+  "canales_del_ensanchado": [
+    80,
+    160
+  ],
+  "parametros_objetivo_del_ensanchado": 566633,
+  "A_control_positivo": {
+    "pixel_mse": {
+      "mio": 0.3247,
+      "de_grosor": 0.3247,
+      "diferencia": 0.0
+    },
+    "keypoint_softmax": {
+      "mio": 0.7885,
+      "de_grosor": 0.7885,
+      "diferencia": 0.0
+    }
+  },
+  "A_aprueba": true,
+  "B_brechas_de_grosor_por_zancada": {
+    "2-2": 0.4573400000000001,
+    "2-1": 0.5397400000000001,
+    "1-1": 0.73858
+  },
+  "B_encogimiento_de_22_a_11": -0.28123999999999993,
+  "B_aprueba": false,
+  "B_que_significa": "si el encogimiento llega a 0.10 el MUESTREO contribuye de forma medible y la afirmacion del bloque 5 lleva 'en esta arquitectura'; si no llega, la penalizacion es de la PERDIDA y el bloque 5 queda como esta. Las dos salidas son publicables",
+  "C_r2_al_grosor_1_por_zancada": {
+    "2-2": 0.29544000000000004,
+    "2-1": 0.20895999999999998,
+    "1-1": -0.14806000000000002
+  },
+  "C_aprueba": false,
+  "D_r2_al_grosor_1_del_ensanchado": 0.36053999999999997,
+  "D_ventaja_de_11_sobre_el_ensanchado": -0.5085999999999999,
+  "D_aprueba": false,
+  "D_que_significa": "si el ensanchado iguala o supera a (1,1), lo que arregla el caso delgado es la CAPACIDAD y no el muestreo: este bloque no acota el bloque 5 pero añade un aviso nuevo, que la curva de grosor es sensible a la capacidad",
+  "E_se_reportan_las_tres_zancadas": true,
+  "abandono_se_declara": false,
+  "lo_que_no_se_afirma": "la zancada NO es la unica alternativa a la perdida —hay el tamaño del nucleo, el relleno, la profundidad— y aqui solo se mide la zancada. Un resultado negativo en B NO prueba que la penalizacion sea de la perdida: prueba que NO es de la zancada, que es menos. Y dos grosores no son una curva",
+  "nodos_con_experimento_fisico_propio": "0 de 4"
+}
