@@ -271,7 +271,17 @@ tomará), o **descartada con razón escrita**. Igual que la deuda de reglas: con
 que sí las tienen, no sirve; y si inventa preguntas donde no hay sección de Regla 18, miente.
 **Los dos lados se prueban.**
 
-### BLOQUE 12 — Adoptar la κ equilibrada *(pendiente — AUTORIZADO el 11-dic-2026)*
+### BLOQUE 12 — Adoptar la κ equilibrada *(CERRADO con B2 y D REPROBADOS — INFORME-83, 11-dic-2026)*
+**Hecho:** prerregistro 72, `codigo/equilibrio.py` (LA PUERTA ABIERTA), INFORME-83.
+**Queda probado que la guarda de hoy está MAL:** tira **15 de 15** semillas del `oscilador` a
+partir de β=1000 sobre un sistema que a β=1 maneja perfectamente, y aborta `caida_con_roce`
+en las **90** corridas. **La equilibrada no pierde una sola semilla en ninguno de los seis β.**
+**PERO el criterio D reprueba con CERO discrepancias en 255 corridas:** la línea base tonta
+—subir el tope a 1e16 y no entender nada— hace **exactamente lo mismo**, así que los datos
+**no justifican** preferir la equilibrada. La decisión pasa a ser **por argumento y no por
+medida**, y el argumento está medido en la ENMIENDA 1: de las tres guardas, la equilibrada es
+**la única que acierta los tres casos** —degeneración exacta, colinealidad real con columnas
+ya escaladas, y cambio puro de unidades—. **Y el 2 de 15 del bloque 4 NO REPLICA: sale 0.**
 Lo autoriza la firma 5. **No se edita `sindy4.py`**: el arreglo va en un módulo nuevo que lo
 importa. Lo que hay que medir con criterio congelado antes de correr: si la κ equilibrada por normas
 de columna **no rompe** lo que hoy funciona —las campañas del oscilador, donde κ cruda es ~9 y nunca
@@ -306,6 +316,13 @@ no le gana a eso, el aparato entero sobra y hay que decirlo.
   una mantisa presente por casualidad validaba un exponente equivocado. Arreglado, y las 30 actas
   siguen limpias con el auditor corregido. **Daño nº20 añadido a la meta-auditoría** para que la
   regresión no vuelva en silencio.
+- **Nuevo, abierto por el INFORME-83: ¿hay en el repositorio alguna corrida real que caiga en el
+  "caso B"?** La ENMIENDA 1 del INFORME-83 midió que la guarda tonta **pierde** una colinealidad real
+  con las columnas ya bien escaladas (κ = 1.83833e+08, por debajo de su tope de 1e16) y que la
+  equilibrada la caza. Pero **en 255 corridas del proyecto no apareció ni un caso así.** Si no
+  aparece nunca, la diferencia entre las dos candidatas es teórica y la decisión debería tomarse por
+  simplicidad. **Lo mecánico que falta:** el κ equilibrado de **todas** las matrices de diseño que el
+  proyecto ha construido, contando cuántas caen entre 1e6 y 1e16. **No lo he hecho.**
 - **Nuevo, abierto por el INFORME-82: ¿cuánta de la penalización por delgadez es de la PÉRDIDA y
   cuánta del MUESTREO de la convolución?** Las dos arquitecturas reducen el lado a la cuarta parte
   con dos pasos de zancada 2, así que un brazo de un píxel **puede caer entre muestras**. Si el
@@ -432,6 +449,6 @@ esta tabla para saber dónde está.*
 | 9 la prueba de una hora | pendiente | — | — |
 | 10 verificaciones | pendiente | — | — |
 | **11 la cola de preguntas abiertas** | **CERRADO con B REPROBADO** | INFORME-80 | 10-dic-2026 |
-| 12 adoptar la κ equilibrada | pendiente — **autorizado** | — | — |
+| 12 adoptar la κ equilibrada | **CERRADO con B2 y D REPROBADOS** | INFORME-83 | 11-dic-2026 |
 | 13 ¿para qué sirve TOPE_CONDICION? | pendiente — **autorizado** | — | — |
 | 14 ¿qué compra el bootstrap? | pendiente — **autorizado** | — | — |
