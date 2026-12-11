@@ -1,0 +1,318 @@
+{
+  "que_es": "auditoria de codigo/panel.py, que esta SELLADO y no se edita. NO es un estudio: sin prerregistro, sin METODO, sin sello",
+  "frecuencia_de_la_escena": 0.9,
+  "rango_del_control": [
+    0.7,
+    1.4
+  ],
+  "la_escena_cae_dentro_del_rango": true,
+  "reproduzco_el_sorteo_del_modulo_sellado": true,
+  "filas": [
+    {
+      "semilla": 373,
+      "frecuencias_del_control": [
+        1.3833564055020289,
+        0.8395929923681056
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.06040700763189444,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9998954887028783,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 379,
+      "frecuencias_del_control": [
+        0.9211152901478854,
+        1.2330094897017445
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.02111529014788538,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9998956178182977,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 383,
+      "frecuencias_del_control": [
+        1.0322887918889758,
+        0.7666543170671012
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.1322887918889758,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9998959218734496,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 389,
+      "frecuencias_del_control": [
+        1.2128781953185586,
+        1.0295053041780842
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.12950530417808415,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9998952701943664,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 397,
+      "frecuencias_del_control": [
+        1.3804195042442962,
+        1.00723282929202
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.10723282929202005,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.6863254729252534,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.3134758110746778,
+        "selectividad_no_lineal": 0.682907760343561,
+        "r2_de_control_no_lineal": 0.3169864217222569
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 401,
+      "frecuencias_del_control": [
+        0.9670730622424999,
+        0.8530911327917263
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.0469088672082737,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.8658973842031162,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.13390389979681494,
+        "selectividad_no_lineal": 0.8978228522627663,
+        "r2_de_control_no_lineal": 0.10207258212653225
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 409,
+      "frecuencias_del_control": [
+        1.3724348658666894,
+        0.9696086240075761
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.06960862400757606,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.6722194595560055,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.3275818244439257,
+        "selectividad_no_lineal": 0.6971144793420393,
+        "r2_de_control_no_lineal": 0.3027810773656384
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 419,
+      "frecuencias_del_control": [
+        1.308713913793552,
+        1.0514086429318246
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.15140864293182454,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9998938702408751,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 421,
+      "frecuencias_del_control": [
+        0.8762124358872405,
+        0.7188726165246805
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.023787564112759507,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.999895095927325,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 431,
+      "frecuencias_del_control": [
+        0.9782507144186814,
+        1.0999758818507643
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.07825071441868137,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.4804853508809416,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.5193159331189896,
+        "selectividad_no_lineal": 0.49250144244222804,
+        "r2_de_control_no_lineal": 0.5073937246649658
+      },
+      "la_ficha_reprobaria_con_esta_semilla": true
+    },
+    {
+      "semilla": 433,
+      "frecuencias_del_control": [
+        1.160474603190353,
+        0.7503599971037775
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.14964000289622248,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9998954103412397,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 439,
+      "frecuencias_del_control": [
+        0.785329989894268,
+        1.1381193632220041
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.11467001010573197,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9998959856149714,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 443,
+      "frecuencias_del_control": [
+        0.7066949756003278,
+        1.2104737305543871
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.19330502439967223,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9998950178002084,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 449,
+      "frecuencias_del_control": [
+        1.377128726546612,
+        1.3372965435825739
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.43729654358257386,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9998943126005417,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    },
+    {
+      "semilla": 457,
+      "frecuencias_del_control": [
+        1.0363647319363083,
+        1.1790122151546583
+      ],
+      "distancia_minima_a_la_frecuencia_de_la_escena": 0.13636473193630827,
+      "con_la_verdad_exacta_como_latente": {
+        "selectividad": 0.9998012839999312,
+        "r2_real": 0.9998012839999312,
+        "r2_de_control": 0.0,
+        "selectividad_no_lineal": 0.9998955564362658,
+        "r2_de_control_no_lineal": 0.0
+      },
+      "la_ficha_reprobaria_con_esta_semilla": false
+    }
+  ],
+  "semillas_con_control_no_nulo": [
+    397,
+    401,
+    409,
+    431
+  ],
+  "cuantas_semillas_con_control_no_nulo": 4,
+  "peor_semilla": 431,
+  "peor_r2_de_control": 0.5193159331189896,
+  "peor_selectividad": 0.4804853508809416,
+  "CRITERIO_B_del_prerregistro_65_no_tenia_numero": {
+    "lo_que_decia": "la selectividad del latente que ES la verdad sale 'alta', sin numero",
+    "minimo_sobre_las_15_semillas": 0.4804853508809416,
+    "mediana_sobre_las_15_semillas": 0.9998012839999312,
+    "maximo_sobre_las_15_semillas": 0.9998012839999312,
+    "semillas_por_debajo_del_piso_de_la_ficha": [
+      431
+    ],
+    "cuantas_por_debajo_del_piso": 1
+  },
+  "la_ficha_pasa_por_la_semilla_que_le_toca": {
+    "semilla_que_usa_la_ficha": 3,
+    "piso_que_exige": 0.5,
+    "selectividad_con_esa_semilla": 0.9998012839999312,
+    "semillas_con_las_que_reprobaria": [
+      431
+    ]
+  },
+  "el_defecto_explica_lo_publicado": {
+    "spearman_distancia_contra_control_publicado": -0.1488351394468968,
+    "nota": "si el defecto explicara el control publicado, esta correlacion seria NEGATIVA y grande: menos distancia, mas control. Se reporta el numero y no una impresion",
+    "semillas_publicadas": [
+      373,
+      379,
+      383,
+      389,
+      397,
+      401,
+      409,
+      419,
+      421,
+      431,
+      433,
+      439,
+      443,
+      449,
+      457
+    ],
+    "controles_publicados_del_keypoint": [
+      0.3183,
+      0.011,
+      0.0,
+      0.0,
+      0.1158,
+      0.0,
+      0.2641,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.7931,
+      0.0
+    ]
+  }
+}

@@ -504,7 +504,46 @@ ERRORES = [
                           "declarado, la medida no existe y la ficha reprueba"),
         "mecanizado": True,
     },
+    {
+        "id": "control-cuyo-rango-contiene-lo-que-debe-excluir",
+        "titulo": "Un CONTROL sorteado de un rango que CONTIENE lo que el control debe excluir",
+        "veces": 1,
+        "incidente": ("CORRECCION-04, 11-dic-2026. El control 'objetivo de otra trayectoria' de "
+                      "panel.py sortea las frecuencias con rng.uniform(0.7, 1.4), y LA ESCENA DE "
+                      "ojos_keypoint SE MUEVE A 0.9, dentro de ese rango. Nada impide que el "
+                      "control sea casi la misma trayectoria que la verdad. Con la verdad EXACTA "
+                      "como latente el control puntua por encima de cero en 4 de 15 semillas "
+                      "—397, 401, 409 y 431— y en la peor, la 431, el control saca 0.519 y la "
+                      "selectividad cae a 0.480. LO GRAVE NO ES ESO: la ficha de sanidad exige "
+                      "selectividad > 0.5 y la corre con UNA SOLA SEMILLA, la 3, que da 0.9998. "
+                      "CON LA 431 LA FICHA REPROBARIA. El control positivo del instrumento pasaba "
+                      "por el sorteo que le tocaba, y LA PUERTA lo aprobo. panel.py esta sellado, "
+                      "asi que el defecto queda CONTADO y el arreglo iria en un modulo nuevo."),
+        "como_evitarlo": ("un control existe para EXCLUIR algo, asi que el rango del que se sortea "
+                          "NO puede contener ese algo: se declara el valor excluido y se comprueba "
+                          "con d_control_que_puede_predecir_la_verdad() que quede FUERA del rango. "
+                          "Y toda ficha de sanidad que dependa de un sorteo se corre sobre VARIAS "
+                          "semillas, no sobre una: una ficha de una sola semilla mide la suerte"),
+        "mecanizado": True,
+    },
 ]
+
+
+def d_control_que_puede_predecir_la_verdad(nombre, rango, excluido):
+    """UN CONTROL SORTEADO DE UN RANGO QUE CONTIENE LO QUE DEBE EXCLUIR. Mecaniza el error 34.
+
+    `rango` es (minimo, maximo) del sorteo del control y `excluido` el valor que el control existe
+    para no parecerse a — la frecuencia de la escena, en el caso que lo motivo. Si el valor cae
+    DENTRO del rango, el control puede salir arbitrariamente parecido a la verdad y entonces no es
+    un control: es una segunda copia de la verdad con otro nombre."""
+    bajo, alto = float(min(rango)), float(max(rango))
+    v = float(excluido)
+    if bajo <= v <= alto:
+        return [f"el control '{nombre}' se sortea en [{bajo:g}, {alto:g}], que CONTIENE el valor "
+                f"que debe excluir ({v:g}): puede salir casi igual a la verdad y entonces no "
+                f"controla nada"]
+    return []
+
 
 # EL SUELO DE VARIACION RELATIVA por debajo del cual un objetivo de regresion no es un objetivo:
 # su R2 mide ruido numerico. 1e-6 es holgado a proposito — el caso que lo motivo tenia 5.6e-11.
@@ -552,6 +591,12 @@ CON_DEFECTO_PUBLICADO = {
                       "11-ago-2026; el arreglo va en un modulo nuevo con su prerregistro."),
     "ojos_brazo": ("semilla-que-no-controla-todo, heredado: importa `entrenar` de ojos_keypoint. "
                    "Publicado en CORRECCION-01."),
+    "panel": ("control-cuyo-rango-contiene-lo-que-debe-excluir: su control 'otra trayectoria' "
+              "sortea frecuencias en [0.7, 1.4] y la escena de ojos_keypoint se mueve a 0.9, "
+              "DENTRO del rango. Con la verdad exacta como latente el control puntua en 4 de 15 "
+              "semillas, y su ficha —que exige selectividad > 0.5— se corre con UNA semilla, la "
+              "3: con la 431 REPROBARIA. Publicado en CORRECCION-04. Sellado el 10-dic-2026; el "
+              "arreglo va en un modulo nuevo con su prerregistro."),
     "incertidumbre": ("su ficha de sanidad REPRUEBA: la propiedad ajena 'ruido' explica un 20.7% "
                       "EXTRA de la lectura, cuando el criterio A pedia <=15%. Bajo del 43.3% y no "
                       "bajo lo suficiente. Publicado en el INFORME-60, y por eso NO TIENE SELLO "
@@ -1162,6 +1207,15 @@ def regla31(verbose=True):
     caso("potencia: NO marca un '4 de 5' que esta en PROSA, no en un criterio",
          d_criterio_sin_potencia("acusaria a 4 de 5 organos por una razon ajena", numero=61) == [])
 
+    caso("control-que-predice: MARCA el rango [0.7, 1.4] contra la escena de 0.9 — el caso de la "
+         "CORRECCION-04",
+         len(d_control_que_puede_predecir_la_verdad("otra trayectoria", (0.7, 1.4), 0.9)) == 1)
+    caso("control-que-predice: NO marca un rango que EXCLUYE la escena",
+         d_control_que_puede_predecir_la_verdad("otra trayectoria", (1.5, 2.5), 0.9) == [])
+    caso("control-que-predice: MARCA el borde — un rango que toca el valor justo tampoco excluye",
+         len(d_control_que_puede_predecir_la_verdad("c", (0.9, 1.4), 0.9)) == 1)
+    caso("control-que-predice: NO marca un valor por debajo del rango",
+         d_control_que_puede_predecir_la_verdad("c", (1.0, 2.0), 0.5) == [])
     caso("sin-varianza: MARCA un objetivo CONSTANTE — el caso del INFORME-84",
          len(d_objetivo_sin_varianza("E", [1.0] * 50)) == 1)
     caso("sin-varianza: MARCA un objetivo con variacion por debajo del suelo",
