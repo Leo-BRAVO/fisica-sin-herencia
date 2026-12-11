@@ -174,7 +174,14 @@ recuperaba, la puerta dimensional **cuesta capacidad** y se dice con el número.
 genuinamente no lineal, un presupuesto de una sola constante **prohibiría la ley verdadera**: ese
 es el coste y hay que medirlo.
 
-### BLOQUE 4 — Recalibrar CP y añadir el segundo estadístico *(pendiente)*
+### BLOQUE 4 — Recalibrar CP y añadir el segundo estadístico *(CERRADO con A, C1 y D REPROBADOS — INFORME-81, 11-dic-2026)*
+**Hecho:** prerregistro 70, `codigo/cp.py` (LA PUERTA ABIERTA), INFORME-81. **El hallazgo no es el
+que el bloque iba a buscar: NINGÚN piso fijo de CP puede ser el correcto**, porque el óptimo se
+mueve con el ruido (6–10 a ruido 0.002, exactamente 3 a 0.01, ninguno a 0.05) y el motor no sabe
+cuánto ruido tiene. **Mi criterio A reprobó en la dirección contraria**: bajar el piso a 2.0 no
+rescata el término débil, deja entrar términos falsos (2 de 15 contra 6 de 15). **Y el rival tonto
+favorecido —ranking de magnitudes con k de regalo— empata en el caso limpio y GANA en los dos
+ruidos altos.** `PISO_CP` **no se movió**, y la recomendación es que no se mueva.
 Nuestro CP ≥ 3 está publicado con ese nombre desde marzo de 2026, con umbrales **0.3–0.4**, y sus
 autores **admiten que no es principiado**. Se reporta **la curva de recuperación frente a CP**, no un
 corte único, y se añade la **frecuencia de inclusión** del bootstrap que ya calculamos. Y se corrige
@@ -266,6 +273,13 @@ que sí las tienen, no sirve; y si inventa preguntas donde no hay sección de Re
   una mantisa presente por casualidad validaba un exponente equivocado. Arreglado, y las 30 actas
   siguen limpias con el auditor corregido. **Daño nº20 añadido a la meta-auditoría** para que la
   regresión no vuelva en silencio.
+- **Nuevo, abierto por el INFORME-81: ¿cuántas de nuestras guardas disparan sobre una cantidad que
+  NO es invariante a unidades?** El bloque 3a midió que κ cruda no lo es; el bloque 4 midió el
+  precio: **un sistema entero abortado en 15 de 15 semillas por un factor de 1.46** sobre un número
+  que cambia con las unidades. Equilibrado, κ baja de 1.46e6 a **864** y **ninguna de las 45
+  corridas pasaría el tope**. `TOPE_CONDICION` no es la única guarda con umbral absoluto sobre una
+  cantidad con unidades: **`PISO_PESO = 0.01` es otra y no la he revisado.** Nadie ha hecho el
+  censo. **No está medido.**
 - **Nuevo, abierto por el INFORME-80: ¿cuántas preguntas abiertas hay en los 49 informes anteriores
   a la Regla 18?** El criterio B del prerregistro 69 probó que hay **al menos dos** —el INFORME-19 y
   el 45— en formatos que ninguna regla reconoce. Si en 49 actas hubiera otras tantas, la cola cubre
@@ -309,7 +323,27 @@ implícito; la auditoría acota lo declarado, no lo latente.*
 5. **¿Debería Diego tener un cuerpo que alcance su mundo?** La abrió el INFORME-57 y llevaba
    meses sin recoger. **No es una pregunta medible: es una decisión de diseño**, y la cola de
    preguntas la descartó por eso, anotándola aquí (INFORME-80).
-6. **El criterio B del prerregistro 69 quedó REPROBADO y el guardián se adoptó igual.** El
+6. **DECIDIDO POR MÍ, POR DELEGACIÓN SUYA DEL 11-dic-2026 — queda firmado para que se pueda
+   discrepar.** Usted me dejó tres decisiones a mi criterio y éstas son las dos que tomé, con su
+   argumento:
+   - **Bloque 11 se queda con el criterio B reprobado**, en vez de retirarse y rehacerse con los
+     informes 1 al 49 dentro. Razón: lo que B reprueba **no es el mecanismo, es la cobertura del
+     histórico**; el guardián muerde (58 fallos sembrado, 0 clasificado; dos daños de meta-auditoría
+     cazados) y el proyecto pasó de 0 a 30 preguntas recogidas. Retirarlo dejaría el repositorio
+     **sin mecanismo mientras tanto**. La cobertura del histórico se cobra en el bloque 10 con
+     prerregistro propio.
+   - **La enmienda 1 del prerregistro 68 es un ARREGLO DE CÓDIGO, no un cambio de criterio, así que
+     el criterio A del bloque 3b queda APROBADO.** Razón: el prerregistro declaró el conjunto
+     admisible **como conjunto** (`{x, v}`) y el orden nunca estuvo en el criterio escrito; mi
+     código comparaba tuplas ordenadas. Y la enmienda es **conservadora en contenido**: la Regla 31
+     comprueba que `{x,v} ≠ {x,v2}`, así que sigue rechazando todos los conjuntos equivocados. Un
+     cambio de criterio habría **ensanchado** lo aprobable; éste no ensancha nada. **El archivo de
+     datos conserva las dos versiones** —la que falla y la que aprueba— para que nadie tenga que
+     creerme.
+   - **Lo que NO tomé por delegación: mover un umbral prerregistrado.** Usted lo declaró suyo y no
+     delegable, y sigue en pie. Mi respuesta sobre `PISO_CP` es **no mover nada**, así que no he
+     usado la delegación para tocar ningún umbral (INFORME-81 §3 y §9).
+7. **El criterio B del prerregistro 69 quedó REPROBADO y el guardián se adoptó igual.** El
    extractor de preguntas cubre del INFORME-50 en adelante y **pierde preguntas abiertas de los
    informes 1 al 49**, que las abrían sin formato fijo. Si usted considera que un criterio
    reprobado impide adoptar el módulo, **se retira y se rehace con el histórico dentro**
@@ -325,7 +359,7 @@ esta tabla para saber dónde está.*
 | 2 κ y Noether | **CERRADO** | INFORME-77 + CORRECCIÓN-03 | 10-dic-2026 |
 | 3a κ invariante a unidades | **CERRADO con A REPROBADO** | INFORME-78 | 10-dic-2026 |
 | 3b diccionario generado | **CERRADO** | INFORME-79 | 10-dic-2026 |
-| 4 CP recalibrado | pendiente | — | — |
+| 4 CP recalibrado | **CERRADO con A, C1 y D REPROBADOS** | INFORME-81 | 11-dic-2026 |
 | 5 curva de grosor | pendiente | — | — |
 | 6 ¿lo usa el predictor? | pendiente | — | — |
 | 7 generador con unidades | pendiente | — | — |
